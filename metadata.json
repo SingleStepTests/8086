@@ -908,8 +908,8 @@
                 },
                 "6": {
                     "status": "undocumented",
-                    "flags": "o..szapc",
-                    "flags-mask": 63274
+                    "flags": "........",
+                    "flags-mask": 65535
                 },
                 "7": {
                     "status": "normal",
@@ -944,8 +944,8 @@
                 },
                 "6": {
                     "status": "undocumented",
-                    "flags": "o..szapc",
-                    "flags-mask": 63274
+                    "flags": "........",
+                    "flags-mask": 65535
                 },
                 "7": {
                     "status": "normal",
@@ -988,8 +988,8 @@
                 },
                 "6": {
                     "status": "undocumented",
-                    "flags": "o..szapc",
-                    "flags-mask": 63274
+                    "flags": "........",
+                    "flags-mask": 65535
                 },
                 "7": {
                     "status": "normal",
@@ -1032,8 +1032,8 @@
                 },
                 "6": {
                     "status": "undocumented",
-                    "flags": "o..szapc",
-                    "flags-mask": 63274
+                    "flags": "........",
+                    "flags-mask": 65535
                 },
                 "7": {
                     "status": "normal",
