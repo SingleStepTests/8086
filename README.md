@@ -344,6 +344,7 @@ An opcode may have a `reg` field which will be an object of opcode extensions/re
 Below is a list of emulators that can pass the entire v2 corpus, validating every single cycle, bus state and flag, including undefined instructions and flags.
 
 - [XTCE-Blue](https://github.com/dbalsom/XTCE-Blue)
+- [Neetan](https://github.com/neetandev/neetan) (transpiled version of XTCE-Blue's microcoded 808X core)
 
 Does your emulator pass 100%? Let me know and I'll add it here.
 
