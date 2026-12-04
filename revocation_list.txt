@@ -1,0 +1,4 @@
+# Revocation list. Hash strings here identify tests which have been determined to be bad or otherwise problematic to verify.
+# https://github.com/SingleStepTests/8086/
+
+

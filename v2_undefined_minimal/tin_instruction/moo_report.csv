@@ -1,0 +1,6 @@
+file,test_ct,mnemonic,regs mod,total cyc,min cyc,max cyc,avg cyc,total mr,min mr,max mr,total mw,min mw,max mw,code fetches,io reads,io writes,inta,f modified,f always set,f always clr,exceptions,exc_total,intr delayed tests,nmi delayed tests,trap delayed tests
+8C.MOO.gz,26,mov,"CS,DS,ES,EAX,EBX,ECX,EDX,ESI,EDI,EBP,ESP",2160,15,32,83.08,56,0,4,137,1,14,138,0,0,6,..i.....,........,........,"1,2,32",19 (73.1%),0,0,0
+8E.MOO.gz,36,mov,"CS,DS,ES,EAX,EBX,ECX,EDX,ESI,EDI,EBP,ESP",2532,2,26,70.33,104,0,6,108,0,12,176,0,0,8,..i.....,........,........,"1,2,32",22 (61.1%),4,15,3
+8F.MOO.gz,33,pop,"CS,DS,ES,EAX,EBX,ECX,EDX,ESI,EDI,EBP,ESP",2008,10,45,60.85,79,1,5,104,0,8,125,0,0,4,..i.....,........,........,"1,2,32",15 (45.5%),0,0,0
+C6.MOO.gz,37,mov,"CS,DS,ES,EAX,EBX,ECX,EDX,ESI,EDI,EBP,ESP",2253,4,29,60.89,56,0,4,119,0,13,171,0,0,4,..i.....,........,........,"1,2,32",21 (56.8%),0,0,0
+C7.MOO.gz,37,mov,"CS,DS,ES,EAX,EBX,ECX,EDX,ESI,EDI,EBP,ESP",2350,4,29,63.51,56,0,4,128,0,14,200,0,0,4,..i.....,........,........,"1,2,32",21 (56.8%),0,0,0

@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HLT | 8086 WaveDrom gallery</title>
+  <style>
+    :root { color-scheme:light; font:16px/1.45 system-ui,sans-serif; color:#17212b; background:#f3f4f6 }
+    * { box-sizing:border-box }
+    body { max-width:1560px; margin:auto; padding:clamp(14px,2vw,32px) }
+    h1 { font-size:clamp(22px,3vw,30px); margin:0 0 .65rem }
+    p { margin:.6rem 0; max-width:88ch }
+    a { color:#175b8c } a:hover { color:#093b5d }
+    nav { display:flex; gap:.4rem; flex-wrap:wrap; border-bottom:1px solid #bdcbd5; margin-bottom:.8rem }
+    nav a { padding:.45rem .8rem; color:inherit; text-decoration:none; border-bottom:3px solid transparent }
+    nav a[aria-current] { color:#124b73; border-color:#175b8c; font-weight:650 }
+    .controls,.viewer header { display:flex; flex-wrap:wrap; gap:.65rem; align-items:center; margin:.9rem 0 .55rem }
+    input,select { font:inherit; padding:.4rem .6rem; border:1px solid #aabac6; border-radius:4px; background:white }
+    input { width:min(32rem,100%) }
+    #count,small { font-size:.82rem; color:#506372 }
+    .table-scroll { max-height:clamp(13rem,32vh,24rem); overflow:auto; background:white; border:1px solid #bdcbd5; border-radius:5px }
+    table { border-spacing:0; width:100%; font-size:.9rem }
+    th,td { padding:.45rem .7rem; text-align:left; vertical-align:top }
+    th { position:sticky; top:0; background:#e3ecf3; z-index:1; white-space:nowrap }
+    td { border-top:1px solid #dce3e8 }
+    td a { font-weight:650 }
+    small { display:block } .cycles { text-align:right; font-variant-numeric:tabular-nums }
+    tbody tr:hover { background:#f5f9fb } tr[aria-current] { background:#e7f1f8 }
+    [hidden] { display:none !important }
+    .viewer header { justify-content:space-between }
+    h2 { font-size:1.05rem; margin:0 }
+    iframe { display:block; background:white; width:100%; height:clamp(28rem,75vh,60rem); border:1px solid #bdcbd5; border-radius:5px }
+    details p { margin:.35rem 0 } summary { cursor:pointer; color:#175b8c }
+    :focus-visible { outline:2px solid #175b8c; outline-offset:2px }
+    @media(max-width:650px) { th,td { padding:.4rem .5rem } td { min-width:4rem } input { flex:1 1 100% } }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>8086 WaveDrom gallery</h1>
+    <nav aria-label="Galleries">
+      <a href="../index.html">Core and TIN</a>
+      <a href="../halt/index.html" aria-current="page">HLT</a>
+      <a href="../wait/index.html">WAIT</a>
+    </nav>
+    <p>14 examples from 5,000 physically replayed pairs.</p>
+    <details><summary>Reading the HLT traces</summary><p>HALT suppression means the HLT opcode was consumed but no HALT bus cycle was recorded. This is distinct from interrupting the preceding instruction before HLT is consumed. When a HALT bus cycle does occur, its T1 is followed by Ti; there is no T2.</p><p>Cycle numbers are zero-based. CLK is a generated reference. Wake latency below measures the recorded pin edge to the next ALE after HALT; it is not a measurement of the CPU’s internal sampling edge. None means the event was not recorded.</p></details>
+  </header>
+  <main>
+    <div class="controls">
+      <input type="search" id="search" aria-label="Search captures" placeholder="Search captures">
+      
+      <span id="count" role="status">14 captures</span>
+    </div>
+    <div class="table-scroll">
+      <table aria-label="HLT captures">
+        <thead><tr><th scope="col">Instruction / source</th><th scope="col">Test</th><th scope="col">Clocks</th><th scope="col">Observed timing</th></tr></thead>
+        <tbody>
+          <tr id="test-0276" data-search="lahf; hlt v2/tin_cycle/f4.moo.gz 276 65 intr: hlt consumed, halt bus cycle suppressed 7efa7308a55a39e96b89268d30e380e31d01cbd6 intr edge: 2 | nmi edge: none | hlt queue read: 2 | halt t1: none | next ale after halt: none (none) | initial if=1 | prefetch=true">
+            <td><a href="test-0276.html" target="capture">lahf; hlt</a><small>v2/tin_cycle/F4.MOO.gz</small></td>
+            <td>276</td><td class="cycles">65</td><td>INTR: HLT consumed, HALT bus cycle suppressed</td>
+          </tr>
+          <tr id="test-0808" data-search="inc cx; hlt v2/tin_cycle/f4.moo.gz 808 54 nmi: hlt consumed, halt bus cycle suppressed 439075816d5ed2128999435664f1d50803a91bfd intr edge: none | nmi edge: 0 | hlt queue read: 2 | halt t1: none | next ale after halt: none (none) | initial if=0 | prefetch=true">
+            <td><a href="test-0808.html" target="capture">inc cx; hlt</a><small>v2/tin_cycle/F4.MOO.gz</small></td>
+            <td>808</td><td class="cycles">54</td><td>NMI: HLT consumed, HALT bus cycle suppressed</td>
+          </tr>
+          <tr id="test-0260" data-search="mov ds,si; hlt v2/tin_cycle/f4.moo.gz 260 54 intr + nmi: hlt consumed, halt bus cycle suppressed a88078ac4e1dd5fce4c2d4105a08eb1adbdd1b64 intr edge: 1 | nmi edge: 1 | hlt queue read: 2 | halt t1: none | next ale after halt: none (none) | initial if=1 | prefetch=true">
+            <td><a href="test-0260.html" target="capture">mov ds,si; hlt</a><small>v2/tin_cycle/F4.MOO.gz</small></td>
+            <td>260</td><td class="cycles">54</td><td>INTR + NMI: HLT consumed, HALT bus cycle suppressed</td>
+          </tr>
+          <tr id="test-0032" data-search="xchg bx,ax; hlt v2/tin_cycle/f4.moo.gz 32 53 interrupt before hlt is consumed fd0b19372f38c3f88b0369f9d7f45e65793cecd5 intr edge: 0 | nmi edge: 0 | hlt queue read: none | halt t1: none | next ale after halt: none (none) | initial if=0 | prefetch=true">
+            <td><a href="test-0032.html" target="capture">xchg bx,ax; hlt</a><small>v2/tin_cycle/F4.MOO.gz</small></td>
+            <td>32</td><td class="cycles">53</td><td>Interrupt before HLT is consumed</td>
+          </tr>
+          <tr id="test-0240" data-search="sahf; hlt v2/tin_cycle/f4.moo.gz 240 70 intr: assertion at or just after halt t1 ddbeb07b142d8cd8268cde2c2e9242c1f35a74db intr edge: 7 | nmi edge: none | hlt queue read: 4 | halt t1: 7 | next ale after halt: 13 (inta) | initial if=1 | prefetch=true">
+            <td><a href="test-0240.html" target="capture">sahf; hlt</a><small>v2/tin_cycle/F4.MOO.gz</small></td>
+            <td>240</td><td class="cycles">70</td><td>INTR: assertion at or just after HALT T1</td>
+          </tr>
+          <tr id="test-0045" data-search="or bp,bp; hlt v2/tin_cycle/f4.moo.gz 45 171 intr: long halted wait before wake 05d9d37e6e7aea6e043e5c9e4d891a0efc15fd10 intr edge: 107 | nmi edge: none | hlt queue read: 3 | halt t1: 7 | next ale after halt: 114 (inta) | initial if=1 | prefetch=true">
+            <td><a href="test-0045.html" target="capture">or bp,bp; hlt</a><small>v2/tin_cycle/F4.MOO.gz</small></td>
+            <td>45</td><td class="cycles">171</td><td>INTR: long halted wait before wake</td>
+          </tr>
+          <tr id="test-0526" data-search="dec si; hlt v2/tin_cycle/f4.moo.gz 526 60 nmi: assertion at or just after halt t1 0bd908ef8dc40d3e643ca3c823b5951ee6675281 intr edge: none | nmi edge: 7 | hlt queue read: 2 | halt t1: 7 | next ale after halt: 19 (memr) | initial if=0 | prefetch=true">
+            <td><a href="test-0526.html" target="capture">dec si; hlt</a><small>v2/tin_cycle/F4.MOO.gz</small></td>
+            <td>526</td><td class="cycles">60</td><td>NMI: assertion at or just after HALT T1</td>
+          </tr>
+          <tr id="test-4047" data-search="cmp ax,d975h; hlt v2/tin_cycle/f4.moo.gz 4047 165 nmi: long halted wait before wake e7187049b0ce0486a47bbc793a607d2f84a076ad intr edge: none | nmi edge: 109 | hlt queue read: 4 | halt t1: 9 | next ale after halt: 115 (code) | initial if=0 | prefetch=true">
+            <td><a href="test-4047.html" target="capture">cmp ax,D975h; hlt</a><small>v2/tin_cycle/F4.MOO.gz</small></td>
+            <td>4047</td><td class="cycles">165</td><td>NMI: long halted wait before wake</td>
+          </tr>
+          <tr id="test-2143" data-search="xchg si,dx; hlt v2/tin_cycle/f4.moo.gz 2143 63 both inputs asserted while halted 3bc34c2381ad52c40934fa6008355680a4f74e5f intr edge: 10 | nmi edge: 10 | hlt queue read: 4 | halt t1: 8 | next ale after halt: 22 (memr) | initial if=0 | prefetch=true">
+            <td><a href="test-2143.html" target="capture">xchg si,dx; hlt</a><small>v2/tin_cycle/F4.MOO.gz</small></td>
+            <td>2143</td><td class="cycles">63</td><td>Both inputs asserted while halted</td>
+          </tr>
+          <tr id="test-0764" data-search="cli; hlt v2/tin_cycle/f4.moo.gz 764 62 cli; hlt wakes through nmi with if clear 13b5beeb246c97a4749df5ccb147012f5887977f intr edge: 9 | nmi edge: 9 | hlt queue read: 2 | halt t1: 9 | next ale after halt: 21 (memr) | initial if=0 | prefetch=true">
+            <td><a href="test-0764.html" target="capture">cli; hlt</a><small>v2/tin_cycle/F4.MOO.gz</small></td>
+            <td>764</td><td class="cycles">62</td><td>CLI; HLT wakes through NMI with IF clear</td>
+          </tr>
+          <tr id="test-2885" data-search="inc dx; hlt v2/tin_cycle/f4.moo.gz 2885 80 intr: observed wake edge to next ale = 6 clocks cfc86f17ccda31d2c49306e4f391adf2ea172b98 intr edge: 17 | nmi edge: none | hlt queue read: 2 | halt t1: 7 | next ale after halt: 23 (inta) | initial if=1 | prefetch=true">
+            <td><a href="test-2885.html" target="capture">inc dx; hlt</a><small>v2/tin_cycle/F4.MOO.gz</small></td>
+            <td>2885</td><td class="cycles">80</td><td>INTR: observed wake edge to next ALE = 6 clocks</td>
+          </tr>
+          <tr id="test-0249" data-search="cmp bx,ffd8h; hlt v2/tin_cycle/f4.moo.gz 249 82 intr: observed wake edge to next ale = 7 clocks c34b1009f2327a3424e2859171e930d9aea58fd5 intr edge: 18 | nmi edge: none | hlt queue read: 4 | halt t1: 8 | next ale after halt: 25 (inta) | initial if=1 | prefetch=true">
+            <td><a href="test-0249.html" target="capture">cmp bx,FFD8h; hlt</a><small>v2/tin_cycle/F4.MOO.gz</small></td>
+            <td>249</td><td class="cycles">82</td><td>INTR: observed wake edge to next ALE = 7 clocks</td>
+          </tr>
+          <tr id="test-4185" data-search="push si; hlt v2/tin_cycle/f4.moo.gz 4185 78 nmi: observed wake edge to next ale = 6 clocks d8df92eb28343a1935e892fd7d22403bec350b25 intr edge: none | nmi edge: 22 | hlt queue read: 10 | halt t1: 12 | next ale after halt: 28 (code) | initial if=1 | prefetch=true">
+            <td><a href="test-4185.html" target="capture">push si; hlt</a><small>v2/tin_cycle/F4.MOO.gz</small></td>
+            <td>4185</td><td class="cycles">78</td><td>NMI: observed wake edge to next ALE = 6 clocks</td>
+          </tr>
+          <tr id="test-1603" data-search="xchg bx,ax; hlt v2/tin_cycle/f4.moo.gz 1603 72 nmi: observed wake edge to next ale = 12 clocks cc8b1fb13623b2ed97f2e3567aa96f8fb1ec1ffe intr edge: none | nmi edge: 19 | hlt queue read: 3 | halt t1: 7 | next ale after halt: 31 (memr) | initial if=0 | prefetch=true">
+            <td><a href="test-1603.html" target="capture">xchg bx,ax; hlt</a><small>v2/tin_cycle/F4.MOO.gz</small></td>
+            <td>1603</td><td class="cycles">72</td><td>NMI: observed wake edge to next ALE = 12 clocks</td>
+          </tr>
+</tbody>
+      </table>
+    </div>
+    <section class="viewer" aria-label="Selected capture">
+      <header><h2 id="selected">Selected capture</h2><a id="standalone" href="test-0276.html">Open full page</a></header>
+      <iframe name="capture" src="test-0276.html" title="Selected 8086 timing diagram"></iframe>
+    </section>
+  </main>
+  <script>
+    const rows = [...document.querySelectorAll('tbody tr')];
+    const search = document.querySelector('#search');
+    const suite = document.querySelector('#suite');
+    const count = document.querySelector('#count');
+    const frame = document.querySelector('iframe');
+    const viewer = document.querySelector('.viewer');
+    const full = document.querySelector('#standalone');
+    let current;
+    function select(row) {
+      current?.removeAttribute('aria-current');
+      current = row;
+      viewer.hidden = !row;
+      if (!row) return;
+      row.setAttribute('aria-current','true');
+      const href = row.querySelector('a').getAttribute('href');
+      if (frame.getAttribute('src') !== href) frame.setAttribute('src', href);
+      full.setAttribute('href', href);
+      const test = row.querySelector('a').textContent.trim();
+      const source = row.querySelector('.cycles').previousElementSibling;
+      const testNumber = source.querySelector('small')?.textContent.trim() || 'Test ' + source.textContent.trim();
+      document.querySelector('#selected').textContent = test + ' · ' + testNumber;
+    }
+    function filter() {
+      const words = search.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
+      const visible = rows.filter(row => {
+        row.hidden = !words.every(word => (row.dataset.search + ' ' + row.textContent.toLowerCase()).includes(word)) ||
+          Boolean(suite?.value && row.dataset.suite !== suite.value);
+        return !row.hidden;
+      });
+      count.textContent = visible.length + ' / ' + rows.length + ' captures';
+      if (!current || current.hidden) select(visible[0]);
+    }
+    function fromLocation() {
+      const row = rows.find(r => r.id === location.hash.slice(1));
+      if (row) {
+        if (row.hidden) { search.value = ''; if (suite) suite.value = ''; filter(); }
+        select(row);
+        if (location.hash) row.closest('.table-scroll').scrollTop += row.getBoundingClientRect().top - row.closest('table').querySelector('thead').getBoundingClientRect().bottom;
+      }
+    }
+    for (const row of rows) {
+      const link = row.querySelector('a');
+      if (!row.id) row.id = link.getAttribute('href').replace(/\.html$/, '');
+      link.addEventListener('click', e => {
+        if (e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
+        e.preventDefault();
+        select(row);
+        if (location.hash !== '#' + row.id) history.pushState(null, '', '#' + row.id);
+      });
+    }
+    window.addEventListener('popstate', () => { if (!location.hash) select(rows.find(r => !r.hidden)); else fromLocation(); });
+    window.addEventListener('hashchange', fromLocation);
+    search.addEventListener('input', filter);
+    suite?.addEventListener('change', filter);
+    filter();
+    fromLocation();
+  </script>
+</body>
+</html>

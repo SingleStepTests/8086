@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>WAIT | 8086 WaveDrom gallery</title>
+  <style>
+    :root { color-scheme:light; font:16px/1.45 system-ui,sans-serif; color:#17212b; background:#f3f4f6 }
+    * { box-sizing:border-box }
+    body { max-width:1560px; margin:auto; padding:clamp(14px,2vw,32px) }
+    h1 { font-size:clamp(22px,3vw,30px); margin:0 0 .65rem }
+    p { margin:.6rem 0; max-width:88ch }
+    a { color:#175b8c } a:hover { color:#093b5d }
+    nav { display:flex; gap:.4rem; flex-wrap:wrap; border-bottom:1px solid #bdcbd5; margin-bottom:.8rem }
+    nav a { padding:.45rem .8rem; color:inherit; text-decoration:none; border-bottom:3px solid transparent }
+    nav a[aria-current] { color:#124b73; border-color:#175b8c; font-weight:650 }
+    .controls,.viewer header { display:flex; flex-wrap:wrap; gap:.65rem; align-items:center; margin:.9rem 0 .55rem }
+    input,select { font:inherit; padding:.4rem .6rem; border:1px solid #aabac6; border-radius:4px; background:white }
+    input { width:min(32rem,100%) }
+    #count,small { font-size:.82rem; color:#506372 }
+    .table-scroll { max-height:clamp(13rem,32vh,24rem); overflow:auto; background:white; border:1px solid #bdcbd5; border-radius:5px }
+    table { border-spacing:0; width:100%; font-size:.9rem }
+    th,td { padding:.45rem .7rem; text-align:left; vertical-align:top }
+    th { position:sticky; top:0; background:#e3ecf3; z-index:1; white-space:nowrap }
+    td { border-top:1px solid #dce3e8 }
+    td a { font-weight:650 }
+    small { display:block } .cycles { text-align:right; font-variant-numeric:tabular-nums }
+    tbody tr:hover { background:#f5f9fb } tr[aria-current] { background:#e7f1f8 }
+    [hidden] { display:none !important }
+    .viewer header { justify-content:space-between }
+    h2 { font-size:1.05rem; margin:0 }
+    iframe { display:block; background:white; width:100%; height:clamp(28rem,75vh,60rem); border:1px solid #bdcbd5; border-radius:5px }
+    details p { margin:.35rem 0 } summary { cursor:pointer; color:#175b8c }
+    :focus-visible { outline:2px solid #175b8c; outline-offset:2px }
+    @media(max-width:650px) { th,td { padding:.4rem .5rem } td { min-width:4rem } input { flex:1 1 100% } }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>8086 WaveDrom gallery</h1>
+    <nav aria-label="Galleries">
+      <a href="../index.html">Core and TIN</a>
+      <a href="../halt/index.html">HLT</a>
+      <a href="../wait/index.html" aria-current="page">WAIT</a>
+    </nav>
+    
+  </header>
+  <main>
+    <div class="controls">
+      <input type="search" id="search" aria-label="Search captures" placeholder="Search captures">
+      
+      <span id="count" role="status">13 captures</span>
+    </div>
+    <div class="table-scroll">
+      <table aria-label="WAIT captures">
+        <thead><tr><th scope="col">Instruction / source</th><th scope="col">Test</th><th scope="col">Clocks</th><th scope="col">Observed timing</th></tr></thead>
+        <tbody>
+          <tr id="test-0000" data-search="wait v2/wait/9b.moo.gz 0 9 held low busy test">
+            <td><a href="test-0000.html" target="capture">wait</a><small>v2/wait/9B.MOO.gz</small></td>
+            <td>0</td><td class="cycles">9</td><td>Held low</td>
+          </tr>
+          <tr id="test-0001" data-search="wait v2/wait/9b.moo.gz 1 39 released at clock 31 busy test">
+            <td><a href="test-0001.html" target="capture">wait</a><small>v2/wait/9B.MOO.gz</small></td>
+            <td>1</td><td class="cycles">39</td><td>Released at clock 31</td>
+          </tr>
+          <tr id="test-0002" data-search="wait v2/wait/9b.moo.gz 2 39 released at clock 32 busy test">
+            <td><a href="test-0002.html" target="capture">wait</a><small>v2/wait/9B.MOO.gz</small></td>
+            <td>2</td><td class="cycles">39</td><td>Released at clock 32</td>
+          </tr>
+          <tr id="test-0003" data-search="wait v2/wait/9b.moo.gz 3 39 released at clock 33 busy test">
+            <td><a href="test-0003.html" target="capture">wait</a><small>v2/wait/9B.MOO.gz</small></td>
+            <td>3</td><td class="cycles">39</td><td>Released at clock 33</td>
+          </tr>
+          <tr id="test-0004" data-search="wait v2/wait/9b.moo.gz 4 39 released at clock 34 busy test">
+            <td><a href="test-0004.html" target="capture">wait</a><small>v2/wait/9B.MOO.gz</small></td>
+            <td>4</td><td class="cycles">39</td><td>Released at clock 34</td>
+          </tr>
+          <tr id="test-0005" data-search="wait v2/wait/9b.moo.gz 5 39 released at clock 35 busy test">
+            <td><a href="test-0005.html" target="capture">wait</a><small>v2/wait/9B.MOO.gz</small></td>
+            <td>5</td><td class="cycles">39</td><td>Released at clock 35</td>
+          </tr>
+          <tr id="test-0006" data-search="wait v2/wait/9b.moo.gz 6 44 released at clock 36 busy test">
+            <td><a href="test-0006.html" target="capture">wait</a><small>v2/wait/9B.MOO.gz</small></td>
+            <td>6</td><td class="cycles">44</td><td>Released at clock 36</td>
+          </tr>
+          <tr id="test-0007" data-search="wait v2/wait/9b.moo.gz 7 259 released at clock 255 busy test">
+            <td><a href="test-0007.html" target="capture">wait</a><small>v2/wait/9B.MOO.gz</small></td>
+            <td>7</td><td class="cycles">259</td><td>Released at clock 255</td>
+          </tr>
+          <tr id="test-0008" data-search="wait v2/wait/9b.moo.gz 8 69 pulse at 31, released at 64 busy test">
+            <td><a href="test-0008.html" target="capture">wait</a><small>v2/wait/9B.MOO.gz</small></td>
+            <td>8</td><td class="cycles">69</td><td>Pulse at 31, released at 64</td>
+          </tr>
+          <tr id="test-0009" data-search="wait v2/wait/9b.moo.gz 9 69 pulse at 32, released at 64 busy test">
+            <td><a href="test-0009.html" target="capture">wait</a><small>v2/wait/9B.MOO.gz</small></td>
+            <td>9</td><td class="cycles">69</td><td>Pulse at 32, released at 64</td>
+          </tr>
+          <tr id="test-0010" data-search="wait v2/wait/9b.moo.gz 10 69 pulse at 33, released at 64 busy test">
+            <td><a href="test-0010.html" target="capture">wait</a><small>v2/wait/9B.MOO.gz</small></td>
+            <td>10</td><td class="cycles">69</td><td>Pulse at 33, released at 64</td>
+          </tr>
+          <tr id="test-0011" data-search="wait v2/wait/9b.moo.gz 11 69 pulse at 34, released at 64 busy test">
+            <td><a href="test-0011.html" target="capture">wait</a><small>v2/wait/9B.MOO.gz</small></td>
+            <td>11</td><td class="cycles">69</td><td>Pulse at 34, released at 64</td>
+          </tr>
+          <tr id="test-0012" data-search="wait v2/wait/9b.moo.gz 12 39 pulse at 35, pulse sampled busy test">
+            <td><a href="test-0012.html" target="capture">wait</a><small>v2/wait/9B.MOO.gz</small></td>
+            <td>12</td><td class="cycles">39</td><td>Pulse at 35, pulse sampled</td>
+          </tr>
+</tbody>
+      </table>
+    </div>
+    <section class="viewer" aria-label="Selected capture">
+      <header><h2 id="selected">Selected capture</h2><a id="standalone" href="test-0000.html">Open full page</a></header>
+      <iframe name="capture" src="test-0000.html" title="Selected 8086 timing diagram"></iframe>
+    </section>
+  </main>
+  <script>
+    const rows = [...document.querySelectorAll('tbody tr')];
+    const search = document.querySelector('#search');
+    const suite = document.querySelector('#suite');
+    const count = document.querySelector('#count');
+    const frame = document.querySelector('iframe');
+    const viewer = document.querySelector('.viewer');
+    const full = document.querySelector('#standalone');
+    let current;
+    function select(row) {
+      current?.removeAttribute('aria-current');
+      current = row;
+      viewer.hidden = !row;
+      if (!row) return;
+      row.setAttribute('aria-current','true');
+      const href = row.querySelector('a').getAttribute('href');
+      if (frame.getAttribute('src') !== href) frame.setAttribute('src', href);
+      full.setAttribute('href', href);
+      const test = row.querySelector('a').textContent.trim();
+      const source = row.querySelector('.cycles').previousElementSibling;
+      const testNumber = source.querySelector('small')?.textContent.trim() || 'Test ' + source.textContent.trim();
+      document.querySelector('#selected').textContent = test + ' · ' + testNumber;
+    }
+    function filter() {
+      const words = search.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
+      const visible = rows.filter(row => {
+        row.hidden = !words.every(word => (row.dataset.search + ' ' + row.textContent.toLowerCase()).includes(word)) ||
+          Boolean(suite?.value && row.dataset.suite !== suite.value);
+        return !row.hidden;
+      });
+      count.textContent = visible.length + ' / ' + rows.length + ' captures';
+      if (!current || current.hidden) select(visible[0]);
+    }
+    function fromLocation() {
+      const row = rows.find(r => r.id === location.hash.slice(1));
+      if (row) {
+        if (row.hidden) { search.value = ''; if (suite) suite.value = ''; filter(); }
+        select(row);
+        if (location.hash) row.closest('.table-scroll').scrollTop += row.getBoundingClientRect().top - row.closest('table').querySelector('thead').getBoundingClientRect().bottom;
+      }
+    }
+    for (const row of rows) {
+      const link = row.querySelector('a');
+      if (!row.id) row.id = link.getAttribute('href').replace(/\.html$/, '');
+      link.addEventListener('click', e => {
+        if (e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
+        e.preventDefault();
+        select(row);
+        if (location.hash !== '#' + row.id) history.pushState(null, '', '#' + row.id);
+      });
+    }
+    window.addEventListener('popstate', () => { if (!location.hash) select(rows.find(r => !r.hidden)); else fromLocation(); });
+    window.addEventListener('hashchange', fromLocation);
+    search.addEventListener('input', filter);
+    suite?.addEventListener('change', filter);
+    filter();
+    fromLocation();
+  </script>
+</body>
+</html>

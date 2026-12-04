@@ -1,0 +1,1818 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Core and TIN | 8086 WaveDrom gallery</title>
+  <style>
+    :root { color-scheme:light; font:16px/1.45 system-ui,sans-serif; color:#17212b; background:#f3f4f6 }
+    * { box-sizing:border-box }
+    body { max-width:1560px; margin:auto; padding:clamp(14px,2vw,32px) }
+    h1 { font-size:clamp(22px,3vw,30px); margin:0 0 .65rem }
+    p { margin:.6rem 0; max-width:88ch }
+    a { color:#175b8c } a:hover { color:#093b5d }
+    nav { display:flex; gap:.4rem; flex-wrap:wrap; border-bottom:1px solid #bdcbd5; margin-bottom:.8rem }
+    nav a { padding:.45rem .8rem; color:inherit; text-decoration:none; border-bottom:3px solid transparent }
+    nav a[aria-current] { color:#124b73; border-color:#175b8c; font-weight:650 }
+    .controls,.viewer header { display:flex; flex-wrap:wrap; gap:.65rem; align-items:center; margin:.9rem 0 .55rem }
+    input,select { font:inherit; padding:.4rem .6rem; border:1px solid #aabac6; border-radius:4px; background:white }
+    input { width:min(32rem,100%) }
+    #count,small { font-size:.82rem; color:#506372 }
+    .table-scroll { max-height:clamp(13rem,32vh,24rem); overflow:auto; background:white; border:1px solid #bdcbd5; border-radius:5px }
+    table { border-spacing:0; width:100%; font-size:.9rem }
+    th,td { padding:.45rem .7rem; text-align:left; vertical-align:top }
+    th { position:sticky; top:0; background:#e3ecf3; z-index:1; white-space:nowrap }
+    td { border-top:1px solid #dce3e8 }
+    td a { font-weight:650 }
+    small { display:block } .cycles { text-align:right; font-variant-numeric:tabular-nums }
+    tbody tr:hover { background:#f5f9fb } tr[aria-current] { background:#e7f1f8 }
+    [hidden] { display:none !important }
+    .viewer header { justify-content:space-between }
+    h2 { font-size:1.05rem; margin:0 }
+    iframe { display:block; background:white; width:100%; height:clamp(28rem,75vh,60rem); border:1px solid #bdcbd5; border-radius:5px }
+    details p { margin:.35rem 0 } summary { cursor:pointer; color:#175b8c }
+    :focus-visible { outline:2px solid #175b8c; outline-offset:2px }
+    @media(max-width:650px) { th,td { padding:.4rem .5rem } td { min-width:4rem } input { flex:1 1 100% } }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>8086 WaveDrom gallery</h1>
+    <nav aria-label="Galleries">
+      <a href="index.html" aria-current="page">Core and TIN</a>
+      <a href="halt/index.html">HLT</a>
+      <a href="wait/index.html">WAIT</a>
+    </nav>
+    <p>Selected captures covering bus transfers, prefetch, control flow, repeated strings, interrupts and traps.</p>
+    
+  </header>
+  <main>
+    <div class="controls">
+      <input type="search" id="search" aria-label="Search captures" placeholder="Search captures">
+      <select id="suite" aria-label="Filter suite">
+        <option value="">All suites</option>
+        <option value="v2">v2 (39)</option>
+        <option value="v2_undefined">v2_undefined (2)</option>
+        <option value="v2_tin">v2_tin (49)</option>
+        <option value="v2_tin_rep_prefix">
+          v2_tin_rep_prefix (10)
+        </option></select
+      >
+      <span id="count" role="status">100 captures</span>
+    </div>
+    <div class="table-scroll">
+      <table aria-label="Core and TIN captures">
+        <thead><tr><th scope="col">#</th><th scope="col">Instruction / focus</th><th scope="col">Source / test</th><th scope="col">Clocks</th><th scope="col">Observed features</th></tr></thead>
+        <tbody>
+          <tr
+            data-search="v2/e3.moo.gz 7 e484a8a5a97d1936545066a77ce6ab9ac7d97ded lock jcxz ffcfh conditional branches and loops prefix bytes f0; 1 queue flush events; taken branch (queue flushed); 6 initially queued bytes"
+            data-suite="v2"
+          >
+            <td>001</td>
+            <td>
+              <a href="001-v2-E3-test-7.html" target="capture">lock jcxz FFCFh</a
+              ><small>Conditional branches and loops</small>
+            </td>
+            <td>v2/E3.MOO.gz<small>Test 7</small></td>
+            <td class="cycles">20</td>
+            <td>
+              prefix bytes F0; 1 queue flush events; taken branch (queue
+              flushed); 6 initially queued bytes
+            </td>
+          </tr>
+          <tr
+            data-search="v2/60.moo.gz 2129 c5d83ad75a8f91cf019a2b106f1b26c0cf4ad7cc jo 0037h conditional branches and loops 8086 opcode alias 60; prefix bytes 36 3e 2e 3e 26 3e; fall-through (no queue flush); 5 initially queued bytes"
+            data-suite="v2"
+          >
+            <td>002</td>
+            <td>
+              <a href="002-v2-60-test-2129.html" target="capture">jo 0037h</a
+              ><small>Conditional branches and loops</small>
+            </td>
+            <td>v2/60.MOO.gz<small>Test 2129</small></td>
+            <td class="cycles">16</td>
+            <td>
+              8086 opcode alias 60; prefix bytes 36 3E 2E 3E 26 3E; fall-through
+              (no queue flush); 5 initially queued bytes
+            </td>
+          </tr>
+          <tr
+            data-search="v2/61.moo.gz 781 85cc941d892562c2276434a7180ae25cb24c3178 jno fff6h conditional branches and loops 8086 opcode alias 61; prefix bytes 2e 26 2e 3e 36 26; 1 queue flush events; taken branch (queue flushed); 6 initially queued bytes"
+            data-suite="v2"
+          >
+            <td>003</td>
+            <td>
+              <a href="003-v2-61-test-781.html" target="capture">jno FFF6h</a
+              ><small>Conditional branches and loops</small>
+            </td>
+            <td>v2/61.MOO.gz<small>Test 781</small></td>
+            <td class="cycles">31</td>
+            <td>
+              8086 opcode alias 61; prefix bytes 2E 26 2E 3E 36 26; 1 queue
+              flush events; taken branch (queue flushed); 6 initially queued
+              bytes
+            </td>
+          </tr>
+          <tr
+            data-search="v2/62.moo.gz 862 f2250ebfb3d182e9c39d892865a8bf3e7d9fa267 jb 0083h conditional branches and loops 8086 opcode alias 62; prefix bytes 36 3e 26 36 3e 2e; fall-through (no queue flush); 6 initially queued bytes"
+            data-suite="v2"
+          >
+            <td>004</td>
+            <td>
+              <a href="004-v2-62-test-862.html" target="capture">jb 0083h</a
+              ><small>Conditional branches and loops</small>
+            </td>
+            <td>v2/62.MOO.gz<small>Test 862</small></td>
+            <td class="cycles">16</td>
+            <td>
+              8086 opcode alias 62; prefix bytes 36 3E 26 36 3E 2E; fall-through
+              (no queue flush); 6 initially queued bytes
+            </td>
+          </tr>
+          <tr
+            data-search="v2/64.moo.gz 3030 b1bb705539fd7d98e9784f2b750ee657739c7f75 jz 007dh conditional branches and loops 8086 opcode alias 64; prefix bytes 2e 26 3e 3e 2e 36; 1 queue flush events; taken branch (queue flushed); 6 initially queued bytes"
+            data-suite="v2"
+          >
+            <td>005</td>
+            <td>
+              <a href="005-v2-64-test-3030.html" target="capture">jz 007Dh</a
+              ><small>Conditional branches and loops</small>
+            </td>
+            <td>v2/64.MOO.gz<small>Test 3030</small></td>
+            <td class="cycles">31</td>
+            <td>
+              8086 opcode alias 64; prefix bytes 2E 26 3E 3E 2E 36; 1 queue
+              flush events; taken branch (queue flushed); 6 initially queued
+              bytes
+            </td>
+          </tr>
+          <tr
+            data-search="v2/e2.moo.gz 2605 70eb116f892a507be6ac3519cfc2a0bde5d31243 loop 001eh conditional branches and loops fall-through (no queue flush); 6 initially queued bytes"
+            data-suite="v2"
+          >
+            <td>006</td>
+            <td>
+              <a href="006-v2-E2-test-2605.html" target="capture">loop 001Eh</a
+              ><small>Conditional branches and loops</small>
+            </td>
+            <td>v2/E2.MOO.gz<small>Test 2605</small></td>
+            <td class="cycles">5</td>
+            <td>fall-through (no queue flush); 6 initially queued bytes</td>
+          </tr>
+          <tr
+            data-search="v2/ff.3.moo.gz 3420 b131af09b6531685775884ced99085d458d3db9f lock call far [ss:bp+5de4h] calls, returns and control transfers lock# low during memory activity; 4 odd-address memory transfers; prefix bytes 36 f0 2e 36; 1 queue flush events; 5 initially queued bytes; 4 memory reads, 4 memory writes"
+            data-suite="v2"
+          >
+            <td>007</td>
+            <td>
+              <a href="007-v2-FF.3-test-3420.html" target="capture"
+                >lock call far [ss:bp+5DE4h]</a
+              ><small>Calls, returns and control transfers</small>
+            </td>
+            <td>v2/FF.3.MOO.gz<small>Test 3420</small></td>
+            <td class="cycles">71</td>
+            <td>
+              LOCK# low during memory activity; 4 odd-address memory transfers;
+              prefix bytes 36 F0 2E 36; 1 queue flush events; 5 initially queued
+              bytes; 4 memory reads, 4 memory writes
+            </td>
+          </tr>
+          <tr
+            data-search="v2/cd.moo.gz 31 289fbffc3560c2c0936bbcb604bdaefd1958c383 int 0 calls, returns and control transfers excp vector 0; 3 odd-address memory transfers; 1 queue flush events; 6 initially queued bytes; 2 memory reads, 6 memory writes"
+            data-suite="v2"
+          >
+            <td>008</td>
+            <td>
+              <a href="008-v2-CD-test-31.html" target="capture">int 0</a
+              ><small>Calls, returns and control transfers</small>
+            </td>
+            <td>v2/CD.MOO.gz<small>Test 31</small></td>
+            <td class="cycles">66</td>
+            <td>
+              EXCP vector 0; 3 odd-address memory transfers; 1 queue flush
+              events; 6 initially queued bytes; 2 memory reads, 6 memory writes
+            </td>
+          </tr>
+          <tr
+            data-search="v2/c8.moo.gz 589 f9bb7955f5e8f98108b14675d323b78f9fe37f73 retf dfbch calls, returns and control transfers 8086 opcode alias c8; 2 odd-address memory transfers; prefix bytes 2e 36 2e 3e 3e; 1 queue flush events; 5 initially queued bytes; 4 memory reads, 0 memory writes"
+            data-suite="v2"
+          >
+            <td>009</td>
+            <td>
+              <a href="009-v2-C8-test-589.html" target="capture">retf DFBCh</a
+              ><small>Calls, returns and control transfers</small>
+            </td>
+            <td>v2/C8.MOO.gz<small>Test 589</small></td>
+            <td class="cycles">46</td>
+            <td>
+              8086 opcode alias C8; 2 odd-address memory transfers; prefix bytes
+              2E 36 2E 3E 3E; 1 queue flush events; 5 initially queued bytes; 4
+              memory reads, 0 memory writes
+            </td>
+          </tr>
+          <tr
+            data-search="v2/c0.moo.gz 2634 a3e50c16ace9e9b20cb9c0185ceff785082717fe lock ret 9857h calls, returns and control transfers 8086 opcode alias c0; lock# low during memory activity; 1 odd-address memory transfers; prefix bytes f0 26 36 3e; 1 queue flush events; 6 initially queued bytes; 2 memory reads, 0 memory writes"
+            data-suite="v2"
+          >
+            <td>010</td>
+            <td>
+              <a href="010-v2-C0-test-2634.html" target="capture">lock ret 9857h</a
+              ><small>Calls, returns and control transfers</small>
+            </td>
+            <td>v2/C0.MOO.gz<small>Test 2634</small></td>
+            <td class="cycles">33</td>
+            <td>
+              8086 opcode alias C0; LOCK# low during memory activity; 1
+              odd-address memory transfers; prefix bytes F0 26 36 3E; 1 queue
+              flush events; 6 initially queued bytes; 2 memory reads, 0 memory
+              writes
+            </td>
+          </tr>
+          <tr
+            data-search="v2/9a.moo.gz 4397 ad5814ab5135e564fe43a3624f5ad59d4ea3477c call 6897h:29c1h calls, returns and control transfers 2 odd-address memory transfers; prefix bytes 26 2e 2e 26 3e; 1 queue flush events; 6 initially queued bytes; 0 memory reads, 4 memory writes"
+            data-suite="v2"
+          >
+            <td>011</td>
+            <td>
+              <a href="011-v2-9A-test-4397.html" target="capture">call 6897h:29C1h</a
+              ><small>Calls, returns and control transfers</small>
+            </td>
+            <td>v2/9A.MOO.gz<small>Test 4397</small></td>
+            <td class="cycles">49</td>
+            <td>
+              2 odd-address memory transfers; prefix bytes 26 2E 2E 26 3E; 1
+              queue flush events; 6 initially queued bytes; 0 memory reads, 4
+              memory writes
+            </td>
+          </tr>
+          <tr
+            data-search="v2/a4.moo.gz 647 17f5333640f29177b7f62aa235564e56bf7078e8 cs repne movsb string instructions 13 odd-address memory transfers; prefix bytes 3e f2 2e 2e; initial cx=13, df=0; 6 initially queued bytes; 13 memory reads, 13 memory writes"
+            data-suite="v2"
+          >
+            <td>012</td>
+            <td>
+              <a href="012-v2-A4-test-647.html" target="capture">cs repne movsb</a
+              ><small>String instructions</small>
+            </td>
+            <td>v2/A4.MOO.gz<small>Test 647</small></td>
+            <td class="cycles">238</td>
+            <td>
+              13 odd-address memory transfers; prefix bytes 3E F2 2E 2E; initial
+              CX=13, DF=0; 6 initially queued bytes; 13 memory reads, 13 memory
+              writes
+            </td>
+          </tr>
+          <tr
+            data-search="v2/a5.moo.gz 647 f062003ca894e268723bdca0681d893d4f0f5e82 cs repne movsw string instructions 8 odd-address memory transfers; prefix bytes f2 2e 2e 2e; initial cx=8, df=0; 6 initially queued bytes; 16 memory reads, 8 memory writes"
+            data-suite="v2"
+          >
+            <td>013</td>
+            <td>
+              <a href="013-v2-A5-test-647.html" target="capture">cs repne movsw</a
+              ><small>String instructions</small>
+            </td>
+            <td>v2/A5.MOO.gz<small>Test 647</small></td>
+            <td class="cycles">185</td>
+            <td>
+              8 odd-address memory transfers; prefix bytes F2 2E 2E 2E; initial
+              CX=8, DF=0; 6 initially queued bytes; 16 memory reads, 8 memory
+              writes
+            </td>
+          </tr>
+          <tr
+            data-search="v2/aa.moo.gz 15 f0160a61525585c3465f682fea2bc2459e18dd25 rep stosb string instructions 13 odd-address memory transfers; prefix bytes 3e 2e f3 36; initial cx=26, df=1; 5 initially queued bytes; 0 memory reads, 26 memory writes"
+            data-suite="v2"
+          >
+            <td>014</td>
+            <td>
+              <a href="014-v2-AA-test-15.html" target="capture">rep stosb</a
+              ><small>String instructions</small>
+            </td>
+            <td>v2/AA.MOO.gz<small>Test 15</small></td>
+            <td class="cycles">277</td>
+            <td>
+              13 odd-address memory transfers; prefix bytes 3E 2E F3 36; initial
+              CX=26, DF=1; 5 initially queued bytes; 0 memory reads, 26 memory
+              writes
+            </td>
+          </tr>
+          <tr
+            data-search="v2/ad.moo.gz 3014 fbd8bb7e3329ed3c0eeb17cb3b5b5349abbb8c47 es repne lodsw string instructions 13 odd-address memory transfers; prefix bytes 36 f2 3e 26; initial cx=13, df=0; 5 initially queued bytes; 26 memory reads, 0 memory writes"
+            data-suite="v2"
+          >
+            <td>015</td>
+            <td>
+              <a href="015-v2-AD-test-3014.html" target="capture">es repne lodsw</a
+              ><small>String instructions</small>
+            </td>
+            <td>v2/AD.MOO.gz<small>Test 3014</small></td>
+            <td class="cycles">238</td>
+            <td>
+              13 odd-address memory transfers; prefix bytes 36 F2 3E 26; initial
+              CX=13, DF=0; 5 initially queued bytes; 26 memory reads, 0 memory
+              writes
+            </td>
+          </tr>
+          <tr
+            data-search="v2/ac.moo.gz 1171 292ce165a24e76b952adf2cd4d798cefee353547 lock rep lodsb string instructions lock# low during memory activity; 16 odd-address memory transfers; prefix bytes f0 f3 26 3e; initial cx=31, df=1; 5 initially queued bytes; 31 memory reads, 0 memory writes"
+            data-suite="v2"
+          >
+            <td>016</td>
+            <td>
+              <a href="016-v2-AC-test-1171.html" target="capture">lock rep lodsb</a
+              ><small>String instructions</small>
+            </td>
+            <td>v2/AC.MOO.gz<small>Test 1171</small></td>
+            <td class="cycles">420</td>
+            <td>
+              LOCK# low during memory activity; 16 odd-address memory transfers;
+              prefix bytes F0 F3 26 3E; initial CX=31, DF=1; 5 initially queued
+              bytes; 31 memory reads, 0 memory writes
+            </td>
+          </tr>
+          <tr
+            data-search="v2/a7.moo.gz 3370 01e1c289537e5667dc53cdec1238542f0f2cbd0e es repne cmpsw string instructions prefix bytes 2e 36 f2 26; initial cx=11, df=1; 5 initially queued bytes; 22 memory reads, 0 memory writes"
+            data-suite="v2"
+          >
+            <td>017</td>
+            <td>
+              <a href="017-v2-A7-test-3370.html" target="capture">es repne cmpsw</a
+              ><small>String instructions</small>
+            </td>
+            <td>v2/A7.MOO.gz<small>Test 3370</small></td>
+            <td class="cycles">259</td>
+            <td>
+              prefix bytes 2E 36 F2 26; initial CX=11, DF=1; 5 initially queued
+              bytes; 22 memory reads, 0 memory writes
+            </td>
+          </tr>
+          <tr
+            data-search="v2/af.moo.gz 916 caf1188a5edb39d119ca1732be0f23215c11619c repne scasw string instructions prefix bytes 3e f2 3e 3e 26; initial cx=16, df=0; 6 initially queued bytes; 16 memory reads, 0 memory writes"
+            data-suite="v2"
+          >
+            <td>018</td>
+            <td>
+              <a href="018-v2-AF-test-916.html" target="capture">repne scasw</a
+              ><small>String instructions</small>
+            </td>
+            <td>v2/AF.MOO.gz<small>Test 916</small></td>
+            <td class="cycles">259</td>
+            <td>
+              prefix bytes 3E F2 3E 3E 26; initial CX=16, DF=0; 6 initially
+              queued bytes; 16 memory reads, 0 memory writes
+            </td>
+          </tr>
+          <tr
+            data-search="v2/ab.moo.gz 0 6dcaa77e5fb1ef77c44731b5a33f19a33351c0bb stosw string instructions 1 odd-address memory transfers; 5 initially queued bytes; 0 memory reads, 2 memory writes"
+            data-suite="v2"
+          >
+            <td>019</td>
+            <td>
+              <a href="019-v2-AB-test-0.html" target="capture">stosw</a
+              ><small>String instructions</small>
+            </td>
+            <td>v2/AB.MOO.gz<small>Test 0</small></td>
+            <td class="cycles">16</td>
+            <td>
+              1 odd-address memory transfers; 5 initially queued bytes; 0 memory
+              reads, 2 memory writes
+            </td>
+          </tr>
+          <tr
+            data-search="v2/f6.7.moo.gz 873 6baafdb03b8819dfedfbcd33acac68fed445eae9 idiv byte [ds:bx+si+4968h] arithmetic, shifts and decimal adjust excp vector 0; 4 odd-address memory transfers; 1 queue flush events; 6 initially queued bytes; 3 memory reads, 6 memory writes"
+            data-suite="v2"
+          >
+            <td>020</td>
+            <td>
+              <a href="020-v2-F6.7-test-873.html" target="capture">idiv byte [ds:bx+si+4968h]</a
+              ><small>Arithmetic, shifts and decimal adjust</small>
+            </td>
+            <td>v2/F6.7.MOO.gz<small>Test 873</small></td>
+            <td class="cycles">180</td>
+            <td>
+              EXCP vector 0; 4 odd-address memory transfers; 1 queue flush
+              events; 6 initially queued bytes; 3 memory reads, 6 memory writes
+            </td>
+          </tr>
+          <tr
+            data-search="v2/f7.6.moo.gz 4447 294d8beb6b2ab8e187582c85e62de28070162b0e div word [ss:bx+si-27h] arithmetic, shifts and decimal adjust excp vector 0; 4 odd-address memory transfers; prefix bytes 26 3e 26 26 36; 1 queue flush events; 6 initially queued bytes; 4 memory reads, 6 memory writes"
+            data-suite="v2"
+          >
+            <td>021</td>
+            <td>
+              <a href="021-v2-F7.6-test-4447.html" target="capture">div word [ss:bx+si-27h]</a
+              ><small>Arithmetic, shifts and decimal adjust</small>
+            </td>
+            <td>v2/F7.6.MOO.gz<small>Test 4447</small></td>
+            <td class="cycles">102</td>
+            <td>
+              EXCP vector 0; 4 odd-address memory transfers; prefix bytes 26 3E
+              26 26 36; 1 queue flush events; 6 initially queued bytes; 4 memory
+              reads, 6 memory writes
+            </td>
+          </tr>
+          <tr
+            data-search="v2/f7.5.moo.gz 90 627f9f6354e03da436b355e51d51b0aa16bf4838 imul word [es:bp+di-8bch] arithmetic, shifts and decimal adjust 1 odd-address memory transfers; prefix bytes 26 3e 36 f3 36 26; initial cx=38598, df=0; 5 initially queued bytes; 2 memory reads, 0 memory writes"
+            data-suite="v2"
+          >
+            <td>022</td>
+            <td>
+              <a href="022-v2-F7.5-test-90.html" target="capture">imul word [es:bp+di-8BCh]</a
+              ><small>Arithmetic, shifts and decimal adjust</small>
+            </td>
+            <td>v2/F7.5.MOO.gz<small>Test 90</small></td>
+            <td class="cycles">181</td>
+            <td>
+              1 odd-address memory transfers; prefix bytes 26 3E 36 F3 36 26;
+              initial CX=38598, DF=0; 5 initially queued bytes; 2 memory reads,
+              0 memory writes
+            </td>
+          </tr>
+          <tr
+            data-search="v2/f6.4.moo.gz 2918 b070519d92b84bcaa7f563d9f09ecdeb1808dc89 mul byte [ds:bx+di-22f4h] arithmetic, shifts and decimal adjust 1 odd-address memory transfers; 6 initially queued bytes; 1 memory reads, 0 memory writes"
+            data-suite="v2"
+          >
+            <td>023</td>
+            <td>
+              <a href="023-v2-F6.4-test-2918.html" target="capture">mul byte [ds:bx+di-22F4h]</a
+              ><small>Arithmetic, shifts and decimal adjust</small>
+            </td>
+            <td>v2/F6.4.MOO.gz<small>Test 2918</small></td>
+            <td class="cycles">95</td>
+            <td>
+              1 odd-address memory transfers; 6 initially queued bytes; 1 memory
+              reads, 0 memory writes
+            </td>
+          </tr>
+          <tr
+            data-search="v2/d2.0.moo.gz 10 0812e2392e04b6b6d955df42621735700b150c8d rol byte [ds:68e5h],cl arithmetic, shifts and decimal adjust 2 odd-address memory transfers; 6 initially queued bytes; 1 memory reads, 1 memory writes"
+            data-suite="v2"
+          >
+            <td>024</td>
+            <td>
+              <a href="024-v2-D2.0-test-10.html" target="capture">rol byte [ds:68E5h],cl</a
+              ><small>Arithmetic, shifts and decimal adjust</small>
+            </td>
+            <td>v2/D2.0.MOO.gz<small>Test 10</small></td>
+            <td class="cycles">279</td>
+            <td>
+              2 odd-address memory transfers; 6 initially queued bytes; 1 memory
+              reads, 1 memory writes
+            </td>
+          </tr>
+          <tr
+            data-search="v2/d3.1.moo.gz 3 961f7020b3d30e9ee1025524f70d8712fc89352e ror word [ds:68e5h],cl arithmetic, shifts and decimal adjust 2 odd-address memory transfers; 6 initially queued bytes; 2 memory reads, 2 memory writes"
+            data-suite="v2"
+          >
+            <td>025</td>
+            <td>
+              <a href="025-v2-D3.1-test-3.html" target="capture">ror word [ds:68E5h],cl</a
+              ><small>Arithmetic, shifts and decimal adjust</small>
+            </td>
+            <td>v2/D3.1.MOO.gz<small>Test 3</small></td>
+            <td class="cycles">287</td>
+            <td>
+              2 odd-address memory transfers; 6 initially queued bytes; 2 memory
+              reads, 2 memory writes
+            </td>
+          </tr>
+          <tr
+            data-search="v2/d4.moo.gz 215 00efb7c0306c68a99bf66d25f01797a3a7f5279d aam 0 arithmetic, shifts and decimal adjust excp vector 0; 3 odd-address memory transfers; 1 queue flush events; 6 initially queued bytes; 2 memory reads, 6 memory writes"
+            data-suite="v2"
+          >
+            <td>026</td>
+            <td>
+              <a href="026-v2-D4-test-215.html" target="capture">aam 0</a
+              ><small>Arithmetic, shifts and decimal adjust</small>
+            </td>
+            <td>v2/D4.MOO.gz<small>Test 215</small></td>
+            <td class="cycles">70</td>
+            <td>
+              EXCP vector 0; 3 odd-address memory transfers; 1 queue flush
+              events; 6 initially queued bytes; 2 memory reads, 6 memory writes
+            </td>
+          </tr>
+          <tr
+            data-search="v2/d5.moo.gz 15 3d17f892a96ebfe17657fa188044f9d6e2fa7b41 aad ffh arithmetic, shifts and decimal adjust 6 initially queued bytes"
+            data-suite="v2"
+          >
+            <td>027</td>
+            <td>
+              <a href="027-v2-D5-test-15.html" target="capture">aad FFh</a
+              ><small>Arithmetic, shifts and decimal adjust</small>
+            </td>
+            <td>v2/D5.MOO.gz<small>Test 15</small></td>
+            <td class="cycles">67</td>
+            <td>6 initially queued bytes</td>
+          </tr>
+          <tr
+            data-search="v2/87.moo.gz 73 1c9fd5194ea11ac6f91d8eb1d0543ffc92db0022 xchg ax,[ss:bp+si-61fdh] memory and bus transfers 2 odd-address memory transfers; 6 initially queued bytes; 2 memory reads, 2 memory writes"
+            data-suite="v2"
+          >
+            <td>028</td>
+            <td>
+              <a href="028-v2-87-test-73.html" target="capture">xchg ax,[ss:bp+si-61FDh]</a
+              ><small>Memory and bus transfers</small>
+            </td>
+            <td>v2/87.MOO.gz<small>Test 73</small></td>
+            <td class="cycles">38</td>
+            <td>
+              2 odd-address memory transfers; 6 initially queued bytes; 2 memory
+              reads, 2 memory writes
+            </td>
+          </tr>
+          <tr
+            data-search="v2_undefined/core/c6.moo.gz 178 c6d9d02530f607386b2253332d29f7ad68f1cb36 mov byte [ss:bp+si-53h],cdh memory and bus transfers 1 odd-address memory transfers; 6 initially queued bytes; 0 memory reads, 1 memory writes"
+            data-suite="v2_undefined"
+          >
+            <td>029</td>
+            <td>
+              <a href="029-v2-C6-test-202.html" target="capture">mov byte [ss:bp+si-53h],CDh</a
+              ><small>Memory and bus transfers</small>
+            </td>
+            <td>v2_undefined/core/C6.MOO.gz<small>Test 178</small></td>
+            <td class="cycles">23</td>
+            <td>
+              1 odd-address memory transfers; 6 initially queued bytes; 0 memory
+              reads, 1 memory writes
+            </td>
+          </tr>
+          <tr
+            data-search="v2/c4.moo.gz 10 7301a805275af05131d89c0782db70d418c5c892 les bp,[ss:bp+si+6114h] memory and bus transfers 2 odd-address memory transfers; 6 initially queued bytes; 4 memory reads, 0 memory writes"
+            data-suite="v2"
+          >
+            <td>030</td>
+            <td>
+              <a href="030-v2-C4-test-10.html" target="capture">les bp,[ss:bp+si+6114h]</a
+              ><small>Memory and bus transfers</small>
+            </td>
+            <td>v2/C4.MOO.gz<small>Test 10</small></td>
+            <td class="cycles">37</td>
+            <td>
+              2 odd-address memory transfers; 6 initially queued bytes; 4 memory
+              reads, 0 memory writes
+            </td>
+          </tr>
+          <tr
+            data-search="v2/c5.moo.gz 2 80adf3c49c4d3660ac22cccfd3d159e4246ed2a1 lds bp,[ss:bp+si+6114h] memory and bus transfers 2 odd-address memory transfers; 6 initially queued bytes; 4 memory reads, 0 memory writes"
+            data-suite="v2"
+          >
+            <td>031</td>
+            <td>
+              <a href="031-v2-C5-test-2.html" target="capture">lds bp,[ss:bp+si+6114h]</a
+              ><small>Memory and bus transfers</small>
+            </td>
+            <td>v2/C5.MOO.gz<small>Test 2</small></td>
+            <td class="cycles">37</td>
+            <td>
+              2 odd-address memory transfers; 6 initially queued bytes; 4 memory
+              reads, 0 memory writes
+            </td>
+          </tr>
+          <tr
+            data-search="v2/d7.moo.gz 9 005a0a404d06e931e42f39bb32bae4a69293da98 xlatb memory and bus transfers 1 odd-address memory transfers; 5 initially queued bytes; 1 memory reads, 0 memory writes"
+            data-suite="v2"
+          >
+            <td>032</td>
+            <td>
+              <a href="032-v2-D7-test-9.html" target="capture">xlatb</a
+              ><small>Memory and bus transfers</small>
+            </td>
+            <td>v2/D7.MOO.gz<small>Test 9</small></td>
+            <td class="cycles">12</td>
+            <td>
+              1 odd-address memory transfers; 5 initially queued bytes; 1 memory
+              reads, 0 memory writes
+            </td>
+          </tr>
+          <tr
+            data-search="v2/86.moo.gz 65 9b2b1409d2dbb048f3ae4dc0b4a1cd837400c83c xchg al,[ss:bp+si-61fdh] memory and bus transfers 2 odd-address memory transfers; 6 initially queued bytes; 1 memory reads, 1 memory writes"
+            data-suite="v2"
+          >
+            <td>033</td>
+            <td>
+              <a href="033-v2-86-test-65.html" target="capture">xchg al,[ss:bp+si-61FDh]</a
+              ><small>Memory and bus transfers</small>
+            </td>
+            <td>v2/86.MOO.gz<small>Test 65</small></td>
+            <td class="cycles">30</td>
+            <td>
+              2 odd-address memory transfers; 6 initially queued bytes; 1 memory
+              reads, 1 memory writes
+            </td>
+          </tr>
+          <tr
+            data-search="v2/e7.moo.gz 1 d3308d08d3c7b74a0c91725d14c089c39267e7b4 out 3,ax i/o transfers 0 i/o reads, 2 i/o writes; 5 initially queued bytes"
+            data-suite="v2"
+          >
+            <td>034</td>
+            <td>
+              <a href="034-v2-E7-test-1.html" target="capture">out 3,ax</a
+              ><small>I/O transfers</small>
+            </td>
+            <td>v2/E7.MOO.gz<small>Test 1</small></td>
+            <td class="cycles">15</td>
+            <td>0 I/O reads, 2 I/O writes; 5 initially queued bytes</td>
+          </tr>
+          <tr
+            data-search="v2/e5.moo.gz 0 b7e6d7ad7d1d0b556ec7e12e76b9e27edbfcfadd in ax,7dh i/o transfers 2 i/o reads, 0 i/o writes; 6 initially queued bytes"
+            data-suite="v2"
+          >
+            <td>035</td>
+            <td>
+              <a href="035-v2-E5-test-0.html" target="capture">in ax,7Dh</a
+              ><small>I/O transfers</small>
+            </td>
+            <td>v2/E5.MOO.gz<small>Test 0</small></td>
+            <td class="cycles">14</td>
+            <td>2 I/O reads, 0 I/O writes; 6 initially queued bytes</td>
+          </tr>
+          <tr
+            data-search="v2/e6.moo.gz 0 b486cd77d104d6dd4091a24e37208f355945241d out b5h,al i/o transfers 0 i/o reads, 1 i/o writes; 5 initially queued bytes"
+            data-suite="v2"
+          >
+            <td>036</td>
+            <td>
+              <a href="036-v2-E6-test-0.html" target="capture">out B5h,al</a
+              ><small>I/O transfers</small>
+            </td>
+            <td>v2/E6.MOO.gz<small>Test 0</small></td>
+            <td class="cycles">11</td>
+            <td>0 I/O reads, 1 I/O writes; 5 initially queued bytes</td>
+          </tr>
+          <tr
+            data-search="v2/54.moo.gz 26 da41ae0c7f62a3a7bc44f2e45c8964b04a3663ad push sp stack and flags 1 odd-address memory transfers; 5 initially queued bytes; 0 memory reads, 2 memory writes"
+            data-suite="v2"
+          >
+            <td>037</td>
+            <td>
+              <a href="037-v2-54-test-26.html" target="capture">push sp</a
+              ><small>Stack and flags</small>
+            </td>
+            <td>v2/54.MOO.gz<small>Test 26</small></td>
+            <td class="cycles">15</td>
+            <td>
+              1 odd-address memory transfers; 5 initially queued bytes; 0 memory
+              reads, 2 memory writes
+            </td>
+          </tr>
+          <tr
+            data-search="v2/0f.moo.gz 7 e209ddd10f07c408fc131b10e90f583f2869bb12 pop cs stack and flags 1 odd-address memory transfers; 6 initially queued bytes; 2 memory reads, 0 memory writes"
+            data-suite="v2"
+          >
+            <td>038</td>
+            <td>
+              <a href="038-v2-0F-test-7.html" target="capture">pop cs</a
+              ><small>Stack and flags</small>
+            </td>
+            <td>v2/0F.MOO.gz<small>Test 7</small></td>
+            <td class="cycles">12</td>
+            <td>
+              1 odd-address memory transfers; 6 initially queued bytes; 2 memory
+              reads, 0 memory writes
+            </td>
+          </tr>
+          <tr
+            data-search="v2/9d.moo.gz 8 e08de8115c4e99f4dd07f7c08085b1e4f3dd9b0a popf stack and flags initial if=1; 1 odd-address memory transfers; 5 initially queued bytes; 2 memory reads, 0 memory writes"
+            data-suite="v2"
+          >
+            <td>039</td>
+            <td>
+              <a href="039-v2-9D-test-8.html" target="capture">popf</a
+              ><small>Stack and flags</small>
+            </td>
+            <td>v2/9D.MOO.gz<small>Test 8</small></td>
+            <td class="cycles">12</td>
+            <td>
+              initial IF=1; 1 odd-address memory transfers; 5 initially queued
+              bytes; 2 memory reads, 0 memory writes
+            </td>
+          </tr>
+          <tr
+            data-search="v2/17.moo.gz 27 615d7d4b8f88b9eaf2b0b21ed14f1d3de45688df pop ss stack and flags 1 odd-address memory transfers; 5 initially queued bytes; 2 memory reads, 0 memory writes"
+            data-suite="v2"
+          >
+            <td>040</td>
+            <td>
+              <a href="040-v2-17-test-27.html" target="capture">pop ss</a
+              ><small>Stack and flags</small>
+            </td>
+            <td>v2/17.MOO.gz<small>Test 27</small></td>
+            <td class="cycles">12</td>
+            <td>
+              1 odd-address memory transfers; 5 initially queued bytes; 2 memory
+              reads, 0 memory writes
+            </td>
+          </tr>
+          <tr
+            data-search="v2_tin/fb.moo.gz 866 1a4324243ca518e830f77ae964bd154ea13fcfc0 sti intr acknowledgement 2 inta bus cycles; intr first high at cycle 6; initial if=0; excp vector 32; 1 nop queue reads before inta; 3 odd-address memory transfers; 1 queue flush events; empty initial queue; 2 memory reads, 6 memory writes"
+            data-suite="v2_tin"
+          >
+            <td>041</td>
+            <td>
+              <a href="041-v2_tin-FB-test-866.html" target="capture">sti</a
+              ><small>INTR acknowledgement</small>
+            </td>
+            <td>v2_tin/FB.MOO.gz<small>Test 866</small></td>
+            <td class="cycles">85</td>
+            <td>
+              2 INTA bus cycles; INTR first high at cycle 6; initial IF=0; EXCP
+              vector 32; 1 NOP queue reads before INTA; 3 odd-address memory
+              transfers; 1 queue flush events; empty initial queue; 2 memory
+              reads, 6 memory writes
+            </td>
+          </tr>
+          <tr
+            data-search="v2_undefined/tin_cycle/8e.moo.gz 254 3bb12a3a58e8eb341522753f93b71c565a9b5c35 mov ss,[ss:bp+si-55h] intr acknowledgement 2 inta bus cycles; intr first high at cycle 10; excp vector 32; 1 nop queue reads before inta; 1 odd-address memory transfers; 1 queue flush events; empty initial queue; 4 memory reads, 3 memory writes"
+            data-suite="v2_undefined"
+          >
+            <td>042</td>
+            <td>
+              <a href="042-v2_tin-8E-test-506.html" target="capture">mov ss,[ss:bp+si-55h]</a
+              ><small>INTR acknowledgement</small>
+            </td>
+            <td>v2_undefined/tin_cycle/8E.MOO.gz<small>Test 254</small></td>
+            <td class="cycles">97</td>
+            <td>
+              2 INTA bus cycles; INTR first high at cycle 10; EXCP vector 32; 1
+              NOP queue reads before INTA; 1 odd-address memory transfers; 1
+              queue flush events; empty initial queue; 4 memory reads, 3 memory
+              writes
+            </td>
+          </tr>
+          <tr
+            data-search="v2_tin/cf.moo.gz 170 381e3529a7bb98316c3bceee80d7dbdcf68a599e iret intr acknowledgement 2 inta bus cycles; intr first high at cycle 37; initial if=0; excp vector 1; 1 nop queue reads before inta; 3 queue flush events; empty initial queue; 7 memory reads, 6 memory writes"
+            data-suite="v2_tin"
+          >
+            <td>043</td>
+            <td>
+              <a href="043-v2_tin-CF-test-170.html" target="capture">iret</a
+              ><small>INTR acknowledgement</small>
+            </td>
+            <td>v2_tin/CF.MOO.gz<small>Test 170</small></td>
+            <td class="cycles">153</td>
+            <td>
+              2 INTA bus cycles; INTR first high at cycle 37; initial IF=0; EXCP
+              vector 1; 1 NOP queue reads before INTA; 3 queue flush events;
+              empty initial queue; 7 memory reads, 6 memory writes
+            </td>
+          </tr>
+          <tr
+            data-search="v2_tin/9d.moo.gz 122 31dd1635a55aff9eeea0121c0ac8a8ada96bbb80 popf intr acknowledgement 2 inta bus cycles; intr first high at cycle 12; initial if=0; excp vector 1; 1 nop queue reads before inta; 7 odd-address memory transfers; 2 queue flush events; empty initial queue; 6 memory reads, 12 memory writes"
+            data-suite="v2_tin"
+          >
+            <td>044</td>
+            <td>
+              <a href="044-v2_tin-9D-test-122.html" target="capture">popf</a
+              ><small>INTR acknowledgement</small>
+            </td>
+            <td>v2_tin/9D.MOO.gz<small>Test 122</small></td>
+            <td class="cycles">158</td>
+            <td>
+              2 INTA bus cycles; INTR first high at cycle 12; initial IF=0; EXCP
+              vector 1; 1 NOP queue reads before INTA; 7 odd-address memory
+              transfers; 2 queue flush events; empty initial queue; 6 memory
+              reads, 12 memory writes
+            </td>
+          </tr>
+          <tr
+            data-search="v2_tin/17.moo.gz 130 0612246f935fb30cb0058e2680c11d3e7e973ecf pop ss intr acknowledgement 2 inta bus cycles; intr first high at cycle 7; excp vector 32; 1 nop queue reads before inta; 4 odd-address memory transfers; 1 queue flush events; empty initial queue; 4 memory reads, 6 memory writes"
+            data-suite="v2_tin"
+          >
+            <td>045</td>
+            <td>
+              <a href="045-v2_tin-17-test-130.html" target="capture">pop ss</a
+              ><small>INTR acknowledgement</small>
+            </td>
+            <td>v2_tin/17.MOO.gz<small>Test 130</small></td>
+            <td class="cycles">95</td>
+            <td>
+              2 INTA bus cycles; INTR first high at cycle 7; EXCP vector 32; 1
+              NOP queue reads before INTA; 4 odd-address memory transfers; 1
+              queue flush events; empty initial queue; 4 memory reads, 6 memory
+              writes
+            </td>
+          </tr>
+          <tr
+            data-search="v2_tin/81.2.moo.gz 66 3a1510d3998cb702d14f368a64bfcd84a2718217 adc word [ds:bx+si-dh],f6bfh intr acknowledgement 2 inta bus cycles; intr first high at cycle 44; excp vector 32; 1 nop queue reads before inta; 5 odd-address memory transfers; 1 queue flush events; empty initial queue; 4 memory reads, 8 memory writes"
+            data-suite="v2_tin"
+          >
+            <td>046</td>
+            <td>
+              <a href="046-v2_tin-81.2-test-66.html" target="capture"
+                >adc word [ds:bx+si-Dh],F6BFh</a
+              ><small>INTR acknowledgement</small>
+            </td>
+            <td>v2_tin/81.2.MOO.gz<small>Test 66</small></td>
+            <td class="cycles">121</td>
+            <td>
+              2 INTA bus cycles; INTR first high at cycle 44; EXCP vector 32; 1
+              NOP queue reads before INTA; 5 odd-address memory transfers; 1
+              queue flush events; empty initial queue; 4 memory reads, 8 memory
+              writes
+            </td>
+          </tr>
+          <tr
+            data-search="v2_tin/d0.5.moo.gz 506 4dbfb2b6705019bad6a8853b10aa353b89df8821 shr byte [ds:bx+di+582bh],1 intr acknowledgement 2 inta bus cycles; intr first high at cycle 35; excp vector 32; 1 nop queue reads before inta; 3 odd-address memory transfers; 1 queue flush events; empty initial queue; 3 memory reads, 7 memory writes"
+            data-suite="v2_tin"
+          >
+            <td>047</td>
+            <td>
+              <a href="047-v2_tin-D0.5-test-506.html" target="capture"
+                >shr byte [ds:bx+di+582Bh],1</a
+              ><small>INTR acknowledgement</small>
+            </td>
+            <td>v2_tin/D0.5.MOO.gz<small>Test 506</small></td>
+            <td class="cycles">112</td>
+            <td>
+              2 INTA bus cycles; INTR first high at cycle 35; EXCP vector 32; 1
+              NOP queue reads before INTA; 3 odd-address memory transfers; 1
+              queue flush events; empty initial queue; 3 memory reads, 7 memory
+              writes
+            </td>
+          </tr>
+          <tr
+            data-search="v2_tin/19.moo.gz 98 18db496149a7f554089be0c5ae20ad4e8abf06d2 sbb [ds:si-71h],di intr acknowledgement 2 inta bus cycles; intr first high at cycle 41; excp vector 32; 1 nop queue reads before inta; 2 odd-address memory transfers; 1 queue flush events; empty initial queue; 4 memory reads, 5 memory writes"
+            data-suite="v2_tin"
+          >
+            <td>048</td>
+            <td>
+              <a href="048-v2_tin-19-test-98.html" target="capture">sbb [ds:si-71h],di</a
+              ><small>INTR acknowledgement</small>
+            </td>
+            <td>v2_tin/19.MOO.gz<small>Test 98</small></td>
+            <td class="cycles">106</td>
+            <td>
+              2 INTA bus cycles; INTR first high at cycle 41; EXCP vector 32; 1
+              NOP queue reads before INTA; 2 odd-address memory transfers; 1
+              queue flush events; empty initial queue; 4 memory reads, 5 memory
+              writes
+            </td>
+          </tr>
+          <tr
+            data-search="v2_tin/6c.moo.gz 194 9450478dd7884d1675a90dcbf17ad656a79e4bdd jl 005ch intr acknowledgement 8086 opcode alias 6c; 2 inta bus cycles; intr first high at cycle 22; excp vector 32; 1 nop queue reads before inta; 3 odd-address memory transfers; 2 queue flush events; empty initial queue; 2 memory reads, 6 memory writes"
+            data-suite="v2_tin"
+          >
+            <td>049</td>
+            <td>
+              <a href="049-v2_tin-6C-test-194.html" target="capture">jl 005Ch</a
+              ><small>INTR acknowledgement</small>
+            </td>
+            <td>v2_tin/6C.MOO.gz<small>Test 194</small></td>
+            <td class="cycles">99</td>
+            <td>
+              8086 opcode alias 6C; 2 INTA bus cycles; INTR first high at cycle
+              22; EXCP vector 32; 1 NOP queue reads before INTA; 3 odd-address
+              memory transfers; 2 queue flush events; empty initial queue; 2
+              memory reads, 6 memory writes
+            </td>
+          </tr>
+          <tr
+            data-search="v2_tin/08.moo.gz 2 6fac6d1620d0f2e4add3f6fa8b1a0e8ad83225dc or [ds:bx+3aach],bh intr acknowledgement 2 inta bus cycles; intr first high at cycle 33; excp vector 32; 1 nop queue reads before inta; 2 odd-address memory transfers; 1 queue flush events; empty initial queue; 3 memory reads, 4 memory writes"
+            data-suite="v2_tin"
+          >
+            <td>050</td>
+            <td>
+              <a href="050-v2_tin-08-test-2.html" target="capture">or [ds:bx+3AACh],bh</a
+              ><small>INTR acknowledgement</small>
+            </td>
+            <td>v2_tin/08.MOO.gz<small>Test 2</small></td>
+            <td class="cycles">98</td>
+            <td>
+              2 INTA bus cycles; INTR first high at cycle 33; EXCP vector 32; 1
+              NOP queue reads before INTA; 2 odd-address memory transfers; 1
+              queue flush events; empty initial queue; 3 memory reads, 4 memory
+              writes
+            </td>
+          </tr>
+          <tr
+            data-search="v2_tin/9c.moo.gz 1626 d38f6124d5d4ee13c1c8ec21dfe7fbf292eaa758 pushf intr acknowledgement 2 inta bus cycles; intr first high at cycle 18; excp vector 32; 1 nop queue reads before inta; 4 odd-address memory transfers; 1 queue flush events; empty initial queue; 2 memory reads, 8 memory writes"
+            data-suite="v2_tin"
+          >
+            <td>051</td>
+            <td>
+              <a href="051-v2_tin-9C-test-1626.html" target="capture">pushf</a
+              ><small>INTR acknowledgement</small>
+            </td>
+            <td>v2_tin/9C.MOO.gz<small>Test 1626</small></td>
+            <td class="cycles">95</td>
+            <td>
+              2 INTA bus cycles; INTR first high at cycle 18; EXCP vector 32; 1
+              NOP queue reads before INTA; 4 odd-address memory transfers; 1
+              queue flush events; empty initial queue; 2 memory reads, 8 memory
+              writes
+            </td>
+          </tr>
+          <tr
+            data-search="v2_tin/38.moo.gz 122 24492184cecdf475e6020f0194977a211206232b cmp [ss:bp+5219h],al intr acknowledgement 2 inta bus cycles; intr first high at cycle 26; excp vector 32; 1 nop queue reads before inta; 1 odd-address memory transfers; 1 queue flush events; empty initial queue; 3 memory reads, 3 memory writes"
+            data-suite="v2_tin"
+          >
+            <td>052</td>
+            <td>
+              <a href="052-v2_tin-38-test-122.html" target="capture">cmp [ss:bp+5219h],al</a
+              ><small>INTR acknowledgement</small>
+            </td>
+            <td>v2_tin/38.MOO.gz<small>Test 122</small></td>
+            <td class="cycles">92</td>
+            <td>
+              2 INTA bus cycles; INTR first high at cycle 26; EXCP vector 32; 1
+              NOP queue reads before INTA; 1 odd-address memory transfers; 1
+              queue flush events; empty initial queue; 3 memory reads, 3 memory
+              writes
+            </td>
+          </tr>
+          <tr
+            data-search="v2_tin/00.moo.gz 58 643d51ed68c962a4679680996398e4db83a1c011 add [ds:bx+si+9],bh intr acknowledgement 2 inta bus cycles; intr first high at cycle 31; excp vector 32; 1 nop queue reads before inta; 3 odd-address memory transfers; 1 queue flush events; empty initial queue; 3 memory reads, 7 memory writes"
+            data-suite="v2_tin"
+          >
+            <td>053</td>
+            <td>
+              <a href="053-v2_tin-00-test-58.html" target="capture">add [ds:bx+si+9],bh</a
+              ><small>INTR acknowledgement</small>
+            </td>
+            <td>v2_tin/00.MOO.gz<small>Test 58</small></td>
+            <td class="cycles">108</td>
+            <td>
+              2 INTA bus cycles; INTR first high at cycle 31; EXCP vector 32; 1
+              NOP queue reads before INTA; 3 odd-address memory transfers; 1
+              queue flush events; empty initial queue; 3 memory reads, 7 memory
+              writes
+            </td>
+          </tr>
+          <tr
+            data-search="v2_tin/d1.6.moo.gz 282 ec0e18b141f231746015eae04825cd103d79aebc setmo word [ds:bx+si+16h],1 intr acknowledgement 2 inta bus cycles; intr first high at cycle 38; excp vector 32; 1 nop queue reads before inta; 2 odd-address memory transfers; 1 queue flush events; empty initial queue; 4 memory reads, 5 memory writes"
+            data-suite="v2_tin"
+          >
+            <td>054</td>
+            <td>
+              <a href="054-v2_tin-D1.6-test-282.html" target="capture"
+                >setmo word [ds:bx+si+16h],1</a
+              ><small>INTR acknowledgement</small>
+            </td>
+            <td>v2_tin/D1.6.MOO.gz<small>Test 282</small></td>
+            <td class="cycles">103</td>
+            <td>
+              2 INTA bus cycles; INTR first high at cycle 38; EXCP vector 32; 1
+              NOP queue reads before INTA; 2 odd-address memory transfers; 1
+              queue flush events; empty initial queue; 4 memory reads, 5 memory
+              writes
+            </td>
+          </tr>
+          <tr
+            data-search="v2_tin/23.moo.gz 290 63bf62ce99d99106aa2865f9b89659a1837fd61e and di,[ds:bx+si+9] intr acknowledgement 2 inta bus cycles; intr first high at cycle 24; excp vector 32; 1 nop queue reads before inta; 3 odd-address memory transfers; 1 queue flush events; empty initial queue; 3 memory reads, 6 memory writes"
+            data-suite="v2_tin"
+          >
+            <td>055</td>
+            <td>
+              <a href="055-v2_tin-23-test-290.html" target="capture">and di,[ds:bx+si+9]</a
+              ><small>INTR acknowledgement</small>
+            </td>
+            <td>v2_tin/23.MOO.gz<small>Test 290</small></td>
+            <td class="cycles">102</td>
+            <td>
+              2 INTA bus cycles; INTR first high at cycle 24; EXCP vector 32; 1
+              NOP queue reads before INTA; 3 odd-address memory transfers; 1
+              queue flush events; empty initial queue; 3 memory reads, 6 memory
+              writes
+            </td>
+          </tr>
+          <tr
+            data-search="v2_tin/77.moo.gz 1306 d80f214e6e65564c4308c0cfd7bc24d9f25b42ae jnbe 001fh intr acknowledgement 2 inta bus cycles; intr first high at cycle 22; excp vector 32; 1 nop queue reads before inta; 3 odd-address memory transfers; 2 queue flush events; empty initial queue; 2 memory reads, 6 memory writes"
+            data-suite="v2_tin"
+          >
+            <td>056</td>
+            <td>
+              <a href="056-v2_tin-77-test-1306.html" target="capture">jnbe 001Fh</a
+              ><small>INTR acknowledgement</small>
+            </td>
+            <td>v2_tin/77.MOO.gz<small>Test 1306</small></td>
+            <td class="cycles">99</td>
+            <td>
+              2 INTA bus cycles; INTR first high at cycle 22; EXCP vector 32; 1
+              NOP queue reads before INTA; 3 odd-address memory transfers; 2
+              queue flush events; empty initial queue; 2 memory reads, 6 memory
+              writes
+            </td>
+          </tr>
+          <tr
+            data-search="v2_tin/e1.moo.gz 1842 4487ab510d45397ec2184ef6ccb1a27b66c0b78c loope 007ah intr acknowledgement 2 inta bus cycles; intr first high at cycle 22; excp vector 32; 1 nop queue reads before inta; 3 odd-address memory transfers; 2 queue flush events; empty initial queue; 2 memory reads, 6 memory writes"
+            data-suite="v2_tin"
+          >
+            <td>057</td>
+            <td>
+              <a href="057-v2_tin-E1-test-1842.html" target="capture">loope 007Ah</a
+              ><small>INTR acknowledgement</small>
+            </td>
+            <td>v2_tin/E1.MOO.gz<small>Test 1842</small></td>
+            <td class="cycles">99</td>
+            <td>
+              2 INTA bus cycles; INTR first high at cycle 22; EXCP vector 32; 1
+              NOP queue reads before INTA; 3 odd-address memory transfers; 2
+              queue flush events; empty initial queue; 2 memory reads, 6 memory
+              writes
+            </td>
+          </tr>
+          <tr
+            data-search="v2_tin/fa.moo.gz 84 3b30f1dddbd464a992659904f474b11afc506d29 cli nmi entry nmi first high at cycle 5; initial if=1; excp vector 2; 3 odd-address memory transfers; 1 queue flush events; empty initial queue; 2 memory reads, 6 memory writes"
+            data-suite="v2_tin"
+          >
+            <td>058</td>
+            <td>
+              <a href="058-v2_tin-FA-test-84.html" target="capture">cli</a
+              ><small>NMI entry</small>
+            </td>
+            <td>v2_tin/FA.MOO.gz<small>Test 84</small></td>
+            <td class="cycles">74</td>
+            <td>
+              NMI first high at cycle 5; initial IF=1; EXCP vector 2; 3
+              odd-address memory transfers; 1 queue flush events; empty initial
+              queue; 2 memory reads, 6 memory writes
+            </td>
+          </tr>
+          <tr
+            data-search="v2_tin/cc.moo.gz 1580 d89aa45f07bd0540c49faff3bf8b9d4c95ebed25 int3 nmi entry nmi first high at cycle 68; excp vector 2; 6 odd-address memory transfers; 2 queue flush events; empty initial queue; 4 memory reads, 12 memory writes"
+            data-suite="v2_tin"
+          >
+            <td>059</td>
+            <td>
+              <a href="059-v2_tin-CC-test-1580.html" target="capture">int3</a
+              ><small>NMI entry</small>
+            </td>
+            <td>v2_tin/CC.MOO.gz<small>Test 1580</small></td>
+            <td class="cycles">137</td>
+            <td>
+              NMI first high at cycle 68; EXCP vector 2; 6 odd-address memory
+              transfers; 2 queue flush events; empty initial queue; 4 memory
+              reads, 12 memory writes
+            </td>
+          </tr>
+          <tr
+            data-search="v2_tin/ce.moo.gz 788 7163d08286c68f46d4f93dc4a35ab7de0c89918f into nmi entry nmi first high at cycle 6; excp vector 2; 6 odd-address memory transfers; 2 queue flush events; empty initial queue; 4 memory reads, 12 memory writes"
+            data-suite="v2_tin"
+          >
+            <td>060</td>
+            <td>
+              <a href="060-v2_tin-CE-test-788.html" target="capture">into</a
+              ><small>NMI entry</small>
+            </td>
+            <td>v2_tin/CE.MOO.gz<small>Test 788</small></td>
+            <td class="cycles">133</td>
+            <td>
+              NMI first high at cycle 6; EXCP vector 2; 6 odd-address memory
+              transfers; 2 queue flush events; empty initial queue; 4 memory
+              reads, 12 memory writes
+            </td>
+          </tr>
+          <tr
+            data-search="v2_tin/ea.moo.gz 324 2d300f195916853a87c61268654ed57920325ff3 jmp 5b06h:3d95h nmi entry nmi first high at cycle 24; excp vector 2; 3 odd-address memory transfers; 2 queue flush events; empty initial queue; 2 memory reads, 6 memory writes"
+            data-suite="v2_tin"
+          >
+            <td>061</td>
+            <td>
+              <a href="061-v2_tin-EA-test-324.html" target="capture">jmp 5B06h:3D95h</a
+              ><small>NMI entry</small>
+            </td>
+            <td>v2_tin/EA.MOO.gz<small>Test 324</small></td>
+            <td class="cycles">90</td>
+            <td>
+              NMI first high at cycle 24; EXCP vector 2; 3 odd-address memory
+              transfers; 2 queue flush events; empty initial queue; 2 memory
+              reads, 6 memory writes
+            </td>
+          </tr>
+          <tr
+            data-search="v2_tin/63.moo.gz 412 60387e8e1994beb654c2c2522c1c2a8c01eeec19 jnb 0026h nmi entry 8086 opcode alias 63; nmi first high at cycle 22; excp vector 2; 3 odd-address memory transfers; 2 queue flush events; empty initial queue; 2 memory reads, 6 memory writes"
+            data-suite="v2_tin"
+          >
+            <td>062</td>
+            <td>
+              <a href="062-v2_tin-63-test-412.html" target="capture">jnb 0026h</a
+              ><small>NMI entry</small>
+            </td>
+            <td>v2_tin/63.MOO.gz<small>Test 412</small></td>
+            <td class="cycles">88</td>
+            <td>
+              8086 opcode alias 63; NMI first high at cycle 22; EXCP vector 2; 3
+              odd-address memory transfers; 2 queue flush events; empty initial
+              queue; 2 memory reads, 6 memory writes
+            </td>
+          </tr>
+          <tr
+            data-search="v2_tin/65.moo.gz 1060 56640cfd1186b2fc7ab66c6bfdb7fc5dbbbd5c95 jnz ffc5h nmi entry 8086 opcode alias 65; nmi first high at cycle 21; excp vector 2; 3 odd-address memory transfers; 2 queue flush events; empty initial queue; 2 memory reads, 6 memory writes"
+            data-suite="v2_tin"
+          >
+            <td>063</td>
+            <td>
+              <a href="063-v2_tin-65-test-1060.html" target="capture">jnz FFC5h</a
+              ><small>NMI entry</small>
+            </td>
+            <td>v2_tin/65.MOO.gz<small>Test 1060</small></td>
+            <td class="cycles">88</td>
+            <td>
+              8086 opcode alias 65; NMI first high at cycle 21; EXCP vector 2; 3
+              odd-address memory transfers; 2 queue flush events; empty initial
+              queue; 2 memory reads, 6 memory writes
+            </td>
+          </tr>
+          <tr
+            data-search="v2_tin/68.moo.gz 292 7de82c4694c0f97d65b46a09a844ca1d1c7e9bbb js 8 nmi entry 8086 opcode alias 68; nmi first high at cycle 20; excp vector 2; 3 odd-address memory transfers; 2 queue flush events; empty initial queue; 2 memory reads, 6 memory writes"
+            data-suite="v2_tin"
+          >
+            <td>064</td>
+            <td>
+              <a href="064-v2_tin-68-test-292.html" target="capture">js 8</a
+              ><small>NMI entry</small>
+            </td>
+            <td>v2_tin/68.MOO.gz<small>Test 292</small></td>
+            <td class="cycles">88</td>
+            <td>
+              8086 opcode alias 68; NMI first high at cycle 20; EXCP vector 2; 3
+              odd-address memory transfers; 2 queue flush events; empty initial
+              queue; 2 memory reads, 6 memory writes
+            </td>
+          </tr>
+          <tr
+            data-search="v2_tin/69.moo.gz 1100 8042416e2b08704fdf8b49c9f616875e29f439e8 jns 006fh nmi entry 8086 opcode alias 69; nmi first high at cycle 18; excp vector 2; 3 odd-address memory transfers; 2 queue flush events; empty initial queue; 2 memory reads, 6 memory writes"
+            data-suite="v2_tin"
+          >
+            <td>065</td>
+            <td>
+              <a href="065-v2_tin-69-test-1100.html" target="capture">jns 006Fh</a
+              ><small>NMI entry</small>
+            </td>
+            <td>v2_tin/69.MOO.gz<small>Test 1100</small></td>
+            <td class="cycles">84</td>
+            <td>
+              8086 opcode alias 69; NMI first high at cycle 18; EXCP vector 2; 3
+              odd-address memory transfers; 2 queue flush events; empty initial
+              queue; 2 memory reads, 6 memory writes
+            </td>
+          </tr>
+          <tr
+            data-search="v2_tin/7a.moo.gz 500 c9f39879afe3a34b53bb6ee18aca9059c0bbe95f jp ffd4h nmi entry nmi first high at cycle 17; excp vector 2; 3 odd-address memory transfers; 2 queue flush events; empty initial queue; 2 memory reads, 6 memory writes"
+            data-suite="v2_tin"
+          >
+            <td>066</td>
+            <td>
+              <a href="066-v2_tin-7A-test-500.html" target="capture">jp FFD4h</a
+              ><small>NMI entry</small>
+            </td>
+            <td>v2_tin/7A.MOO.gz<small>Test 500</small></td>
+            <td class="cycles">84</td>
+            <td>
+              NMI first high at cycle 17; EXCP vector 2; 3 odd-address memory
+              transfers; 2 queue flush events; empty initial queue; 2 memory
+              reads, 6 memory writes
+            </td>
+          </tr>
+          <tr
+            data-search="v2_tin/31.moo.gz 52 9eedde54072e9144c9f678de6c6adc623bd273db xor [ds:bx-5213h],dx nmi entry nmi first high at cycle 40; excp vector 2; 5 odd-address memory transfers; 1 queue flush events; empty initial queue; 4 memory reads, 8 memory writes"
+            data-suite="v2_tin"
+          >
+            <td>067</td>
+            <td>
+              <a href="067-v2_tin-31-test-52.html" target="capture">xor [ds:bx-5213h],dx</a
+              ><small>NMI entry</small>
+            </td>
+            <td>v2_tin/31.MOO.gz<small>Test 52</small></td>
+            <td class="cycles">107</td>
+            <td>
+              NMI first high at cycle 40; EXCP vector 2; 5 odd-address memory
+              transfers; 1 queue flush events; empty initial queue; 4 memory
+              reads, 8 memory writes
+            </td>
+          </tr>
+          <tr
+            data-search="v2_tin/66.moo.gz 321 ed04df83e271513c80bff7bf305b4e23a8d782b0 jbe ff95h trap entry 8086 opcode alias 66; initial tf=1; excp vector 1; 3 odd-address memory transfers; 2 queue flush events; empty initial queue; 2 memory reads, 6 memory writes"
+            data-suite="v2_tin"
+          >
+            <td>068</td>
+            <td>
+              <a href="068-v2_tin-66-test-321.html" target="capture">jbe FF95h</a
+              ><small>Trap entry</small>
+            </td>
+            <td>v2_tin/66.MOO.gz<small>Test 321</small></td>
+            <td class="cycles">80</td>
+            <td>
+              8086 opcode alias 66; initial TF=1; EXCP vector 1; 3 odd-address
+              memory transfers; 2 queue flush events; empty initial queue; 2
+              memory reads, 6 memory writes
+            </td>
+          </tr>
+          <tr
+            data-search="v2_tin/6b.moo.gz 297 598920c45a1622e38918806437061005f7bc3820 jnp ff95h trap entry 8086 opcode alias 6b; initial tf=1; excp vector 1; 3 odd-address memory transfers; 2 queue flush events; empty initial queue; 2 memory reads, 6 memory writes"
+            data-suite="v2_tin"
+          >
+            <td>069</td>
+            <td>
+              <a href="069-v2_tin-6B-test-297.html" target="capture">jnp FF95h</a
+              ><small>Trap entry</small>
+            </td>
+            <td>v2_tin/6B.MOO.gz<small>Test 297</small></td>
+            <td class="cycles">80</td>
+            <td>
+              8086 opcode alias 6B; initial TF=1; EXCP vector 1; 3 odd-address
+              memory transfers; 2 queue flush events; empty initial queue; 2
+              memory reads, 6 memory writes
+            </td>
+          </tr>
+          <tr
+            data-search="v2_tin/6d.moo.gz 153 9f7ceeaaad1412e9bf3621e11710f149ba39f2f1 jnl 0010h trap entry 8086 opcode alias 6d; initial tf=1; excp vector 1; 3 odd-address memory transfers; 2 queue flush events; empty initial queue; 2 memory reads, 6 memory writes"
+            data-suite="v2_tin"
+          >
+            <td>070</td>
+            <td>
+              <a href="070-v2_tin-6D-test-153.html" target="capture">jnl 0010h</a
+              ><small>Trap entry</small>
+            </td>
+            <td>v2_tin/6D.MOO.gz<small>Test 153</small></td>
+            <td class="cycles">80</td>
+            <td>
+              8086 opcode alias 6D; initial TF=1; EXCP vector 1; 3 odd-address
+              memory transfers; 2 queue flush events; empty initial queue; 2
+              memory reads, 6 memory writes
+            </td>
+          </tr>
+          <tr
+            data-search="v2_tin/6e.moo.gz 273 20f9fa41128027f1a584b743e33a41d36ed7ef93 jle ff95h trap entry 8086 opcode alias 6e; initial tf=1; excp vector 1; 3 odd-address memory transfers; 2 queue flush events; empty initial queue; 2 memory reads, 6 memory writes"
+            data-suite="v2_tin"
+          >
+            <td>071</td>
+            <td>
+              <a href="071-v2_tin-6E-test-273.html" target="capture">jle FF95h</a
+              ><small>Trap entry</small>
+            </td>
+            <td>v2_tin/6E.MOO.gz<small>Test 273</small></td>
+            <td class="cycles">80</td>
+            <td>
+              8086 opcode alias 6E; initial TF=1; EXCP vector 1; 3 odd-address
+              memory transfers; 2 queue flush events; empty initial queue; 2
+              memory reads, 6 memory writes
+            </td>
+          </tr>
+          <tr
+            data-search="v2_tin/6f.moo.gz 137 f8933c97a0873a81cdfd5862c524cfd40561f637 jnle 0010h trap entry 8086 opcode alias 6f; initial tf=1; excp vector 1; 3 odd-address memory transfers; 2 queue flush events; empty initial queue; 2 memory reads, 6 memory writes"
+            data-suite="v2_tin"
+          >
+            <td>072</td>
+            <td>
+              <a href="072-v2_tin-6F-test-137.html" target="capture">jnle 0010h</a
+              ><small>Trap entry</small>
+            </td>
+            <td>v2_tin/6F.MOO.gz<small>Test 137</small></td>
+            <td class="cycles">80</td>
+            <td>
+              8086 opcode alias 6F; initial TF=1; EXCP vector 1; 3 odd-address
+              memory transfers; 2 queue flush events; empty initial queue; 2
+              memory reads, 6 memory writes
+            </td>
+          </tr>
+          <tr
+            data-search="v2_tin/e0.moo.gz 481 64def3ecfbc440e8347fe9f12f2f85fe772c2c9f loopne 007dh trap entry initial tf=1; excp vector 1; 3 odd-address memory transfers; 2 queue flush events; empty initial queue; 2 memory reads, 6 memory writes"
+            data-suite="v2_tin"
+          >
+            <td>073</td>
+            <td>
+              <a href="073-v2_tin-E0-test-481.html" target="capture">loopne 007Dh</a
+              ><small>Trap entry</small>
+            </td>
+            <td>v2_tin/E0.MOO.gz<small>Test 481</small></td>
+            <td class="cycles">80</td>
+            <td>
+              initial TF=1; EXCP vector 1; 3 odd-address memory transfers; 2
+              queue flush events; empty initial queue; 2 memory reads, 6 memory
+              writes
+            </td>
+          </tr>
+          <tr
+            data-search="v2_tin/29.moo.gz 233 143a4933ca49f362a0798892c09969cd3ac181a5 sub [ss:bp+si-2aadh],di trap entry initial tf=1; excp vector 1; 5 odd-address memory transfers; 1 queue flush events; empty initial queue; 4 memory reads, 8 memory writes"
+            data-suite="v2_tin"
+          >
+            <td>074</td>
+            <td>
+              <a href="074-v2_tin-29-test-233.html" target="capture">sub [ss:bp+si-2AADh],di</a
+              ><small>Trap entry</small>
+            </td>
+            <td>v2_tin/29.MOO.gz<small>Test 233</small></td>
+            <td class="cycles">107</td>
+            <td>
+              initial TF=1; EXCP vector 1; 5 odd-address memory transfers; 1
+              queue flush events; empty initial queue; 4 memory reads, 8 memory
+              writes
+            </td>
+          </tr>
+          <tr
+            data-search="v2_tin/a6.moo.gz 1713 a9b7b19fd4641a894f14a6e3493fa7948ae0f8f0 repe cmpsb trap entry initial tf=1; excp vector 1; 3 odd-address memory transfers; prefix bytes f3 26 26 2e 3e; initial cx=10, df=0; 1 queue flush events; empty initial queue; 4 memory reads, 6 memory writes"
+            data-suite="v2_tin"
+          >
+            <td>075</td>
+            <td>
+              <a href="075-v2_tin-A6-test-1713.html" target="capture">repe cmpsb</a
+              ><small>Trap entry</small>
+            </td>
+            <td>v2_tin/A6.MOO.gz<small>Test 1713</small></td>
+            <td class="cycles">107</td>
+            <td>
+              initial TF=1; EXCP vector 1; 3 odd-address memory transfers;
+              prefix bytes F3 26 26 2E 3E; initial CX=10, DF=0; 1 queue flush
+              events; empty initial queue; 4 memory reads, 6 memory writes
+            </td>
+          </tr>
+          <tr
+            data-search="v2_tin/fe.0.moo.gz 153 d9f8c645772ae7bee60b129ad54ba5e9278697b8 inc byte [ss:bp+di-77h] trap entry initial tf=1; excp vector 1; 3 odd-address memory transfers; 1 queue flush events; empty initial queue; 3 memory reads, 7 memory writes"
+            data-suite="v2_tin"
+          >
+            <td>076</td>
+            <td>
+              <a href="076-v2_tin-FE.0-test-153.html" target="capture">inc byte [ss:bp+di-77h]</a
+              ><small>Trap entry</small>
+            </td>
+            <td>v2_tin/FE.0.MOO.gz<small>Test 153</small></td>
+            <td class="cycles">96</td>
+            <td>
+              initial TF=1; EXCP vector 1; 3 odd-address memory transfers; 1
+              queue flush events; empty initial queue; 3 memory reads, 7 memory
+              writes
+            </td>
+          </tr>
+          <tr
+            data-search="v2_tin/d8.moo.gz 407 2833a20e9c36456540fd1dff8f0e1049e4306c5b esc [ds:bx-67h] combined interrupt and trap signals 2 inta bus cycles; intr first high at cycle 14; nmi first high at cycle 29; initial tf=1; excp vector 2; 1 odd-address memory transfers; 2 queue flush events; empty initial queue; 6 memory reads, 6 memory writes"
+            data-suite="v2_tin"
+          >
+            <td>077</td>
+            <td>
+              <a href="077-v2_tin-D8-test-407.html" target="capture">esc [ds:bx-67h]</a
+              ><small>Combined interrupt and trap signals</small>
+            </td>
+            <td>v2_tin/D8.MOO.gz<small>Test 407</small></td>
+            <td class="cycles">142</td>
+            <td>
+              2 INTA bus cycles; INTR first high at cycle 14; NMI first high at
+              cycle 29; initial TF=1; EXCP vector 2; 1 odd-address memory
+              transfers; 2 queue flush events; empty initial queue; 6 memory
+              reads, 6 memory writes
+            </td>
+          </tr>
+          <tr
+            data-search="v2_tin/37.moo.gz 239 9d3617933d2bbd5598358ed5c3ea6bb070182897 aaa combined interrupt and trap signals 2 inta bus cycles; intr first high at cycle 11; nmi first high at cycle 12; initial tf=1; excp vector 2; 6 odd-address memory transfers; 2 queue flush events; empty initial queue; 4 memory reads, 12 memory writes"
+            data-suite="v2_tin"
+          >
+            <td>078</td>
+            <td>
+              <a href="078-v2_tin-37-test-239.html" target="capture">aaa</a
+              ><small>Combined interrupt and trap signals</small>
+            </td>
+            <td>v2_tin/37.MOO.gz<small>Test 239</small></td>
+            <td class="cycles">150</td>
+            <td>
+              2 INTA bus cycles; INTR first high at cycle 11; NMI first high at
+              cycle 12; initial TF=1; EXCP vector 2; 6 odd-address memory
+              transfers; 2 queue flush events; empty initial queue; 4 memory
+              reads, 12 memory writes
+            </td>
+          </tr>
+          <tr
+            data-search="v2_tin/48.moo.gz 295 da9377eefbf6bcb968267243ed9ff22392c8eb3e dec ax combined interrupt and trap signals 2 inta bus cycles; intr first high at cycle 5; nmi first high at cycle 7; initial tf=1; excp vector 2; 6 odd-address memory transfers; 2 queue flush events; empty initial queue; 4 memory reads, 12 memory writes"
+            data-suite="v2_tin"
+          >
+            <td>079</td>
+            <td>
+              <a href="079-v2_tin-48-test-295.html" target="capture">dec ax</a
+              ><small>Combined interrupt and trap signals</small>
+            </td>
+            <td>v2_tin/48.MOO.gz<small>Test 295</small></td>
+            <td class="cycles">144</td>
+            <td>
+              2 INTA bus cycles; INTR first high at cycle 5; NMI first high at
+              cycle 7; initial TF=1; EXCP vector 2; 6 odd-address memory
+              transfers; 2 queue flush events; empty initial queue; 4 memory
+              reads, 12 memory writes
+            </td>
+          </tr>
+          <tr
+            data-search="v2_tin/cb.moo.gz 807 658070b3ed3ee9f82eba076e55e13b6093cc1418 retf combined interrupt and trap signals 2 inta bus cycles; intr first high at cycle 21; nmi first high at cycle 37; initial tf=1; excp vector 2; 8 odd-address memory transfers; 3 queue flush events; empty initial queue; 8 memory reads, 12 memory writes"
+            data-suite="v2_tin"
+          >
+            <td>080</td>
+            <td>
+              <a href="080-v2_tin-CB-test-807.html" target="capture">retf</a
+              ><small>Combined interrupt and trap signals</small>
+            </td>
+            <td>v2_tin/CB.MOO.gz<small>Test 807</small></td>
+            <td class="cycles">171</td>
+            <td>
+              2 INTA bus cycles; INTR first high at cycle 21; NMI first high at
+              cycle 37; initial TF=1; EXCP vector 2; 8 odd-address memory
+              transfers; 3 queue flush events; empty initial queue; 8 memory
+              reads, 12 memory writes
+            </td>
+          </tr>
+          <tr
+            data-search="v2_tin/ae.moo.gz 79 1686db56723119a8764a39dd5be0d85b93a01bae scasb combined interrupt and trap signals 2 inta bus cycles; intr first high at cycle 6; nmi first high at cycle 18; initial tf=1; excp vector 2; 7 odd-address memory transfers; 2 queue flush events; empty initial queue; 5 memory reads, 12 memory writes"
+            data-suite="v2_tin"
+          >
+            <td>081</td>
+            <td>
+              <a href="081-v2_tin-AE-test-79.html" target="capture">scasb</a
+              ><small>Combined interrupt and trap signals</small>
+            </td>
+            <td>v2_tin/AE.MOO.gz<small>Test 79</small></td>
+            <td class="cycles">156</td>
+            <td>
+              2 INTA bus cycles; INTR first high at cycle 6; NMI first high at
+              cycle 18; initial TF=1; EXCP vector 2; 7 odd-address memory
+              transfers; 2 queue flush events; empty initial queue; 5 memory
+              reads, 12 memory writes
+            </td>
+          </tr>
+          <tr
+            data-search="v2_tin/84.moo.gz 350 38f6c48082ff0c92e6c3e102b928ac66a0da5380 test [ds:di-3d71h],bh combined interrupt and trap signals 2 inta bus cycles; intr first high at cycle 8; nmi first high at cycle 16; excp vector 2; 1 odd-address memory transfers; 2 queue flush events; 5 initially queued bytes; 5 memory reads, 6 memory writes"
+            data-suite="v2_tin"
+          >
+            <td>082</td>
+            <td>
+              <a href="082-v2_tin-84-test-350.html" target="capture">test [ds:di-3D71h],bh</a
+              ><small>Combined interrupt and trap signals</small>
+            </td>
+            <td>v2_tin/84.MOO.gz<small>Test 350</small></td>
+            <td class="cycles">130</td>
+            <td>
+              2 INTA bus cycles; INTR first high at cycle 8; NMI first high at
+              cycle 16; EXCP vector 2; 1 odd-address memory transfers; 2 queue
+              flush events; 5 initially queued bytes; 5 memory reads, 6 memory
+              writes
+            </td>
+          </tr>
+          <tr
+            data-search="v2_tin/99.moo.gz 375 a706628a452ea8f72d77f95d99c884cee5169d5a cwd combined interrupt and trap signals 2 inta bus cycles; intr first high at cycle 7; nmi first high at cycle 8; initial tf=1; excp vector 2; 6 odd-address memory transfers; 2 queue flush events; empty initial queue; 4 memory reads, 12 memory writes"
+            data-suite="v2_tin"
+          >
+            <td>083</td>
+            <td>
+              <a href="083-v2_tin-99-test-375.html" target="capture">cwd</a
+              ><small>Combined interrupt and trap signals</small>
+            </td>
+            <td>v2_tin/99.MOO.gz<small>Test 375</small></td>
+            <td class="cycles">146</td>
+            <td>
+              2 INTA bus cycles; INTR first high at cycle 7; NMI first high at
+              cycle 8; initial TF=1; EXCP vector 2; 6 odd-address memory
+              transfers; 2 queue flush events; empty initial queue; 4 memory
+              reads, 12 memory writes
+            </td>
+          </tr>
+          <tr
+            data-search="v2_tin/80.3.moo.gz 247 9480b6a4bb1788e9c591da69d8ccc33ef60b53de sbb byte [ds:69b0h],75h combined interrupt and trap signals 2 inta bus cycles; intr first high at cycle 13; nmi first high at cycle 31; initial tf=1; excp vector 2; 6 odd-address memory transfers; 2 queue flush events; empty initial queue; 5 memory reads, 13 memory writes"
+            data-suite="v2_tin"
+          >
+            <td>084</td>
+            <td>
+              <a href="084-v2_tin-80.3-test-247.html" target="capture">sbb byte [ds:69B0h],75h</a
+              ><small>Combined interrupt and trap signals</small>
+            </td>
+            <td>v2_tin/80.3.MOO.gz<small>Test 247</small></td>
+            <td class="cycles">169</td>
+            <td>
+              2 INTA bus cycles; INTR first high at cycle 13; NMI first high at
+              cycle 31; initial TF=1; EXCP vector 2; 6 odd-address memory
+              transfers; 2 queue flush events; empty initial queue; 5 memory
+              reads, 13 memory writes
+            </td>
+          </tr>
+          <tr
+            data-search="v2_tin/d4.moo.gz 1882 3662205a494c0eb13fc3c34a900c1bbbc4872d82 aam 0 pending signals and other exceptions intr first high at cycle 36; excp vector 0; 1 queue flush events; 6 initially queued bytes; 2 memory reads, 3 memory writes"
+            data-suite="v2_tin"
+          >
+            <td>085</td>
+            <td>
+              <a href="085-v2_tin-D4-test-1882.html" target="capture">aam 0</a
+              ><small>Pending signals and other exceptions</small>
+            </td>
+            <td>v2_tin/D4.MOO.gz<small>Test 1882</small></td>
+            <td class="cycles">58</td>
+            <td>
+              INTR first high at cycle 36; EXCP vector 0; 1 queue flush events;
+              6 initially queued bytes; 2 memory reads, 3 memory writes
+            </td>
+          </tr>
+          <tr
+            data-search="v2_tin/f7.7.moo.gz 114 ac9af43a774e68644d0550257ca7110612922a28 idiv word [ds:bx+di] pending signals and other exceptions intr first high at cycle 107; excp vector 0; 1 odd-address memory transfers; 1 queue flush events; 6 initially queued bytes; 4 memory reads, 3 memory writes"
+            data-suite="v2_tin"
+          >
+            <td>086</td>
+            <td>
+              <a href="086-v2_tin-F7.7-test-114.html" target="capture">idiv word [ds:bx+di]</a
+              ><small>Pending signals and other exceptions</small>
+            </td>
+            <td>v2_tin/F7.7.MOO.gz<small>Test 114</small></td>
+            <td class="cycles">235</td>
+            <td>
+              INTR first high at cycle 107; EXCP vector 0; 1 odd-address memory
+              transfers; 1 queue flush events; 6 initially queued bytes; 4
+              memory reads, 3 memory writes
+            </td>
+          </tr>
+          <tr
+            data-search="v2_tin/d2.2.moo.gz 106 40b2baddb50b6bb329b80b8bf512b80346f12103 rcl byte [ss:bp+si-13d3h],cl pending signals and other exceptions intr first high at cycle 111; 2 odd-address memory transfers; 5 initially queued bytes; 1 memory reads, 1 memory writes"
+            data-suite="v2_tin"
+          >
+            <td>087</td>
+            <td>
+              <a href="087-v2_tin-D2.2-test-106.html" target="capture"
+                >rcl byte [ss:bp+si-13D3h],cl</a
+              ><small>Pending signals and other exceptions</small>
+            </td>
+            <td>v2_tin/D2.2.MOO.gz<small>Test 106</small></td>
+            <td class="cycles">284</td>
+            <td>
+              INTR first high at cycle 111; 2 odd-address memory transfers; 5
+              initially queued bytes; 1 memory reads, 1 memory writes
+            </td>
+          </tr>
+          <tr
+            data-search="v2_tin/d3.3.moo.gz 98 3f61e61d25a30ba6346652639da30bbec714a3e9 rcr word [ds:di-504h],cl pending signals and other exceptions intr first high at cycle 247; 2 odd-address memory transfers; empty initial queue; 2 memory reads, 2 memory writes"
+            data-suite="v2_tin"
+          >
+            <td>088</td>
+            <td>
+              <a href="088-v2_tin-D3.3-test-98.html" target="capture">rcr word [ds:di-504h],cl</a
+              ><small>Pending signals and other exceptions</small>
+            </td>
+            <td>v2_tin/D3.3.MOO.gz<small>Test 98</small></td>
+            <td class="cycles">250</td>
+            <td>
+              INTR first high at cycle 247; 2 odd-address memory transfers;
+              empty initial queue; 2 memory reads, 2 memory writes
+            </td>
+          </tr>
+          <tr
+            data-search="v2_tin/c3.moo.gz 26 b3e90f2bbebbc3e1b13b1cfdc4c840dc068aa081 ret pending signals and other exceptions intr first high at cycle 23; 1 odd-address memory transfers; 1 queue flush events; empty initial queue; 2 memory reads, 0 memory writes"
+            data-suite="v2_tin"
+          >
+            <td>089</td>
+            <td>
+              <a href="089-v2_tin-C3-test-26.html" target="capture">ret</a
+              ><small>Pending signals and other exceptions</small>
+            </td>
+            <td>v2_tin/C3.MOO.gz<small>Test 26</small></td>
+            <td class="cycles">26</td>
+            <td>
+              INTR first high at cycle 23; 1 odd-address memory transfers; 1
+              queue flush events; empty initial queue; 2 memory reads, 0 memory
+              writes
+            </td>
+          </tr>
+          <tr
+            data-search="v2_tin/cd.moo.gz 826 abf3c2fc2c45d61f437b371b4faf4438e86b6991 int 0 pending signals and other exceptions intr first high at cycle 51; excp vector 0; 1 queue flush events; 6 initially queued bytes; 2 memory reads, 3 memory writes"
+            data-suite="v2_tin"
+          >
+            <td>090</td>
+            <td>
+              <a href="090-v2_tin-CD-test-826.html" target="capture">int 0</a
+              ><small>Pending signals and other exceptions</small>
+            </td>
+            <td>v2_tin/CD.MOO.gz<small>Test 826</small></td>
+            <td class="cycles">54</td>
+            <td>
+              INTR first high at cycle 51; EXCP vector 0; 1 queue flush events;
+              6 initially queued bytes; 2 memory reads, 3 memory writes
+            </td>
+          </tr>
+          <tr
+            data-search="v2_tin_rep_prefix/aa.moo.gz 186 902d1adf2faefa59d1e515e0ee2fd7dd3f2f7f65 repne stosb interrupted rep prefixes 2 inta bus cycles; intr first high at cycle 13; excp vector 32; prefix bytes f2 26 3e; initial cx=8, df=0; 2 queue flush events; empty initial queue; 2 memory reads, 4 memory writes"
+            data-suite="v2_tin_rep_prefix"
+          >
+            <td>091</td>
+            <td>
+              <a href="091-v2_tin_rep_prefix-AA-test-186.html" target="capture">repne stosb</a
+              ><small>Interrupted REP prefixes</small>
+            </td>
+            <td>v2_tin_rep_prefix/AA.MOO.gz<small>Test 186</small></td>
+            <td class="cycles">97</td>
+            <td>
+              2 INTA bus cycles; INTR first high at cycle 13; EXCP vector 32;
+              prefix bytes F2 26 3E; initial CX=8, DF=0; 2 queue flush events;
+              empty initial queue; 2 memory reads, 4 memory writes
+            </td>
+          </tr>
+          <tr
+            data-search="v2_tin_rep_prefix/a6.moo.gz 208 cbc8c22c71780b91f4477b079354d6dc0636be55 repne cmpsb interrupted rep prefixes nmi first high at cycle 13; excp vector 2; prefix bytes 26 3e f2; initial cx=8, df=0; 2 queue flush events; empty initial queue; 4 memory reads, 3 memory writes"
+            data-suite="v2_tin_rep_prefix"
+          >
+            <td>092</td>
+            <td>
+              <a href="092-v2_tin_rep_prefix-A6-test-208.html" target="capture">repne cmpsb</a
+              ><small>Interrupted REP prefixes</small>
+            </td>
+            <td>v2_tin_rep_prefix/A6.MOO.gz<small>Test 208</small></td>
+            <td class="cycles">100</td>
+            <td>
+              NMI first high at cycle 13; EXCP vector 2; prefix bytes 26 3E F2;
+              initial CX=8, DF=0; 2 queue flush events; empty initial queue; 4
+              memory reads, 3 memory writes
+            </td>
+          </tr>
+          <tr
+            data-search="v2_tin_rep_prefix/a7.moo.gz 405 2c8e4c29e42e38f9b863a2a19e826aeaf9a4fd5f repe cmpsw interrupted rep prefixes initial tf=1; excp vector 1; prefix bytes f3 26 3e; initial cx=8, df=0; 2 queue flush events; empty initial queue; 4 memory reads, 3 memory writes"
+            data-suite="v2_tin_rep_prefix"
+          >
+            <td>093</td>
+            <td>
+              <a href="093-v2_tin_rep_prefix-A7-test-405.html" target="capture">repe cmpsw</a
+              ><small>Interrupted REP prefixes</small>
+            </td>
+            <td>v2_tin_rep_prefix/A7.MOO.gz<small>Test 405</small></td>
+            <td class="cycles">100</td>
+            <td>
+              initial TF=1; EXCP vector 1; prefix bytes F3 26 3E; initial CX=8,
+              DF=0; 2 queue flush events; empty initial queue; 4 memory reads, 3
+              memory writes
+            </td>
+          </tr>
+          <tr
+            data-search="v2_tin_rep_prefix/a4.moo.gz 422 79a87bd963d8b4fc1ee672da3ebc8a5c89e7e4e3 rep movsb interrupted rep prefixes 2 inta bus cycles; intr first high at cycle 6; excp vector 32; prefix bytes 26 3e f3; initial cx=8, df=0; 2 queue flush events; 6 initially queued bytes; 3 memory reads, 4 memory writes"
+            data-suite="v2_tin_rep_prefix"
+          >
+            <td>094</td>
+            <td>
+              <a href="094-v2_tin_rep_prefix-A4-test-422.html" target="capture">rep movsb</a
+              ><small>Interrupted REP prefixes</small>
+            </td>
+            <td>v2_tin_rep_prefix/A4.MOO.gz<small>Test 422</small></td>
+            <td class="cycles">97</td>
+            <td>
+              2 INTA bus cycles; INTR first high at cycle 6; EXCP vector 32;
+              prefix bytes 26 3E F3; initial CX=8, DF=0; 2 queue flush events; 6
+              initially queued bytes; 3 memory reads, 4 memory writes
+            </td>
+          </tr>
+          <tr
+            data-search="v2_tin_rep_prefix/a5.moo.gz 24 d71952823b7508a62a1324a92275218d06759982 es repne movsw interrupted rep prefixes nmi first high at cycle 4; excp vector 2; prefix bytes f2 26; initial cx=8, df=0; 2 queue flush events; 6 initially queued bytes; 3 memory reads, 4 memory writes"
+            data-suite="v2_tin_rep_prefix"
+          >
+            <td>095</td>
+            <td>
+              <a href="095-v2_tin_rep_prefix-A5-test-24.html" target="capture">es repne movsw</a
+              ><small>Interrupted REP prefixes</small>
+            </td>
+            <td>v2_tin_rep_prefix/A5.MOO.gz<small>Test 24</small></td>
+            <td class="cycles">86</td>
+            <td>
+              NMI first high at cycle 4; EXCP vector 2; prefix bytes F2 26;
+              initial CX=8, DF=0; 2 queue flush events; 6 initially queued
+              bytes; 3 memory reads, 4 memory writes
+            </td>
+          </tr>
+          <tr
+            data-search="v2_tin_rep_prefix/ae.moo.gz 45 40be049bc925e27fa755c2f3ee1da43064e82616 repne scasb interrupted rep prefixes initial tf=1; excp vector 1; prefix bytes 26 f2; initial cx=8, df=0; 2 queue flush events; empty initial queue; 3 memory reads, 3 memory writes"
+            data-suite="v2_tin_rep_prefix"
+          >
+            <td>096</td>
+            <td>
+              <a href="096-v2_tin_rep_prefix-AE-test-45.html" target="capture">repne scasb</a
+              ><small>Interrupted REP prefixes</small>
+            </td>
+            <td>v2_tin_rep_prefix/AE.MOO.gz<small>Test 45</small></td>
+            <td class="cycles">91</td>
+            <td>
+              initial TF=1; EXCP vector 1; prefix bytes 26 F2; initial CX=8,
+              DF=0; 2 queue flush events; empty initial queue; 3 memory reads, 3
+              memory writes
+            </td>
+          </tr>
+          <tr
+            data-search="v2_tin_rep_prefix/af.moo.gz 62 947a2ddda940cf611cbb8677bd5b79f74006ea3a repne scasw interrupted rep prefixes 2 inta bus cycles; intr first high at cycle 4; excp vector 32; prefix bytes f2 2e; initial cx=8, df=0; 2 queue flush events; 6 initially queued bytes; 3 memory reads, 3 memory writes"
+            data-suite="v2_tin_rep_prefix"
+          >
+            <td>097</td>
+            <td>
+              <a href="097-v2_tin_rep_prefix-AF-test-62.html" target="capture">repne scasw</a
+              ><small>Interrupted REP prefixes</small>
+            </td>
+            <td>v2_tin_rep_prefix/AF.MOO.gz<small>Test 62</small></td>
+            <td class="cycles">93</td>
+            <td>
+              2 INTA bus cycles; INTR first high at cycle 4; EXCP vector 32;
+              prefix bytes F2 2E; initial CX=8, DF=0; 2 queue flush events; 6
+              initially queued bytes; 3 memory reads, 3 memory writes
+            </td>
+          </tr>
+          <tr
+            data-search="v2_tin_rep_prefix/ac.moo.gz 88 521dd0cb7dddef623635bd3888368f43e9c80d6c cs repne lodsb interrupted rep prefixes nmi first high at cycle 11; excp vector 2; prefix bytes 2e f2; initial cx=8, df=0; 2 queue flush events; empty initial queue; 3 memory reads, 3 memory writes"
+            data-suite="v2_tin_rep_prefix"
+          >
+            <td>098</td>
+            <td>
+              <a href="098-v2_tin_rep_prefix-AC-test-88.html" target="capture">cs repne lodsb</a
+              ><small>Interrupted REP prefixes</small>
+            </td>
+            <td>v2_tin_rep_prefix/AC.MOO.gz<small>Test 88</small></td>
+            <td class="cycles">89</td>
+            <td>
+              NMI first high at cycle 11; EXCP vector 2; prefix bytes 2E F2;
+              initial CX=8, DF=0; 2 queue flush events; empty initial queue; 3
+              memory reads, 3 memory writes
+            </td>
+          </tr>
+          <tr
+            data-search="v2_tin_rep_prefix/ad.moo.gz 105 7762661a8de6003307878503c4082f17a8b072e3 ss repne lodsw interrupted rep prefixes initial tf=1; excp vector 1; prefix bytes f2 36; initial cx=8, df=0; 2 queue flush events; empty initial queue; 3 memory reads, 3 memory writes"
+            data-suite="v2_tin_rep_prefix"
+          >
+            <td>099</td>
+            <td>
+              <a href="099-v2_tin_rep_prefix-AD-test-105.html" target="capture">ss repne lodsw</a
+              ><small>Interrupted REP prefixes</small>
+            </td>
+            <td>v2_tin_rep_prefix/AD.MOO.gz<small>Test 105</small></td>
+            <td class="cycles">89</td>
+            <td>
+              initial TF=1; EXCP vector 1; prefix bytes F2 36; initial CX=8,
+              DF=0; 2 queue flush events; empty initial queue; 3 memory reads, 3
+              memory writes
+            </td>
+          </tr>
+          <tr
+            data-search="v2_tin_rep_prefix/ab.moo.gz 122 f6319234ead59edf6b42362ca6848e41115955c3 repne stosw interrupted rep prefixes 2 inta bus cycles; intr first high at cycle 4; excp vector 32; prefix bytes 36 f2; initial cx=8, df=0; 2 queue flush events; 6 initially queued bytes; 2 memory reads, 4 memory writes"
+            data-suite="v2_tin_rep_prefix"
+          >
+            <td>100</td>
+            <td>
+              <a href="100-v2_tin_rep_prefix-AB-test-122.html" target="capture">repne stosw</a
+              ><small>Interrupted REP prefixes</small>
+            </td>
+            <td>v2_tin_rep_prefix/AB.MOO.gz<small>Test 122</small></td>
+            <td class="cycles">88</td>
+            <td>
+              2 INTA bus cycles; INTR first high at cycle 4; EXCP vector 32;
+              prefix bytes 36 F2; initial CX=8, DF=0; 2 queue flush events; 6
+              initially queued bytes; 2 memory reads, 4 memory writes
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <section class="viewer" aria-label="Selected capture">
+      <header><h2 id="selected">Selected capture</h2><a id="standalone" href="001-v2-E3-test-7.html">Open full page</a></header>
+      <iframe name="capture" src="001-v2-E3-test-7.html" title="Selected 8086 timing diagram"></iframe>
+    </section>
+  </main>
+  <script>
+    const rows = [...document.querySelectorAll('tbody tr')];
+    const search = document.querySelector('#search');
+    const suite = document.querySelector('#suite');
+    const count = document.querySelector('#count');
+    const frame = document.querySelector('iframe');
+    const viewer = document.querySelector('.viewer');
+    const full = document.querySelector('#standalone');
+    let current;
+    function select(row) {
+      current?.removeAttribute('aria-current');
+      current = row;
+      viewer.hidden = !row;
+      if (!row) return;
+      row.setAttribute('aria-current','true');
+      const href = row.querySelector('a').getAttribute('href');
+      if (frame.getAttribute('src') !== href) frame.setAttribute('src', href);
+      full.setAttribute('href', href);
+      const test = row.querySelector('a').textContent.trim();
+      const source = row.querySelector('.cycles').previousElementSibling;
+      const testNumber = source.querySelector('small')?.textContent.trim() || 'Test ' + source.textContent.trim();
+      document.querySelector('#selected').textContent = test + ' · ' + testNumber;
+    }
+    function filter() {
+      const words = search.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
+      const visible = rows.filter(row => {
+        row.hidden = !words.every(word => (row.dataset.search + ' ' + row.textContent.toLowerCase()).includes(word)) ||
+          Boolean(suite?.value && row.dataset.suite !== suite.value);
+        return !row.hidden;
+      });
+      count.textContent = visible.length + ' / ' + rows.length + ' captures';
+      if (!current || current.hidden) select(visible[0]);
+    }
+    function fromLocation() {
+      const row = rows.find(r => r.id === location.hash.slice(1));
+      if (row) {
+        if (row.hidden) { search.value = ''; if (suite) suite.value = ''; filter(); }
+        select(row);
+        if (location.hash) row.closest('.table-scroll').scrollTop += row.getBoundingClientRect().top - row.closest('table').querySelector('thead').getBoundingClientRect().bottom;
+      }
+    }
+    for (const row of rows) {
+      const link = row.querySelector('a');
+      if (!row.id) row.id = link.getAttribute('href').replace(/\.html$/, '');
+      link.addEventListener('click', e => {
+        if (e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
+        e.preventDefault();
+        select(row);
+        if (location.hash !== '#' + row.id) history.pushState(null, '', '#' + row.id);
+      });
+    }
+    window.addEventListener('popstate', () => { if (!location.hash) select(rows.find(r => !r.hidden)); else fromLocation(); });
+    window.addEventListener('hashchange', fromLocation);
+    search.addEventListener('input', filter);
+    suite?.addEventListener('change', filter);
+    filter();
+    fromLocation();
+  </script>
+</body>
+</html>

@@ -1,0 +1,661 @@
+filename,test_number,disassembly,hash
+A4.MOO.gz,0,repne movsb,52ad33a1b771eac40213a9aa56f93a13cc14726b
+A4.MOO.gz,1,repne movsb,4fbe2c0d64fbaf865ecdbbb5f2de17a14c81fc4f
+A4.MOO.gz,2,repne movsb,e65698bca16794187ae3dd16a671a53a650fae02
+A4.MOO.gz,3,es repne movsb,683ecff1262766e0db605ddbb2beaf9a06133240
+A4.MOO.gz,4,es repne movsb,9fdad9e8df164d4ccb42f07ab38d797eab25604e
+A4.MOO.gz,5,es repne movsb,a5b4a5e2fa2826bae9cff5fc8a4836789744c95c
+A4.MOO.gz,6,es repne movsb,b3f8dba6d091e7e5d92678fb36e1fb5bb26bcb4b
+A4.MOO.gz,7,es repne movsb,5eb76eb8f99825428143d1326cefcb1c9469b7b0
+A4.MOO.gz,8,es repne movsb,3af9f9e01aca3272d084d7f7f461d9c1d054058f
+A4.MOO.gz,9,cs repne movsb,e231f505a9402dd564094f3784fb1f9185f04245
+A4.MOO.gz,10,cs repne movsb,4f1114648e8ca6e1607f350454dbf8c6541c1822
+A4.MOO.gz,11,cs repne movsb,4c4effec642d5c27f010a0dae9a99c760d579171
+A4.MOO.gz,12,cs repne movsb,997a1e03c72166e3c3513bb1ecf1d9847d9dc8f3
+A4.MOO.gz,13,cs repne movsb,79184fc922c17834019b49e97a87032c70bbfb77
+A4.MOO.gz,14,cs repne movsb,e5f8aba12ac1925698d5a8b716420ecdc45c1c19
+A4.MOO.gz,15,ss repne movsb,a6477570a0e3b39be27c32e354c45d6e4eb20560
+A4.MOO.gz,16,ss repne movsb,bf93deebd8cf8be0ae409ddf3525a473f6f6eb8f
+A4.MOO.gz,17,ss repne movsb,b12faef8c95ec7730261b0a6fc809b1a1146f530
+A4.MOO.gz,18,ss repne movsb,455c42acb5d47fe08a60d7a1aab998da34f2f1d2
+A4.MOO.gz,19,ss repne movsb,724f340996269bceb830dc3590e19b33b30bbd85
+A4.MOO.gz,20,ss repne movsb,b73f108ec842b2864761824f1fea8970b9e89c2c
+A4.MOO.gz,21,repne movsb,1d120e376c9b3199446b58f7c0cba0d70994c9d3
+A4.MOO.gz,22,repne movsb,5c238145fd1c83b9a197e3748f849456346d670e
+A4.MOO.gz,23,repne movsb,5cd33bfc12b789c2ee131c06c50efc3cbea6cc56
+A4.MOO.gz,24,repne movsb,97fe68c9ee7eca426f45adb42bc4e1a4f75fc2a6
+A4.MOO.gz,25,repne movsb,0eb9e158da3f5085331260118a5d96b2a32ffa06
+A4.MOO.gz,26,repne movsb,b42ad74df5ea8661bd546fe9a68a2d6906a97a34
+A4.MOO.gz,27,repne movsb,af6d307c410648848582cfb23ed0f2638efece68
+A4.MOO.gz,28,repne movsb,d18afca2aaa1b89a6dd1b16cd82862498634cb85
+A4.MOO.gz,29,repne movsb,59af275b913399d582d1ef57dbef054d3d832a27
+A4.MOO.gz,30,repne movsb,640925da32d1e8e3746ddf45cd09afcbb3e8ad94
+A4.MOO.gz,31,repne movsb,bf0d506397c7c1231af571e2914545772cb549c4
+A4.MOO.gz,32,repne movsb,c20219b15fc53a262b08ed6017c1cb2826a69eed
+A4.MOO.gz,33,rep movsb,5c59a6556f4cb060048c8500203c5ae9ba640fab
+A4.MOO.gz,34,rep movsb,124b4c6d1fd8fa91e351ec744b4bc8e51ae3e3aa
+A4.MOO.gz,35,rep movsb,223f88513c5fe9a61959d1af7a1a896706dfaa86
+A4.MOO.gz,36,es rep movsb,f3211ce1b62bc45c56d13fc5ac03b327e5acb54c
+A4.MOO.gz,37,es rep movsb,b602692e28c33d72addf7776f0c1d429f8435363
+A4.MOO.gz,38,es rep movsb,e6105693a7aebc3cefc80b3ebe8716faae40fb13
+A4.MOO.gz,39,es rep movsb,56aa85385f93ef302689ec0f40e3828636dd4720
+A4.MOO.gz,40,es rep movsb,40656b27f37ea7af696dbe8d36f139417dc89b7d
+A4.MOO.gz,41,es rep movsb,49617ec8e51452abfb77428cdec3f5e77c73a815
+A4.MOO.gz,42,cs rep movsb,370ef4761d24d78542dcaaf3d456112991f6b2b9
+A4.MOO.gz,43,cs rep movsb,d85b236009a6d46f1f240a5d9700595739a95458
+A4.MOO.gz,44,cs rep movsb,b79d2a74c5a96d5f4c8a16c538c394efe28a1b8d
+A4.MOO.gz,45,cs rep movsb,a5dcfb2fc2d32808d64034e28e49fdc9402c7501
+A4.MOO.gz,46,cs rep movsb,c460afc06a74d88622f1e7bc95f50385226da667
+A4.MOO.gz,47,cs rep movsb,ea631170cce9e0a6e0f5904c3462b591b6ec0879
+A4.MOO.gz,48,ss rep movsb,c2864afe19e79ad4d7744b38aa1fd9bd6d3f9ba9
+A4.MOO.gz,49,ss rep movsb,42414b38e89445595367a8088c353c5fa84d01e8
+A4.MOO.gz,50,ss rep movsb,7a1870fdbc872f70ba83cf03a7d129c05d1309a1
+A4.MOO.gz,51,ss rep movsb,0f087bbb7f51ddee87e827674e376178c8a8a882
+A4.MOO.gz,52,ss rep movsb,8eaa94fa4f45d9d1f54a480ba4b9bb205f5caeab
+A4.MOO.gz,53,ss rep movsb,802264c6bc69ef044af1166d43985ce7beb36072
+A4.MOO.gz,54,rep movsb,c0cc97f0c57f7426e1e909c0b5cd8bfa242ce94f
+A4.MOO.gz,55,rep movsb,0af5a43f1e521e7c4779336a1031f822c97f0f68
+A4.MOO.gz,56,rep movsb,879274277f65f4a14522023fe7673621c1b35f26
+A4.MOO.gz,57,rep movsb,93984d0b34b6add0dc2cc64ba6dbc156a157e42c
+A4.MOO.gz,58,rep movsb,e04b00ff8084cf798e26b9fbbbe0764055fb2567
+A4.MOO.gz,59,rep movsb,1f46068846c415c6803b367cd7b03251469e6a7f
+A4.MOO.gz,60,rep movsb,7a79234363d6870b3ba5c7a3c25e5f32b5cd69e8
+A4.MOO.gz,61,rep movsb,481151b16dff4690fe8a5c62e814854e2c575606
+A4.MOO.gz,62,rep movsb,ac8d8f429a87728f7500eb4e2a86956bbb1ceeb5
+A4.MOO.gz,63,rep movsb,15d1a7d5cb765511e0b948c9d81fb23356940509
+A4.MOO.gz,64,rep movsb,c183b41f445ed4949d434cc75af17777cd8b0373
+A4.MOO.gz,65,rep movsb,4070ccb9203ff8a444f3f516e76170078e9377e8
+A5.MOO.gz,0,repne movsw,1fe37197e05ec3879549a59c8ea210d1cfb051fb
+A5.MOO.gz,1,repne movsw,a230325f6be44515c67d1d6e894143a19e547d38
+A5.MOO.gz,2,repne movsw,e9f487424447e465c71ed251121fb327bc21026e
+A5.MOO.gz,3,es repne movsw,2b6d24b1d8bd81edff884f64d159cabbd1c05093
+A5.MOO.gz,4,es repne movsw,76b85206cccdf1734df189b4c848675ffa451602
+A5.MOO.gz,5,es repne movsw,ed6d37c8dd3c6d7be1bc9ef2181472344eed0a96
+A5.MOO.gz,6,es repne movsw,579839b324870d3ebf51a1434639e57b8e8124f5
+A5.MOO.gz,7,es repne movsw,087fa258c0e83dfe3512c27c62c0203f5cfc24d7
+A5.MOO.gz,8,es repne movsw,6a12a240bb48ff79c2eb1cfdeb67999b30efdf9e
+A5.MOO.gz,9,cs repne movsw,ce509dfd6a1b2efc9400510de63fddc23a48da3d
+A5.MOO.gz,10,cs repne movsw,766f1d968f58f7e545d9c7f27f541976b56934ea
+A5.MOO.gz,11,cs repne movsw,a704912fb057b810a1b0b15270717c063fcc3edb
+A5.MOO.gz,12,cs repne movsw,db79ce5425893f15d8498d734f4d7353845822da
+A5.MOO.gz,13,cs repne movsw,0c21b388c8e987cacccedc1f4f7af10d15ce436c
+A5.MOO.gz,14,cs repne movsw,9ee250f1b27120f7dd47b706262eeecf7a2cf0cc
+A5.MOO.gz,15,ss repne movsw,a5da810e1f8d2319edb33a81c58b3c65e9ba6eb1
+A5.MOO.gz,16,ss repne movsw,6cfe340df04682ad31ebc8b989618e68c15659cf
+A5.MOO.gz,17,ss repne movsw,14275d1730485da519ce6f06ad3c9f53c213e986
+A5.MOO.gz,18,ss repne movsw,e969bd2dd06b7d65cfad3725f261ec66a954046c
+A5.MOO.gz,19,ss repne movsw,1a95e8f2fc43cc040e75d0380a30bd6ba6463265
+A5.MOO.gz,20,ss repne movsw,31222cff489b9718b8da922097f235cbdb494d38
+A5.MOO.gz,21,repne movsw,f7cb3d1198c91ee15e561b717c67d5930919be36
+A5.MOO.gz,22,repne movsw,38b944841fef1dfa50920d915e1d61d0bf3a1af8
+A5.MOO.gz,23,repne movsw,82d75047f19c7e4107f4514d137dc0d09d72d4b6
+A5.MOO.gz,24,repne movsw,69801248686f111b3116e835a123a1dd35b414b7
+A5.MOO.gz,25,repne movsw,bcfa3eed920fd967cf06b6835c580a1960145be3
+A5.MOO.gz,26,repne movsw,d7237871d40b5adb3590611161fda00d0b7184ef
+A5.MOO.gz,27,repne movsw,83df64bbe07852bdb0f20c88383af09358ed3285
+A5.MOO.gz,28,repne movsw,801508ee1f8c56f8b070cb41104a72ac9841043c
+A5.MOO.gz,29,repne movsw,26580c9e64ad732f9ccebac25e8c68f3529a6cc2
+A5.MOO.gz,30,repne movsw,99723dcd44b37d632260a1e59c48ccfe6dc59f73
+A5.MOO.gz,31,repne movsw,3e6f7247a2c6c6d959d6ac26d1bb697e8524d11d
+A5.MOO.gz,32,repne movsw,79b488b427549ca5519a42531489310815c3af16
+A5.MOO.gz,33,rep movsw,950997169af57dc57999688630959c8036139759
+A5.MOO.gz,34,rep movsw,10d76ddb187de91c75a78bc654b7d32a89d49a08
+A5.MOO.gz,35,rep movsw,c5cfe9f2eaff6ca2216bf2d978dd72766adc6d2f
+A5.MOO.gz,36,es rep movsw,9049d51325db0cafb390685668ef725d231a8d10
+A5.MOO.gz,37,es rep movsw,5735921c3478c2e9aec1ab85e58a06408468107e
+A5.MOO.gz,38,es rep movsw,199e35b2f8db0bbeb0b22c01710400d124cb3f4f
+A5.MOO.gz,39,es rep movsw,457f192b700a1e72818ae068ff41298af498add1
+A5.MOO.gz,40,es rep movsw,4906860c6de11f1d16427bcdc4a5272f5e13c5d7
+A5.MOO.gz,41,es rep movsw,60e9a7dec831cfff5a8aa6ba12293de9aeac2782
+A5.MOO.gz,42,cs rep movsw,83df59f6e6c45b186320c2b40f2730afd3214bb2
+A5.MOO.gz,43,cs rep movsw,4a7a08d2953d3680782f3d519f0746fa380fb39f
+A5.MOO.gz,44,cs rep movsw,52d9da28e17f65c2abb09611076d71bc96c11eb0
+A5.MOO.gz,45,cs rep movsw,0adbc9461c86e2d9b4d0cc6d844fda6afe3769ec
+A5.MOO.gz,46,cs rep movsw,cb22860f9281b56ae537ddb1cd790164bc6a71ae
+A5.MOO.gz,47,cs rep movsw,0b9d0e33d5bf6c23d43a03d54c2720c01544fe7e
+A5.MOO.gz,48,ss rep movsw,34313f2c55eeab4cc22dd4b6588fd379580c864d
+A5.MOO.gz,49,ss rep movsw,ffa477aa07fd7c1222a49fd1ee14449055264a56
+A5.MOO.gz,50,ss rep movsw,11f201ec05ecf4a07aa550e33c693ea63a8aff83
+A5.MOO.gz,51,ss rep movsw,d0124646df8144e5ac8ef688acf9d93e9d6f1187
+A5.MOO.gz,52,ss rep movsw,d1a9a3c8679944051754dd3fc55ddd743d20e32a
+A5.MOO.gz,53,ss rep movsw,fefd88c8322a5f1620e215f04e04bbb2d8dd7a77
+A5.MOO.gz,54,rep movsw,c9a3dfe4ba8ded169410978e27b45c24399ca4cf
+A5.MOO.gz,55,rep movsw,5e2f5b4c34b14812d2cdd6e686c12443bad4892e
+A5.MOO.gz,56,rep movsw,b30989dad800e2d8282c696a54e588b031e1a6e2
+A5.MOO.gz,57,rep movsw,3869650d08a6a676a25633b60511b0e7b0ff5b09
+A5.MOO.gz,58,rep movsw,90144c4eacdb20ee1e5753814d74810e40acc849
+A5.MOO.gz,59,rep movsw,b06487beebd0b016a4690f546c6f3e3252cdc8e5
+A5.MOO.gz,60,rep movsw,2503dac60d2f6d0c9e36521a2c16a6090743c264
+A5.MOO.gz,61,rep movsw,aa5adfb3c5c3a289b8f0036e2cc1145689175d98
+A5.MOO.gz,62,rep movsw,8ab8d15f493fa355ee7ff25e8292bdc2f4f0bf3d
+A5.MOO.gz,63,rep movsw,eb3e6e7bfb2bc6b21312c7d8b3e29204ca898aa1
+A5.MOO.gz,64,rep movsw,fe83c951b5bc9cbd7e78adb423378fd2c68c2cc1
+A5.MOO.gz,65,rep movsw,4b6d42dac79c2e646243901100f5e3d8b5f403df
+A6.MOO.gz,0,repne cmpsb,30c1939afdd146af16a4274568902edfeb217174
+A6.MOO.gz,1,repne cmpsb,a62f69f0f70c6a7458f2b488fdd3f1f892ec7aaa
+A6.MOO.gz,2,repne cmpsb,e6a71c8e9700cb4ab44ac3eb2be84f838b7947df
+A6.MOO.gz,3,es repne cmpsb,6eaac4aebea80f3a3d635dd65e55bd512695d3d2
+A6.MOO.gz,4,es repne cmpsb,7dd372dd65c214347ada8f56c546396f54df03dc
+A6.MOO.gz,5,es repne cmpsb,b90df17371bfa3ce7b4a02c4e38eac20618432f6
+A6.MOO.gz,6,es repne cmpsb,d83087edc2ed34b41f5824fec6d7eef7563eb5ae
+A6.MOO.gz,7,es repne cmpsb,89381cb35b17a0ce39303a78e1f0c789114a48df
+A6.MOO.gz,8,es repne cmpsb,6a90988f1be3bf58fd1f1d98a32c54f640198b93
+A6.MOO.gz,9,cs repne cmpsb,8482dd6b8667a0b954decf01481e5ea44e50727e
+A6.MOO.gz,10,cs repne cmpsb,05ce8fdd280dd4a1c80e8c00361d0518c0038d8e
+A6.MOO.gz,11,cs repne cmpsb,a93bb9efab44f85e95d6b0baf867a0b0bb439038
+A6.MOO.gz,12,cs repne cmpsb,2aaf4ff73a1cdafb05484e82ab2e5557604c1057
+A6.MOO.gz,13,cs repne cmpsb,d9af751c536784b0ec61b37d54a5beca4097b2b6
+A6.MOO.gz,14,cs repne cmpsb,821d886de42c679af638d78b22f94eeb06f14e60
+A6.MOO.gz,15,ss repne cmpsb,5be4628fee472ae3db90cbb9b749954602d0238b
+A6.MOO.gz,16,ss repne cmpsb,7d8d8b2c6d04c377a7c71a23e2a36d336e4fb8ad
+A6.MOO.gz,17,ss repne cmpsb,b014ca5d98e46d03d6f3b35dd861fe304371a587
+A6.MOO.gz,18,ss repne cmpsb,0f99bc3a03865816b3af4dea6718b3d87a15f39f
+A6.MOO.gz,19,ss repne cmpsb,7a4382bad7352ef75fb104ed86ef082954c6cbbf
+A6.MOO.gz,20,ss repne cmpsb,e1570b987782ba34a5cc17c4ee8c70ee49fe88a8
+A6.MOO.gz,21,repne cmpsb,68edb4c289786995706358818bb1b05c20716516
+A6.MOO.gz,22,repne cmpsb,782fef2a4c841d9a969f07e08e287c7224d33b7c
+A6.MOO.gz,23,repne cmpsb,2c505cd0c612ebd6cf9e56ab307e56e507620121
+A6.MOO.gz,24,repne cmpsb,2f02911807992653394ceac91e574ec409e987df
+A6.MOO.gz,25,repne cmpsb,7beb20e9eba8f9c8bed72e0fada20e27e9dd33f0
+A6.MOO.gz,26,repne cmpsb,e2188b64804d6a6b46af5d20462a7d829af0a711
+A6.MOO.gz,27,repne cmpsb,08e8e0ddd222579622eff466b43a8887aea048ea
+A6.MOO.gz,28,repne cmpsb,28f864159557968aa301526f12514a3ff8c5ae2b
+A6.MOO.gz,29,repne cmpsb,a7ecae2b1412f05ed62c01bfe28047d776761450
+A6.MOO.gz,30,repne cmpsb,750d271e91addbe854a1fb55f2675fa82cf00dbd
+A6.MOO.gz,31,repne cmpsb,6856c57a05ae0c862135f4635ded918d757373a1
+A6.MOO.gz,32,repne cmpsb,8df366db572cedf2b1d40b32c36a7a5664fe575f
+A6.MOO.gz,33,repe cmpsb,8be76fa36f09c3f59f1445b76b4834fa15a68d53
+A6.MOO.gz,34,repe cmpsb,1d2f655813a9a6f4051fb52aba198c272d41c2f7
+A6.MOO.gz,35,repe cmpsb,63f80ce0e75f15f0ab5071e743f47c1b08065a5f
+A6.MOO.gz,36,es repe cmpsb,014ad6e2f59c908d8dacfb347a8a1415c4106888
+A6.MOO.gz,37,es repe cmpsb,da902fbb4fc7979fe4694dc4317918a12a684451
+A6.MOO.gz,38,es repe cmpsb,7797f1902708c3309cff9dd517ca373cbabc19f1
+A6.MOO.gz,39,es repe cmpsb,77ecb22729be689358eeeb92b018b387bdb45deb
+A6.MOO.gz,40,es repe cmpsb,bb102c153ef44c6c40800d74c55607d9a1ac9952
+A6.MOO.gz,41,es repe cmpsb,d00d3a8302ea69dd846a44b948d3781366f725fe
+A6.MOO.gz,42,cs repe cmpsb,55cf43091331d2288b1f6786f9f1cd2f48d8c2fd
+A6.MOO.gz,43,cs repe cmpsb,1e5316219f9c9027f0794be06a3906583ecdb639
+A6.MOO.gz,44,cs repe cmpsb,743c7cd1c8ed014e2d01b11c93c2dbb0562ff918
+A6.MOO.gz,45,cs repe cmpsb,a7f931046163ec4ae60534d2d80f0ba4dc5a2e90
+A6.MOO.gz,46,cs repe cmpsb,56eae06e6e77dac5e48a9abb42a598e08d5cca33
+A6.MOO.gz,47,cs repe cmpsb,de6b86c41be6403504a5575f42411bdd2fc4c74a
+A6.MOO.gz,48,ss repe cmpsb,301c90ee3c42b19474d303b6e9b6108d61e54c6a
+A6.MOO.gz,49,ss repe cmpsb,2a48ce7b88bfb59a76c309ca27e80041a497536f
+A6.MOO.gz,50,ss repe cmpsb,b1e72d024e9d7cc862cc7a89647220bc5a093139
+A6.MOO.gz,51,ss repe cmpsb,121daabeb936968f7460793112200e939c77c56d
+A6.MOO.gz,52,ss repe cmpsb,88e09bec2406e2c6821269ccbfd2576740d8541f
+A6.MOO.gz,53,ss repe cmpsb,d68ab34f1ba1112816389b4038548c0e5b94599f
+A6.MOO.gz,54,repe cmpsb,15a434f59e73ee58576e631197702e610a112ebf
+A6.MOO.gz,55,repe cmpsb,56465c24a106034ef70ac418940776a1bc075644
+A6.MOO.gz,56,repe cmpsb,46d22a66a3a5f3b1dc43ad3ea8ffe486d1ff2a45
+A6.MOO.gz,57,repe cmpsb,0f0075f36ba78da5555a343339b6f7f7372183ff
+A6.MOO.gz,58,repe cmpsb,73922629972b99d63fa980536fab120baa315f12
+A6.MOO.gz,59,repe cmpsb,bdad7769ed1624b6933a1e652d0dfb40eee7a8dc
+A6.MOO.gz,60,repe cmpsb,95267921a90d2751f6d96d7edf6ebe71d8f3094f
+A6.MOO.gz,61,repe cmpsb,9be2996d723028fcab6bbfd4ee41c16a309e7b23
+A6.MOO.gz,62,repe cmpsb,e11696306ff3d9eda860c6453756ec151ac5c6dc
+A6.MOO.gz,63,repe cmpsb,c7d11239be690f81c8a12a664b413392426ea4a9
+A6.MOO.gz,64,repe cmpsb,9114300a0ef4a80471e2cb0989040d38ce2e96f6
+A6.MOO.gz,65,repe cmpsb,05a82d8db27507143096464171dbac8763995813
+A7.MOO.gz,0,repne cmpsw,be54ea582b8702b9fef50572c84d3989796ba7e8
+A7.MOO.gz,1,repne cmpsw,dbaff5cc98152e61630f75057a88c9ce209817ea
+A7.MOO.gz,2,repne cmpsw,afd922c6cedb617d59702b51952835b162dd650d
+A7.MOO.gz,3,es repne cmpsw,7a13f098b25177357993549bf3af04f9bb9aa46e
+A7.MOO.gz,4,es repne cmpsw,4a79b82ff94f64ebcb4351427f0202a1d07c79aa
+A7.MOO.gz,5,es repne cmpsw,9706718ef04d3ae149baeb9d6bb6e470284d54df
+A7.MOO.gz,6,es repne cmpsw,1add9086d99b65681bd71e7e7ff2675a19b52cc8
+A7.MOO.gz,7,es repne cmpsw,28783ce6471079ee6d37f5827de0463dbebbd4d4
+A7.MOO.gz,8,es repne cmpsw,a260a06e43fe5466bbee9bc403594a9d04939892
+A7.MOO.gz,9,cs repne cmpsw,8c656ea5efda7abceee3898a81f606ac10b5168d
+A7.MOO.gz,10,cs repne cmpsw,ffc71a94cacccd02ce00355668e3aecc42ee800c
+A7.MOO.gz,11,cs repne cmpsw,15e2a0a291004936560acb4da85efdd54db674e9
+A7.MOO.gz,12,cs repne cmpsw,a1fc01e75aaf59ac86c5834d9ade299544d3210e
+A7.MOO.gz,13,cs repne cmpsw,a8994c4d52810e334b64a4e836405fac75cc3e52
+A7.MOO.gz,14,cs repne cmpsw,b6f89a0483fd98f40a13f5870d57fdd3a8c5c4f0
+A7.MOO.gz,15,ss repne cmpsw,7249fc1e469749e2003de1a31bc6643dfcb0ea67
+A7.MOO.gz,16,ss repne cmpsw,a6298f0efbe5ace72f4cb2f1360c21f6e1618d4c
+A7.MOO.gz,17,ss repne cmpsw,52032bfabae8f7db3507bcd5704a06140b2a2209
+A7.MOO.gz,18,ss repne cmpsw,00956621bacba9a28f5f961b590ee1296ca565bc
+A7.MOO.gz,19,ss repne cmpsw,430e59a598f2a2e024f264331aec07b3e52143b6
+A7.MOO.gz,20,ss repne cmpsw,85743a0ab149ffad543decc98554963ceb11a174
+A7.MOO.gz,21,repne cmpsw,c1dd57e7f556ecbbde4678e449d263ee0d8aa806
+A7.MOO.gz,22,repne cmpsw,e2d3e82b0a586607974781e9f6982fbece37a437
+A7.MOO.gz,23,repne cmpsw,d10e122a287fd80589313db13f917a350016c7d5
+A7.MOO.gz,24,repne cmpsw,b1b08f5d7c2d4c7eaad311a04754300902e34720
+A7.MOO.gz,25,repne cmpsw,cc37a286427e615f48851e8f550edbaf9847f92e
+A7.MOO.gz,26,repne cmpsw,e081586e6393f0b7d5b58759b16f254381dae8f4
+A7.MOO.gz,27,repne cmpsw,3472b019ed3e01e1dcee803e70820b7eef1ee484
+A7.MOO.gz,28,repne cmpsw,7de8cdd99b3802e68c1bda688a89a2b598e8b173
+A7.MOO.gz,29,repne cmpsw,61e2f1989a8088decbf1a0aadbe474fce08f7d51
+A7.MOO.gz,30,repne cmpsw,eaf8605b7bce00a99c4d383721375341ff100316
+A7.MOO.gz,31,repne cmpsw,4a442a29d1e2c07f3d298ff339d7ef52cde61b7b
+A7.MOO.gz,32,repne cmpsw,d68d4df87944fd6e33afd58d72cf9cfbfd71626f
+A7.MOO.gz,33,repe cmpsw,2ccf1e5a5e7dd3318a5f00b6d653b9896a0580a9
+A7.MOO.gz,34,repe cmpsw,659bf940248dd22e72d14587a88a6357303cd60e
+A7.MOO.gz,35,repe cmpsw,a45be23badfb95853495b05436370123f1c8dbed
+A7.MOO.gz,36,es repe cmpsw,2672f4c2ec9d6aa92bbb2f06f07771c569e90686
+A7.MOO.gz,37,es repe cmpsw,44564ec737c3293d9c5a98b5cff23977345b826c
+A7.MOO.gz,38,es repe cmpsw,2d5fbef213a6bc999eacc8d222b672c3e297f029
+A7.MOO.gz,39,es repe cmpsw,a346604e7ddd052a6ed9ddb7400b2f1c4a14ebee
+A7.MOO.gz,40,es repe cmpsw,ce1ca461ada1a086068327668bcdb5b090418949
+A7.MOO.gz,41,es repe cmpsw,7f2b07200996be2d43a019f0c6d99fe4ec7fa753
+A7.MOO.gz,42,cs repe cmpsw,d2e413d698f793eb2fd807204cbdfa424e3eb758
+A7.MOO.gz,43,cs repe cmpsw,5e23d9c847ff39c452b38422fce0c0464ece1acf
+A7.MOO.gz,44,cs repe cmpsw,8dc4715af7e9a616369badb17e649d7a5ffe4b00
+A7.MOO.gz,45,cs repe cmpsw,bb2881e5b2fc8482471aca63b06e60933f74e3c1
+A7.MOO.gz,46,cs repe cmpsw,ad98ad9fdce29ff70f30d53a9010faaf152b8b1e
+A7.MOO.gz,47,cs repe cmpsw,f9f90946959f4f66c8b662652434475f896e4929
+A7.MOO.gz,48,ss repe cmpsw,9a0ac2118845345707e4257f5bb1e1b03f1d4f7e
+A7.MOO.gz,49,ss repe cmpsw,9d2349f86b53d742f911ee19a6cb05adb3d4fd5f
+A7.MOO.gz,50,ss repe cmpsw,b152ca6e620e995e303ae76010e9e8b3f8ee7678
+A7.MOO.gz,51,ss repe cmpsw,f612fd15167eb84325099f5c864b68870a674330
+A7.MOO.gz,52,ss repe cmpsw,74cad0bd82c32938d367c93861c42814b99543fa
+A7.MOO.gz,53,ss repe cmpsw,22c00896b2e5295811b560b1ddf60fce96d195d0
+A7.MOO.gz,54,repe cmpsw,5f85be11b3bf59c8ef25da9c87870ed3dcb9368d
+A7.MOO.gz,55,repe cmpsw,42849231ef33b6058080b0dae28e0f149712b47c
+A7.MOO.gz,56,repe cmpsw,0a319b42822aed85995e08e34e07a8a975f5eeb2
+A7.MOO.gz,57,repe cmpsw,bf14e9c307895fd20b828ae8852d643454df32e8
+A7.MOO.gz,58,repe cmpsw,64b4f9aac737edb9505a2938b6c838a5268b8d01
+A7.MOO.gz,59,repe cmpsw,6abb42811962ae7c1abc52e0d71742d16f0b2127
+A7.MOO.gz,60,repe cmpsw,ec72b0113d90715c10164b89d6042edb1e592595
+A7.MOO.gz,61,repe cmpsw,315bfab14c383c12c379a52bdcecda909cf17c2f
+A7.MOO.gz,62,repe cmpsw,0ac5250a1fd8c90d9c306f917425e860011fd15c
+A7.MOO.gz,63,repe cmpsw,eb4327b49fe8e70ddb0be27f4f32cfb37c6a393c
+A7.MOO.gz,64,repe cmpsw,fbbd2837c9719ad78af80d9d52aa1f1a358e3a91
+A7.MOO.gz,65,repe cmpsw,2cb8552ab2f36a0ab2d216c477201a1069281edd
+AA.MOO.gz,0,repne stosb,a5e666c00b6a9b27c18048c7e079b69690148042
+AA.MOO.gz,1,repne stosb,ab848356f5264a54b1f2a31b1b29f70cda5c2fb0
+AA.MOO.gz,2,repne stosb,e5dafbe9657cf1b2707a127cc7e8bd8e5c1765a9
+AA.MOO.gz,3,repne stosb,d3c02bb73acc3673707443e025a9587888d97df0
+AA.MOO.gz,4,repne stosb,2274f106fa52c27c4d575636d9fba644d20aa0c0
+AA.MOO.gz,5,repne stosb,06a8b45a807502e80804ba7eb85741b8d5c29d39
+AA.MOO.gz,6,repne stosb,70abb3e1e57d0e2bfb456dcb27e5d4c045dcf944
+AA.MOO.gz,7,repne stosb,738706bb2496bccd5dfd4e503413ea6485ebd58e
+AA.MOO.gz,8,repne stosb,588d90421ca71a9f49482953361d558f34d76d84
+AA.MOO.gz,9,repne stosb,41377f0d16d35f57bf120031bfde13de893f6b60
+AA.MOO.gz,10,repne stosb,5283a009f9c893db1ff6e9a51e189b401fc00d35
+AA.MOO.gz,11,repne stosb,d6b927253162f4e25505b25d19aca8770e88186c
+AA.MOO.gz,12,repne stosb,897f7b8e91015fb6abf2a71a89cdfad726becf71
+AA.MOO.gz,13,repne stosb,86062595cafb70f773b2269e1f8f4874b131ccde
+AA.MOO.gz,14,repne stosb,033e7c1c413a0c07a8e093394ef35b5b70c4d78f
+AA.MOO.gz,15,repne stosb,26b012c5ed02ace54e7344754ef821a65ec997ab
+AA.MOO.gz,16,repne stosb,23e0328fdd5eb6b7ac78c0c51c5e63c7fcd18aae
+AA.MOO.gz,17,repne stosb,0976fd8ed5f716c7065d58db24dbce2a5754eade
+AA.MOO.gz,18,repne stosb,f5cda4bf17c56f3fcdee17c716075835d91b2267
+AA.MOO.gz,19,repne stosb,5835306c0643fb9e82bb05dad0ceb9a6e0f1846b
+AA.MOO.gz,20,repne stosb,92858041c977e3626dc42bbe37acfde4b2fa641a
+AA.MOO.gz,21,repne stosb,4aec71df6cd28c7525b29cfea03bf56598563bb7
+AA.MOO.gz,22,repne stosb,75beac74ba66f07f65777f20bc8a932ad59a252b
+AA.MOO.gz,23,repne stosb,2bf0aedcfdbb37859a0eccd1d7a73f59f3288e74
+AA.MOO.gz,24,repne stosb,99d0a31164b7ac7c8cc061c005e3f7bc3288bf01
+AA.MOO.gz,25,repne stosb,2b93d6d0fc08ee8a26d5a65e2bf2af7333eee238
+AA.MOO.gz,26,repne stosb,ce84560ac28fdd134445d2a7f6140c3105c21dc5
+AA.MOO.gz,27,repne stosb,bf4d7adcde0259187258d0817aaf63108c9373e9
+AA.MOO.gz,28,repne stosb,fab7e6ec9aa823ff89a26920a12b561588759baf
+AA.MOO.gz,29,repne stosb,c21f6c0d969885333d712a3db89275ad0a4049bb
+AA.MOO.gz,30,repne stosb,be5f0c825f1d9650cee17e1fdc8a17154ee6a13e
+AA.MOO.gz,31,repne stosb,8189439b3a35febffdcfa344145380b3acd363ba
+AA.MOO.gz,32,repne stosb,479f2ed7967128502bd08700999fd8925d8738d6
+AA.MOO.gz,33,rep stosb,2b8e98e9064ac6ad6d2f57e4254571d1ea986ea0
+AA.MOO.gz,34,rep stosb,ea0cb632b7738d73c7a4690a03a401e862fe251b
+AA.MOO.gz,35,rep stosb,b99fe554995af7155ee366a3ff3a9fc9e6420d6b
+AA.MOO.gz,36,rep stosb,d5e90c8dfb66782b3f66aa5a30ab17c202b0eed6
+AA.MOO.gz,37,rep stosb,8b28f7a72fb251e2a8886db1f167beb617228417
+AA.MOO.gz,38,rep stosb,adfd8603e2236d7257c0293920d27d447d2d2cf1
+AA.MOO.gz,39,rep stosb,8065beb64c568215d68b78183773c51b6fa22410
+AA.MOO.gz,40,rep stosb,7ab774f31f3130e84ad44a5eb8aee97e02da9f78
+AA.MOO.gz,41,rep stosb,977efc2acd8fcbbbac6bffc8ae8ce6c6ee4091a1
+AA.MOO.gz,42,rep stosb,9d1ea5c7a0791c04211e0f1007a3a7bd44f8e4ce
+AA.MOO.gz,43,rep stosb,3481e974bca9796cf70e681e5a16f9ab0da9bfdc
+AA.MOO.gz,44,rep stosb,14d60c403ea0545397edf542688655fbc65c94e0
+AA.MOO.gz,45,rep stosb,a7b6b34aba7329b0678d54e6308e6c1eb86a0b1f
+AA.MOO.gz,46,rep stosb,11d8938305d8bb29f102a90a0b573daed06d8aec
+AA.MOO.gz,47,rep stosb,c60955efeb965c6f82517bd7d9fb4f4b97ffeb1b
+AA.MOO.gz,48,rep stosb,ff505bb5c4456d95a621bd950dfcf4fa65b0aa84
+AA.MOO.gz,49,rep stosb,5eb117fc5e82af6bf9c466cfdd67c19e159771ef
+AA.MOO.gz,50,rep stosb,2862ca8d26e443f4b68726571f9b7115a51157c8
+AA.MOO.gz,51,rep stosb,9486dab8bb1dab24276feebbf96a344bbf02d07a
+AA.MOO.gz,52,rep stosb,f4748078e5433757ac7f270326cb4b987cf762e4
+AA.MOO.gz,53,rep stosb,e80b440028a0253bd73f3d20a0ef3941cbbbcf6c
+AA.MOO.gz,54,rep stosb,8ced54eb03fce44d07149e98d6abddc4ae8d3d8f
+AA.MOO.gz,55,rep stosb,4c38871df1332abb5f65d1e6dad3195ddd0cc714
+AA.MOO.gz,56,rep stosb,cbf6c4b2ab1de7da1a1543fbe808f6b7b10c8542
+AA.MOO.gz,57,rep stosb,cf4e2e737f79ad731ab81fb8f2db9a0a03fadcfb
+AA.MOO.gz,58,rep stosb,23b8745d63db718e579b8f87946797328824e913
+AA.MOO.gz,59,rep stosb,4ccb916b531359a54ef78a8a6d57821c32bc2469
+AA.MOO.gz,60,rep stosb,81ed26baae6303d3032c6c0c7a0e210d28c36594
+AA.MOO.gz,61,rep stosb,5c9c48740dcc52f68c2866b6f16a4efaa5ffcb49
+AA.MOO.gz,62,rep stosb,6cfb2c68c1f3906ab0b443ef11ee280e5f22dc32
+AA.MOO.gz,63,rep stosb,43e0af58f9d1b0b6e463a983cf96852e12df30c1
+AA.MOO.gz,64,rep stosb,948526db3a7964ad1819d0ed32fe297dd1c06a9f
+AA.MOO.gz,65,rep stosb,4ec0569c4d91a8c265810e7a825838bf49c20c5c
+AB.MOO.gz,0,repne stosw,b90613e0f582b61628a9d9e24c9b011a1aa1da25
+AB.MOO.gz,1,repne stosw,ebd0ab27c72795042c08ea3ce372dfa25eece6ff
+AB.MOO.gz,2,repne stosw,609983974314d7d032528e3efa82e8f7cf657552
+AB.MOO.gz,3,repne stosw,1678ce4a7de5598fd423924e6f31c6abe1a5782b
+AB.MOO.gz,4,repne stosw,5a852a4f619fc1ce88a8bd2246d2d23af92db883
+AB.MOO.gz,5,repne stosw,ef6a910df95117034dd777cfbbd6aefff236cc7a
+AB.MOO.gz,6,repne stosw,19b5ee6e484959b03d0a3ffb07aff9cd7494b343
+AB.MOO.gz,7,repne stosw,09d251f1c2e4b0f9dc5d8040d0c036e3b941efc6
+AB.MOO.gz,8,repne stosw,5a842345b51d6fe98922cb8a5f0b7eac785b4b85
+AB.MOO.gz,9,repne stosw,ce808d341cef8a6c8c89edbc8660604071908b95
+AB.MOO.gz,10,repne stosw,d2ef914ec671d3aa13c5460cd5c9c723b37a30eb
+AB.MOO.gz,11,repne stosw,5569757ee487b5976fccc1e9ef4ecfbdf12f6007
+AB.MOO.gz,12,repne stosw,b1aabd3019f2f347192b0a8d263c0874944eeea6
+AB.MOO.gz,13,repne stosw,03b1794dbf241ebf762b1976e45f63e7da4d08b2
+AB.MOO.gz,14,repne stosw,cd5e142553439d1ce3c6757b59dd8ac2d066741d
+AB.MOO.gz,15,repne stosw,d53b57917f69a15a1c93a0dff9b42e2ac6d6f674
+AB.MOO.gz,16,repne stosw,f3bdbb75018b17a95ee73c1b44b38c63e480f787
+AB.MOO.gz,17,repne stosw,68fb1ca6dec1404ba06dfd867a0407a87eef1e9d
+AB.MOO.gz,18,repne stosw,f17c5b9c23de3f08982df7775922b92f269c36f9
+AB.MOO.gz,19,repne stosw,dcd0a4a7f103cea2fa0f4ebf8a49af46b4be6c7e
+AB.MOO.gz,20,repne stosw,f3eb056d8c9f1c15118c040b5c458899b1df03fd
+AB.MOO.gz,21,repne stosw,0857f90047600ff96472f2895383eb11eb067459
+AB.MOO.gz,22,repne stosw,9b0dda56159341563d8bd301786329c165f9fb06
+AB.MOO.gz,23,repne stosw,a24f1f77d3b071f7b15fd817bb58d98b666b7206
+AB.MOO.gz,24,repne stosw,69808105e5c86ddf627b9374b04a14f84fcb20d7
+AB.MOO.gz,25,repne stosw,11179e8c7962112aa704797339d5211985a84832
+AB.MOO.gz,26,repne stosw,a56b5af9b5fbd10c3046b9bb0347a6247206fee3
+AB.MOO.gz,27,repne stosw,6defe669a00381f45e9b55e55c7b60421bba6cf7
+AB.MOO.gz,28,repne stosw,2817b83621f6f56c8fd5036ec5f78c06e8c2bd13
+AB.MOO.gz,29,repne stosw,653804742a42f302d8057faa067c3c6b033abec8
+AB.MOO.gz,30,repne stosw,16b09f0f4f0259a67162972c5dfc1cb1a5cb65b3
+AB.MOO.gz,31,repne stosw,08816061b248b6ae966f16f6315e393707ea03d8
+AB.MOO.gz,32,repne stosw,330306cab6ae006f4dc28e336425cf48e3f9f65b
+AB.MOO.gz,33,rep stosw,5bdba8ab0770dec60a3eac3751cb431dc31f8915
+AB.MOO.gz,34,rep stosw,fecf9d435c80a7e8b3a00f60d498b97ea4ba2e0d
+AB.MOO.gz,35,rep stosw,5a1680c5c234308660f1742c52d61b715318a738
+AB.MOO.gz,36,rep stosw,55f8489f8dd341de1ed52d08793f27d108a04f68
+AB.MOO.gz,37,rep stosw,57f0ee4a4447862e333dea2bad9940e3194f8156
+AB.MOO.gz,38,rep stosw,be66ad18dc5f0910b507e89370bf32f03979fd2a
+AB.MOO.gz,39,rep stosw,24cf39774aa624159f3ebd46ea8ca8fc3a1e3f0c
+AB.MOO.gz,40,rep stosw,4e1b6a708b021fc1e60db460ebd710787bfeadcb
+AB.MOO.gz,41,rep stosw,12cf8f90ceb9ccb7c7eeaefdca5da33b90dd774f
+AB.MOO.gz,42,rep stosw,5eec21f93b92ccc03a7ee51d32cb4a15b7a3aeae
+AB.MOO.gz,43,rep stosw,66f138c0748d70172a64c4f89a9e9cb7bae8e2ec
+AB.MOO.gz,44,rep stosw,929de1aa65d5f08123914d5ea3ee5f3ea8a27929
+AB.MOO.gz,45,rep stosw,3fdc4ad081cf34825abb8213c9a039ae2ca5c66c
+AB.MOO.gz,46,rep stosw,5da6b9d6a4d53df8825b9865cc7ba91228301eab
+AB.MOO.gz,47,rep stosw,a84f74ca54d9e060a842480f76659f7ccf88a78b
+AB.MOO.gz,48,rep stosw,0b5dce854b32b343eebdf3406e24a90d942127e4
+AB.MOO.gz,49,rep stosw,57a224a83132a9ebabaf6179b78d8040cfe6a99f
+AB.MOO.gz,50,rep stosw,6ece0ea5fa83c676ccbddbd43b88ad47f60ebc77
+AB.MOO.gz,51,rep stosw,625b4b163a0d5c62779a48711718dd1af5411cae
+AB.MOO.gz,52,rep stosw,c3abc17c5796d1b8454e39bdb2b977b01251ad6b
+AB.MOO.gz,53,rep stosw,ac29365e5aca5719b6b9ed2f66321264a3a95d79
+AB.MOO.gz,54,rep stosw,dccbeeb6c0ea7454ad29d642c2895edf9638fcc9
+AB.MOO.gz,55,rep stosw,e631875cf2bdf443dab2794910b0dbe5047fe6ef
+AB.MOO.gz,56,rep stosw,6790d15d6b6a6590d3d27ac7c9f8de6eb78b6a79
+AB.MOO.gz,57,rep stosw,9bbf02c35b54c909db85284d20f185b76ed7623a
+AB.MOO.gz,58,rep stosw,8a84b2bad9274430fef7d5f5ecbc93f44475c259
+AB.MOO.gz,59,rep stosw,000a31a2f5ce8d782486453219e83907798aea3a
+AB.MOO.gz,60,rep stosw,ba12cbd68f643787ae660ec9a4245496e3f5ae2c
+AB.MOO.gz,61,rep stosw,b857d464356946a5118f7a9d5261311b575b8940
+AB.MOO.gz,62,rep stosw,363b9296a9c0fffbbdc7e9a2ee750a34259ecdef
+AB.MOO.gz,63,rep stosw,345e5ed2cb2ec78a125dfe49d9dfea4416c954d1
+AB.MOO.gz,64,rep stosw,aad9ddcde04b177d9bb4b9fa8535a94e5f9d07c1
+AB.MOO.gz,65,rep stosw,0cb8a9ee8557ebc8c1bd2a9dad46d9267f2e83af
+AC.MOO.gz,0,repne lodsb,4f01534accc58960668fbc3473c04d75e05fca7f
+AC.MOO.gz,1,repne lodsb,609d1ca2e9c4566675a23a77602b093f825cb32d
+AC.MOO.gz,2,repne lodsb,f91e17b0eca9a89859052b614f65d466dc0ae77a
+AC.MOO.gz,3,es repne lodsb,1b1174cdef5c38c27956b0bdeb579572571b2997
+AC.MOO.gz,4,es repne lodsb,8e4cc277819ffd9b14add12513a5f80362d68698
+AC.MOO.gz,5,es repne lodsb,2db48aa2c4fdf585b9c7fd6276189b799f92b886
+AC.MOO.gz,6,es repne lodsb,b4523171c6db9b392149bc44aa334591396ec83a
+AC.MOO.gz,7,es repne lodsb,a81b2cd3b0aa8b013cd0e020a765b1acab9455cc
+AC.MOO.gz,8,es repne lodsb,8f84b92ffc15a5aa929843095baf7e5f3dcc335d
+AC.MOO.gz,9,cs repne lodsb,946102b78031d764ea04ba91ab7ac8603ccd7631
+AC.MOO.gz,10,cs repne lodsb,8d666a5be92ef5d835357fc79b7e42251c607d02
+AC.MOO.gz,11,cs repne lodsb,45c6cb5488e9c5a62058bc3885ab8f9de34a6693
+AC.MOO.gz,12,cs repne lodsb,ae03e2982062a17aa5e1e37728cb5236ecc13a6d
+AC.MOO.gz,13,cs repne lodsb,01a9aab00a60a5b3021d1894e8c8c247423b7d8e
+AC.MOO.gz,14,cs repne lodsb,e179e00753bf93b06e7d6f42adb037249c435685
+AC.MOO.gz,15,ss repne lodsb,ab1bc505c388a54b072f06fc386b8c47057cc912
+AC.MOO.gz,16,ss repne lodsb,2f112b1d938716c34529086a0e098924125236d3
+AC.MOO.gz,17,ss repne lodsb,0f1d7f2f8d9eb4976bdbd0dfe6c33c82b443adaa
+AC.MOO.gz,18,ss repne lodsb,75af3052d1905d0fdf1310eadf63dc281fe27b36
+AC.MOO.gz,19,ss repne lodsb,59336e957ba46d4d803a91c6eedbd8244d92cd64
+AC.MOO.gz,20,ss repne lodsb,b69d3c8d2ab22ae4c6a9d76798f08126c4faeec5
+AC.MOO.gz,21,repne lodsb,81b8bfe673aa715e0ee5a71c5fb70693aa2784c0
+AC.MOO.gz,22,repne lodsb,e073fd0e2192f3b3c960a38e0b514883269a2cac
+AC.MOO.gz,23,repne lodsb,bdeab48008fb37257d270aeb75cca1200fef7d2b
+AC.MOO.gz,24,repne lodsb,2d35905353e3d510d552f81dd61bc83eae172afc
+AC.MOO.gz,25,repne lodsb,ee993ab72d69864de4ceeda2da77d8eb11a46ae9
+AC.MOO.gz,26,repne lodsb,eef2bcfa530b18576363d40c6ee6480a3e0bc24c
+AC.MOO.gz,27,repne lodsb,24122e6df961c74103d238c063bc671e55576163
+AC.MOO.gz,28,repne lodsb,7a2bd3ae9c2117191ab255d6f269bc34eadb7989
+AC.MOO.gz,29,repne lodsb,e28db2b287b5323d2ea05a76237fd49ba563d2b6
+AC.MOO.gz,30,repne lodsb,3f5c43f3899c633742466b540918512b362442e8
+AC.MOO.gz,31,repne lodsb,11c5fe73e1ef0baec616faa9dea7bb56c90d9b3c
+AC.MOO.gz,32,repne lodsb,d02ffd57fa17c44a1da9fbd962195ce891a5459e
+AC.MOO.gz,33,rep lodsb,182ebd2ec278acbb8b560cc1b875f963812b311b
+AC.MOO.gz,34,rep lodsb,a467c0a980fea3663b3b013c823e2ea595f5663b
+AC.MOO.gz,35,rep lodsb,a8d3a3a84291d8ae038f14601ab1a0e02c08d022
+AC.MOO.gz,36,es rep lodsb,8e8211bac56764294311b638a1e34819121f2d91
+AC.MOO.gz,37,es rep lodsb,bada7147329d4ae7ce06bb9c4cf6d0fda933a897
+AC.MOO.gz,38,es rep lodsb,30021fca085b252322ee92276d31856bd1cfa603
+AC.MOO.gz,39,es rep lodsb,063d3e0c6393d2f6e6f1fa6cbde43f32ae40d340
+AC.MOO.gz,40,es rep lodsb,3a1e6b862016a509517e7ddda7f37e1ed449b500
+AC.MOO.gz,41,es rep lodsb,a6ceb61fbb283f6d8565add07d6a19024236f4d3
+AC.MOO.gz,42,cs rep lodsb,95c7936a969aa16388a7937f5582ba9c086ab315
+AC.MOO.gz,43,cs rep lodsb,8d675a3d425acef78f8551018e0b176cd396fbad
+AC.MOO.gz,44,cs rep lodsb,2da253acf98808fb63034bd58ac87e3064b4828f
+AC.MOO.gz,45,cs rep lodsb,474caba89584baf344ea1af6e8ba7ef09fe63c24
+AC.MOO.gz,46,cs rep lodsb,3bda594083fb2316444e04795ea7bc1cbbbf36ca
+AC.MOO.gz,47,cs rep lodsb,b4dd22d8434eaba6afc67a880f68205d9cb1a6fb
+AC.MOO.gz,48,ss rep lodsb,e9a665770c6c3025188b925bf11a4083b84c9c3b
+AC.MOO.gz,49,ss rep lodsb,c9211a08d331af6317c1afb8ac4f1d6195b7964a
+AC.MOO.gz,50,ss rep lodsb,c6174df92782a24a3959a72af41fe391359f0a58
+AC.MOO.gz,51,ss rep lodsb,fb57a42d792d0cec78b246ba32b3d616d5295bcc
+AC.MOO.gz,52,ss rep lodsb,03e851acb21f1fea52e4505306ed5b37ab6f8fd9
+AC.MOO.gz,53,ss rep lodsb,c1bdf2c703bbdb0278813771f0f229eab9fa36d1
+AC.MOO.gz,54,rep lodsb,1ab8adc66e5a0e1dadd7f4d6ba9b197d0f594293
+AC.MOO.gz,55,rep lodsb,87542d617c1045053bbdef9278233df15f0da187
+AC.MOO.gz,56,rep lodsb,33d7dfb6c48df96bc4024a9579b7dfc63df06655
+AC.MOO.gz,57,rep lodsb,25a9e6918d1eceae22006a38da95ca875a753d49
+AC.MOO.gz,58,rep lodsb,88fce86b9cef24d61381d2453f5d95d66087d8bd
+AC.MOO.gz,59,rep lodsb,75a654dfb511aac7e7a8e479325d118abf244b8a
+AC.MOO.gz,60,rep lodsb,24ac9dc664c0c4671e30977f1855f3ca69af996b
+AC.MOO.gz,61,rep lodsb,0372d8cc0024e0bcaf3315766c2d29d3911cc173
+AC.MOO.gz,62,rep lodsb,955edbc1a25daff159c1de5fee7c43838b4ef0d7
+AC.MOO.gz,63,rep lodsb,c4b6a8b2d62394372bd1c97b480384839ced59b3
+AC.MOO.gz,64,rep lodsb,2b9e0a7e3af7df671e657185386aceeb87b71936
+AC.MOO.gz,65,rep lodsb,8babf34b596bbcc5a9c2601a51830ab82d36a116
+AD.MOO.gz,0,repne lodsw,85289ad3d2051404da368295c81ab78710ace314
+AD.MOO.gz,1,repne lodsw,d01143c2aad5dbb399ebf018e149ac651b50cd03
+AD.MOO.gz,2,repne lodsw,fddfc2ebdfcf7a4bef91f099741797ce1ae7eb71
+AD.MOO.gz,3,es repne lodsw,096d7e7c9c5ab0e58933a5d1eb2bb58a06542fd3
+AD.MOO.gz,4,es repne lodsw,ab4db50fc8df7cb034791916b1b37dfaa420d75d
+AD.MOO.gz,5,es repne lodsw,fae831b7fcc437e996c08589c0a0e5340a41a7e6
+AD.MOO.gz,6,es repne lodsw,8c8ec5051ecba51e42a6dc324276bb6266a6df59
+AD.MOO.gz,7,es repne lodsw,843c5b0bd55be3c8eeee7f0f475f47c6f0efe7bd
+AD.MOO.gz,8,es repne lodsw,f8ff99147c90fc9e9cc79995406a4b5ec6388959
+AD.MOO.gz,9,cs repne lodsw,40fc5d1840296679431390c61c9ca2368372d176
+AD.MOO.gz,10,cs repne lodsw,b2527a56522e40cffd68c1675d98ce52bf20925a
+AD.MOO.gz,11,cs repne lodsw,2a3f5d9bd0988e03666050fc929726a9d17ec9e3
+AD.MOO.gz,12,cs repne lodsw,2e514843d4809d0a2c914aec5813f063ceb5b9e3
+AD.MOO.gz,13,cs repne lodsw,6698e17f7ae60944fc466d92ad6c284ed1b3d81d
+AD.MOO.gz,14,cs repne lodsw,f0a610f6ac6a2aefbfe5a87842eeddc2c886333c
+AD.MOO.gz,15,ss repne lodsw,a76df82c362fb86376549d64636007516e2f1d8e
+AD.MOO.gz,16,ss repne lodsw,b0e05394614357558538c5035b96d61d02e6a00c
+AD.MOO.gz,17,ss repne lodsw,a8d94009f801a202afe1a939595c727722ac64a8
+AD.MOO.gz,18,ss repne lodsw,a0c903f097b8587a9824405d4240b574b3a4f258
+AD.MOO.gz,19,ss repne lodsw,b4a181c3228cf1bbc90dfda983359690a87a1481
+AD.MOO.gz,20,ss repne lodsw,295a3c71960c5150ef904cebbaaad4c9acfffb3e
+AD.MOO.gz,21,repne lodsw,ad2142fb9eed2068bebe6936dbfbb4d7b2e0b846
+AD.MOO.gz,22,repne lodsw,1ababbfde6ae891c6cd39883d8fec2231697008a
+AD.MOO.gz,23,repne lodsw,77f45b2fa08253f7048161dc8307ec42dd2ac6a5
+AD.MOO.gz,24,repne lodsw,c6f9da1f19616bf1989faf3b635a9b2f41ec9afb
+AD.MOO.gz,25,repne lodsw,9283fd3e938e8e08ea55d80ac7b2e1162b315c8c
+AD.MOO.gz,26,repne lodsw,679d9490485795cd6637b035a3f7306306434472
+AD.MOO.gz,27,repne lodsw,11353578684c0ecb2df48f28b612595126a59bf6
+AD.MOO.gz,28,repne lodsw,84062c06951f14a0ec83d450a743d61fce466382
+AD.MOO.gz,29,repne lodsw,2defbc952b191a0a52d2183be1ab9e7738f3e1ec
+AD.MOO.gz,30,repne lodsw,958ffbebd2bfa90a4e374171270e2f780785d479
+AD.MOO.gz,31,repne lodsw,d588e876364d5a0dbe4e783169bebda06bbf0611
+AD.MOO.gz,32,repne lodsw,15b1db27b2401ecdc284a811a9d19b4db32e6714
+AD.MOO.gz,33,rep lodsw,d895e5ecf10b743240dc60fbcda874969d8bb6eb
+AD.MOO.gz,34,rep lodsw,eaa2c61ce928093839d12aff6467680a5f31ec91
+AD.MOO.gz,35,rep lodsw,f091029eaf026b1e12fd0c2a061e89fa1509e9a5
+AD.MOO.gz,36,es rep lodsw,b8bc6d4c0fa52215be2f58109bdd7e7e3d7114ec
+AD.MOO.gz,37,es rep lodsw,bb0cbb5c5584bf8b01d68dfde2270f469fbd8575
+AD.MOO.gz,38,es rep lodsw,e5488c28c4704616a62467cfbebbdd842396f4e7
+AD.MOO.gz,39,es rep lodsw,4333524a63d2033f100f8055d7f45d2fe2e56d61
+AD.MOO.gz,40,es rep lodsw,d00e4b8d002d9ca435b74ac878324a69d634abd1
+AD.MOO.gz,41,es rep lodsw,ad9a7fe9d3c736109ce3148dd144531fdae6e70a
+AD.MOO.gz,42,cs rep lodsw,ca319811836ac1529c1fb204ba931a0fc3c237f9
+AD.MOO.gz,43,cs rep lodsw,af1bed80637fca28400aeec59b246cc7fd61c556
+AD.MOO.gz,44,cs rep lodsw,c7efed2aed11d7bc4dc678ff090e0b211ac96d6f
+AD.MOO.gz,45,cs rep lodsw,9802e865f477cb3a9d48fa7b692f9897526a1b53
+AD.MOO.gz,46,cs rep lodsw,cbe01ddb9615c19fbe822805f8cda7d98e028b72
+AD.MOO.gz,47,cs rep lodsw,e62892724488a05aa2902309994eddf593668fb4
+AD.MOO.gz,48,ss rep lodsw,357e9a65baffd8c5593397e59e51a788bea395b7
+AD.MOO.gz,49,ss rep lodsw,edfe5836ca3f6407a4796ad7fe763cecbec66964
+AD.MOO.gz,50,ss rep lodsw,e413fb14591e87dd8bcfeb62c73f37da3690141e
+AD.MOO.gz,51,ss rep lodsw,951a7391d32088b0d192ec3178ce482ba4ec3b1c
+AD.MOO.gz,52,ss rep lodsw,b2ffaa72f8fdc3331723d59da1fe2c683dc10517
+AD.MOO.gz,53,ss rep lodsw,9f9a42a51e6dc158c68354fe2ea260f1b3f79df5
+AD.MOO.gz,54,rep lodsw,da729e36e716353ef80f073d83d008727e7b2d12
+AD.MOO.gz,55,rep lodsw,741fc4af5a035ec69ed16bc010f0e90af4489dac
+AD.MOO.gz,56,rep lodsw,3349d75b1b3d08ae0efe80ac00d12c055aeacc61
+AD.MOO.gz,57,rep lodsw,e9a4b6605e92c45cfd2cc9e5cb3003f2dc7d9098
+AD.MOO.gz,58,rep lodsw,ed9fd03cd6db035585611ec73b29cd673550fb2c
+AD.MOO.gz,59,rep lodsw,fb6bf6bf96a8d6b858f3d641b7589bcd83045e86
+AD.MOO.gz,60,rep lodsw,13db1c0b5d1ddad55a46166bef7e89ff23ecc8ec
+AD.MOO.gz,61,rep lodsw,4134a608fcd14c0891d71e7625eb4e6f2c3e5582
+AD.MOO.gz,62,rep lodsw,069e4ac7761125529eebe82d7a5ea8cb19801581
+AD.MOO.gz,63,rep lodsw,1b43371bb84b068c992684a28538115750dc6a9d
+AD.MOO.gz,64,rep lodsw,3dcd5bc2ed39e18f03bd028e22d825a0c3aceb77
+AD.MOO.gz,65,rep lodsw,07f940973eba61cd6c6937d35c51979807fdb975
+AE.MOO.gz,0,repne scasb,daa7e414a00a0a3bd0dbae4ec11e7bbfc269c7a2
+AE.MOO.gz,1,repne scasb,5960da18dc147d7e8a6f7cc9192abb1b6033a633
+AE.MOO.gz,2,repne scasb,638d1ac247ef039266df86545caa35e671f000b9
+AE.MOO.gz,3,repne scasb,06ddfa34f957c96a536528287650f7e183396ce9
+AE.MOO.gz,4,repne scasb,8690ae0a41f10df4ec8589241107f2de177df011
+AE.MOO.gz,5,repne scasb,6be4580eec198b819aa60bc80eda3c8f3e788484
+AE.MOO.gz,6,repne scasb,07ec04c9bdf217021bde8ca680b950eab8c1a759
+AE.MOO.gz,7,repne scasb,57af9061725c4654dc45a03930730c2a6179ef61
+AE.MOO.gz,8,repne scasb,2e838d1a340b71f672c8fe10c2cf5d18eb83bec7
+AE.MOO.gz,9,repne scasb,d290f2bb1bf25bb3ac3beeb237cdb4ee199e998c
+AE.MOO.gz,10,repne scasb,f2630c2869b2387339847300ac89c1e501fce650
+AE.MOO.gz,11,repne scasb,dabee1460899de2828f006ac004000d2d8bd1b48
+AE.MOO.gz,12,repne scasb,cc45618daffaa07206415feb47a1a8235b9b1db9
+AE.MOO.gz,13,repne scasb,bdc3714b45bb2a69677e0423bdf7736cd7be2e8f
+AE.MOO.gz,14,repne scasb,b736ea4104f0c337a021634f4d006389150b1b09
+AE.MOO.gz,15,repne scasb,897e40db5c8b9276621c3c12000d3a3306e9b592
+AE.MOO.gz,16,repne scasb,0fdc06a772640a95798dfa8688ab3b53fcd95ca0
+AE.MOO.gz,17,repne scasb,03e3566d392e279872b79ed3742265e2dca9c737
+AE.MOO.gz,18,repne scasb,22bd859220c3d09635c6838ebf486b3591a4b794
+AE.MOO.gz,19,repne scasb,c8dd332eb6c729f8f8b16247abd086ba0b4ef573
+AE.MOO.gz,20,repne scasb,6fc614c1987dd4369c64a7d0ac5f96e021e0e7da
+AE.MOO.gz,21,repne scasb,2f68feed367b97c26f2d673e53f743852b3c3851
+AE.MOO.gz,22,repne scasb,1aa3b066cdc3286913aa96fca565bc779949686a
+AE.MOO.gz,23,repne scasb,dc7123237552c83aa39aec00fd99ea26e314043d
+AE.MOO.gz,24,repne scasb,9d25148670ba995fe9cefc52e268dc46efed241e
+AE.MOO.gz,25,repne scasb,cd28185c86dc7b5a92bf9523197bc874027174e3
+AE.MOO.gz,26,repne scasb,e92ba6f6ce39f0f018f78f6a0ab0e535b6eef844
+AE.MOO.gz,27,repne scasb,30ec4b36f9187b5a4b943204e506b229f8359b76
+AE.MOO.gz,28,repne scasb,41e16f0c33dbddb6df868779b3751fde65afd6e7
+AE.MOO.gz,29,repne scasb,05b0c1409fd2de9244c0aca121a58981212a8b80
+AE.MOO.gz,30,repne scasb,b29cc1668fb8837d55ca083471eb2c1b72457937
+AE.MOO.gz,31,repne scasb,02661c5cdec2f763f928dcbcf258e27fefad5875
+AE.MOO.gz,32,repne scasb,2615928f9e03fe2e9a3601efa02caeae8312d22e
+AE.MOO.gz,33,repe scasb,ec9e7ae51cf38e259b9f479a34a46e68543d53dd
+AE.MOO.gz,34,repe scasb,5653b8a0f2fe39ade85b449310607770ef298fd1
+AE.MOO.gz,35,repe scasb,c10e30950904b3465492f906438660581048f8b8
+AE.MOO.gz,36,repe scasb,d9756ce2e1569eee92f76a98297967486d4bd35d
+AE.MOO.gz,37,repe scasb,926f1024a567d42ee6ac0be01c2ce2443570cfb3
+AE.MOO.gz,38,repe scasb,51e99b3d70df6069255bdddeaa36e5b8bc7f8d8f
+AE.MOO.gz,39,repe scasb,13054d941cc0368f9d7e9e616da43f6face73e1f
+AE.MOO.gz,40,repe scasb,28c9c07385b1acab5b529526595eebcce132e99e
+AE.MOO.gz,41,repe scasb,cfb720f3235b5f1f078d9148821f8912da9892de
+AE.MOO.gz,42,repe scasb,bcf213f4556dc606777acf88bfa5020c10b54f4c
+AE.MOO.gz,43,repe scasb,d9b6ea89457d49931e36544b9817971de094ab28
+AE.MOO.gz,44,repe scasb,e7903f556ef423242e776dc53d1806496a338b45
+AE.MOO.gz,45,repe scasb,4b41c70bfb2d329d1b0b2038fe405a59067b1257
+AE.MOO.gz,46,repe scasb,61eebd09ffbcd93d845679b3f92403b0b8e9c7a9
+AE.MOO.gz,47,repe scasb,348535434e47339b24e0ec83f0322f6ba84d3016
+AE.MOO.gz,48,repe scasb,283226b5b41e04422bdf93d11183585a6d94a540
+AE.MOO.gz,49,repe scasb,cbd765e705c5d2fbcc9b9c146eed6bb377689e72
+AE.MOO.gz,50,repe scasb,dcc608cc3912c73088b49af822a1d9635ee9ba9e
+AE.MOO.gz,51,repe scasb,932c1ee72825e046cb30860ec4a463bb9c13df54
+AE.MOO.gz,52,repe scasb,b09e11cb623914da4cc029128247a10974022201
+AE.MOO.gz,53,repe scasb,fa77d260f20e4e6af721d1e6e6645f8720b3b1ef
+AE.MOO.gz,54,repe scasb,4671a4ce90f730fe3c07a52759b34a68c20f300d
+AE.MOO.gz,55,repe scasb,7f79e3dc0da2edc4510c3e000b02b6b862c78831
+AE.MOO.gz,56,repe scasb,f9fa8bf57d3a62720abe53f7b4239aabcb740665
+AE.MOO.gz,57,repe scasb,f50ad7332a1ee548b3e1c7331d836ce2f2dd8b49
+AE.MOO.gz,58,repe scasb,c2b0e5d132b79ef24f275f685f9f17b2ce7c1da9
+AE.MOO.gz,59,repe scasb,9baca74df12c68a7c34a8b9b569fc962213fb74d
+AE.MOO.gz,60,repe scasb,b38c21af67424f9495eba39de35fa2a013aed4c7
+AE.MOO.gz,61,repe scasb,d16749d6034298cb96b9260904badd8adb49a8b7
+AE.MOO.gz,62,repe scasb,a8cc9a0fee7fa39481ed10c43cbbe0ec02d34a57
+AE.MOO.gz,63,repe scasb,f968b128034e3ef849033bbb80786ab2cd7ae31b
+AE.MOO.gz,64,repe scasb,e64dab467b62f7c8713bd42b6737772f80883f16
+AE.MOO.gz,65,repe scasb,304b91572a9f2705828c3647c859c226eeca573f
+AF.MOO.gz,0,repne scasw,b95c794ab0512328295dee341b4d45aa3c48b356
+AF.MOO.gz,1,repne scasw,46f23ee4812654f4bf2ae47c9e164eda082e1f41
+AF.MOO.gz,2,repne scasw,dc08f8c42b156c29db91b90e7c44e2a56439f207
+AF.MOO.gz,3,repne scasw,738534985ea5a460090c3c67bfaf8c9e96ef1eec
+AF.MOO.gz,4,repne scasw,a96b97ed90b284253c6beb345069d0f707cf2b4d
+AF.MOO.gz,5,repne scasw,af3793eb66776090848dbab7d897d2bac0fbd33e
+AF.MOO.gz,6,repne scasw,922a5b5d002293c280da6238e8098093f7dfe968
+AF.MOO.gz,7,repne scasw,7a4b74b454fce8773e62b5453c3fa8e8311f8399
+AF.MOO.gz,8,repne scasw,751c83d92df9f15949cc3a2ae5fea25bd15ea6c8
+AF.MOO.gz,9,repne scasw,e276ffa9fbcd48fc0c5e660ebfe110b1440e15ff
+AF.MOO.gz,10,repne scasw,4a12f661c080b55274d30ad8a6b594550e94d7bc
+AF.MOO.gz,11,repne scasw,c31a4fdf4bbc612ac00a94a71422e495d0e6980a
+AF.MOO.gz,12,repne scasw,d60f89ec8d9af95309767cd7872cef1195f3ac2d
+AF.MOO.gz,13,repne scasw,2cd12f48e3fdec2098c0f164557459fc26da8860
+AF.MOO.gz,14,repne scasw,83177ba8ba7f98e0f30f1a1c06ff72da4ceec9fd
+AF.MOO.gz,15,repne scasw,b6f2650752ad35ec2456ac317923bf878a8ae03a
+AF.MOO.gz,16,repne scasw,114b7f998ec0acec85469c9125c88b9ec451484b
+AF.MOO.gz,17,repne scasw,85d619fff7a3681616896a7afaf9ef57fb5f1440
+AF.MOO.gz,18,repne scasw,6d6cc5fd38571e1732ce079146479090baa36e25
+AF.MOO.gz,19,repne scasw,82ed5f7bf1d7ad8abea57b27defeb1b84642dde3
+AF.MOO.gz,20,repne scasw,bb028de2d06ef92ea9a8e4b81f026f7411574d16
+AF.MOO.gz,21,repne scasw,b218d8c4fb438954824edbc981e39c2c8a7e4420
+AF.MOO.gz,22,repne scasw,135266bc366db23a8680e41a4adaa20686ef2d38
+AF.MOO.gz,23,repne scasw,df0a58d9f4ce4f56c1d013df7ca307af35c59706
+AF.MOO.gz,24,repne scasw,4c21b2b4e8556feabda99eb733dba5ee243718bc
+AF.MOO.gz,25,repne scasw,a9d7f8c604c4210b89a89be25035f13f836c5d0c
+AF.MOO.gz,26,repne scasw,26a515ee6301555ff410a798db81697685a290a8
+AF.MOO.gz,27,repne scasw,99dc0df846ba8baaecf4fbbcaa5af24ebd53d37b
+AF.MOO.gz,28,repne scasw,8934e068198360b2689a016a66adf37e754ce5e5
+AF.MOO.gz,29,repne scasw,81c397945cecf5f4dd965d8fa755eed086ae5138
+AF.MOO.gz,30,repne scasw,bb7c27d185f926dbbbaf8374ee0d88d1c904e88a
+AF.MOO.gz,31,repne scasw,202882c3ce18f7d4498e39fdf118b5eaa536d898
+AF.MOO.gz,32,repne scasw,cf70ff1d0f265ff307fdd67416de7a8a71f67f36
+AF.MOO.gz,33,repe scasw,a233e1088310a731003ed15e05b8dc09143ef94c
+AF.MOO.gz,34,repe scasw,bfc1cf551834c213ec27fadb4a25bb24328383d4
+AF.MOO.gz,35,repe scasw,75cb77d7b459458d828f02e8e03bb7705a1e124b
+AF.MOO.gz,36,repe scasw,d1aa0b4c8dca2d253eeee611f96e6a733599a6a3
+AF.MOO.gz,37,repe scasw,104263f56b5e7034e955235936701e720a486a6a
+AF.MOO.gz,38,repe scasw,30cf0c7ffcc37db7a0d83c77e3b610c5497225bd
+AF.MOO.gz,39,repe scasw,563ce7964cc22087a723ec4f40dafb7990b9666a
+AF.MOO.gz,40,repe scasw,3bb0f369f1835fc8b1ca4d44cbd3143ffdd6534e
+AF.MOO.gz,41,repe scasw,5b91c030e989cd8b4927df8f45ce5115af0b5084
+AF.MOO.gz,42,repe scasw,3ce30ff6f2e42cd144b758ae686fdd7a73ccf01d
+AF.MOO.gz,43,repe scasw,fb9461b62da53779a0664e22f71c3aaa46290ab4
+AF.MOO.gz,44,repe scasw,9394d14f30d0f46e0f0634db6d49e37490ccf914
+AF.MOO.gz,45,repe scasw,0dc1c9310e96e961e50fe3569ab843333390e89c
+AF.MOO.gz,46,repe scasw,810df3cb5dd446bdb4fc681bf484aabfa15adbaf
+AF.MOO.gz,47,repe scasw,714cfb85248966adb0490bff3e4588d5632617f9
+AF.MOO.gz,48,repe scasw,8ffc3d9e811e5a2fe7ef1333071e1f2c38bf1d39
+AF.MOO.gz,49,repe scasw,22b6c21768e14a1e3bc3460c26102a1f0e9cb4a2
+AF.MOO.gz,50,repe scasw,32602cfcef501d3bed4e30a5883ccf4c9ac76446
+AF.MOO.gz,51,repe scasw,fe2ff983c5ed2346b3adcd62d2401e5a20edbeb3
+AF.MOO.gz,52,repe scasw,9cc119db96bd5027b1e4acf85f7044d9d8ce1d82
+AF.MOO.gz,53,repe scasw,fe60bce06e1cf2ab0c67302a414edca670966ba9
+AF.MOO.gz,54,repe scasw,91bcbba356ca58112c7a31c21b56081c6e1509cc
+AF.MOO.gz,55,repe scasw,7d6db8997a0928a08b82a3f0b821b61ad59abca2
+AF.MOO.gz,56,repe scasw,229d2c0e3caf63db6e2225855bd737bc58653fb5
+AF.MOO.gz,57,repe scasw,c101ce5819964282ec0029c3917aad12d9f1e870
+AF.MOO.gz,58,repe scasw,8fbf6de64e13c172fe526baf6aaf0c23fddbc88a
+AF.MOO.gz,59,repe scasw,67caae06c88487d0eebfdc6f5ad7bb83d0cf7350
+AF.MOO.gz,60,repe scasw,cf28d62b1570d2b5d530934012c5bc9006075581
+AF.MOO.gz,61,repe scasw,76fe5d5075f85c5ec050d403207fb64ab0d8175b
+AF.MOO.gz,62,repe scasw,c11d972ac1bbd911b37592f5ce352086d693c2ae
+AF.MOO.gz,63,repe scasw,d53d8f0540aa2255efb0edff02af6ee5c90a45a8
+AF.MOO.gz,64,repe scasw,dc895aa2ad37dcd8dddc0dc0d0294f5430c3506a
+AF.MOO.gz,65,repe scasw,ea9ead7bb92cada2a42187db557223116bf72d5d

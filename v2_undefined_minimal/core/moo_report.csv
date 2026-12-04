@@ -1,0 +1,17 @@
+file,test_ct,mnemonic,regs mod,total cyc,min cyc,max cyc,avg cyc,total mr,min mr,max mr,total mw,min mw,max mw,code fetches,io reads,io writes,inta,f modified,f always set,f always clr,exceptions,exc_total,intr delayed tests,nmi delayed tests,trap delayed tests
+8C.MOO.gz,27,mov,"CS,DS,ES,EAX,EBX,ECX,EDX,ESI,EDI,EBP,ESP",553,15,31,20.48,0,0,0,33,1,2,59,0,0,0,........,........,........,-,0 (0.0%),0,0,0
+8D.MOO.gz,64,lea,"CS,DS,ES,EAX,EBX,ECX,EDX,ESI,EDI,EBP,ESP",1032,16,20,16.12,65,1,2,0,0,0,67,0,0,0,........,........,........,-,0 (0.0%),0,0,0
+8E.MOO.gz,34,mov,"CS,DS,ES,EAX,EBX,ECX,EDX,ESI,EDI,EBP,ESP",574,2,27,16.88,31,0,2,0,0,0,63,0,0,0,........,........,........,-,0 (0.0%),0,0,0
+8F.MOO.gz,32,pop,"CS,DS,ES,EAX,EBX,ECX,EDX,ESI,EDI,EBP,ESP",726,10,35,22.69,33,1,2,28,0,2,44,0,0,0,........,........,........,-,0 (0.0%),0,0,0
+C4.MOO.gz,64,les,"CS,DS,ES,EAX,EBX,ECX,EDX,ESI,EDI,EBP,ESP",1557,24,37,24.33,132,2,4,0,0,0,130,0,0,0,........,........,........,-,0 (0.0%),0,0,0
+C5.MOO.gz,64,lds,"CS,DS,ES,EAX,EBX,ECX,EDX,ESI,EDI,EBP,ESP",1557,24,37,24.33,132,2,4,0,0,0,130,0,0,0,........,........,........,-,0 (0.0%),0,0,0
+C6.MOO.gz,34,mov,"CS,DS,ES,EAX,EBX,ECX,EDX,ESI,EDI,EBP,ESP",624,4,33,18.35,0,0,0,26,0,1,76,0,0,0,........,........,........,-,0 (0.0%),0,0,0
+C7.MOO.gz,34,mov,"CS,DS,ES,EAX,EBX,ECX,EDX,ESI,EDI,EBP,ESP",661,4,37,19.44,0,0,0,34,0,2,80,0,0,0,........,........,........,-,0 (0.0%),0,0,0
+FE.2.MOO.gz,16,call,"CS,DS,ES,EAX,EBX,ECX,EDX,ESI,EDI,EBP,ESP",485,29,34,30.31,19,1,2,16,1,1,36,0,0,0,........,........,........,-,0 (0.0%),0,0,0
+FE.3.MOO.gz,32,call,"CS,DS,ES,EAX,EBX,ECX,EDX,ESI,EDI,EBP,ESP",1488,46,54,46.50,66,2,3,64,2,2,99,0,0,0,........,........,........,-,0 (0.0%),0,0,0
+FE.4.MOO.gz,16,jmp,"CS,DS,ES,EAX,EBX,ECX,EDX,ESI,EDI,EBP,ESP",405,24,29,25.31,19,1,2,0,0,0,52,0,0,0,........,........,........,-,0 (0.0%),0,0,0
+FE.5.MOO.gz,32,jmp,"CS,DS,ES,EAX,EBX,ECX,EDX,ESI,EDI,EBP,ESP",1098,34,38,34.31,66,2,3,0,0,0,130,0,0,0,........,........,........,-,0 (0.0%),0,0,0
+FE.6.MOO.gz,16,push,"CS,DS,ES,EAX,EBX,ECX,EDX,ESI,EDI,EBP,ESP",420,25,33,26.25,19,1,2,16,1,1,35,0,0,0,........,........,........,-,0 (0.0%),0,0,0
+FE.7.MOO.gz,16,push,"CS,DS,ES,EAX,EBX,ECX,EDX,ESI,EDI,EBP,ESP",420,25,33,26.25,19,1,2,16,1,1,35,0,0,0,........,........,........,-,0 (0.0%),0,0,0
+FF.3.MOO.gz,32,call,"CS,DS,ES,EAX,EBX,ECX,EDX,ESI,EDI,EBP,ESP",1512,46,62,47.25,68,2,4,68,2,4,99,0,0,0,........,........,........,-,0 (0.0%),0,0,0
+FF.5.MOO.gz,32,jmp,"CS,DS,ES,EAX,EBX,ECX,EDX,ESI,EDI,EBP,ESP",1106,34,42,34.56,68,2,4,0,0,0,130,0,0,0,........,........,........,-,0 (0.0%),0,0,0

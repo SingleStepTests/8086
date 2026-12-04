@@ -1,0 +1,546 @@
+filename,test_number,disassembly,hash
+8C.MOO.gz,0,"mov [ss:bp+si+3B73h],ds",9808fe1d49f9b2fc73f4deb82ac1f588bc58cf0b
+8C.MOO.gz,1,"mov [ss:bp+di],ds",6e6cc3eb6206d526ade11d87a7b21b80d15f2196
+8C.MOO.gz,2,"mov [ds:bx+di],ss",759a03ecfe65652b4854c8abc23c302c7e075bc4
+8C.MOO.gz,3,"mov [ds:si+1DDFh],ds",efae3e501c2668685a2d2d4a8490bca860a0b4dd
+8C.MOO.gz,4,"mov [ds:bx+si],cs",a1f1fcb445b9c35df9cd414970bad1d1ebf61b9c
+8C.MOO.gz,5,"mov [ds:di-7Ah],ss",c7436db46d53ecb462e0182075b26973afbb3ed2
+8C.MOO.gz,6,"lock mov [ss:bx+di+944h],ds",de11d6998d329b0088865872e91669771e66cfc0
+8C.MOO.gz,7,"lock mov [ds:si],ds",b67363d3cb63cb5de2af090b99a2d311f28466eb
+8C.MOO.gz,8,"mov [es:di],ss",edb89e28514dd97987e184fbde006f9beff2e826
+8C.MOO.gz,9,"mov [ss:si],cs",796d27b887a8e0f1449fc345c52c49be58433069
+8C.MOO.gz,10,"mov [ss:bp-12Fh],cs",9b044bc0ce960f7592c10ef1752694da3433a343
+8C.MOO.gz,11,"mov [ds:bx+si+3],ss",9f4f140cf1650f481a6c06abbc138e8718dd0f35
+8C.MOO.gz,12,"mov [ss:bp+si+5],cs",20321e167e3106446cf5ebe27a272596d68358ec
+8C.MOO.gz,13,"lock mov [cs:bx+si-772Ch],es",6b6075b251fdb4a4f9803a41efd5ad493a322196
+8C.MOO.gz,14,"mov [ds:di+198h],es",1ea08f0bac89812edf8af22a24f3ba5c2edff2fe
+8C.MOO.gz,15,"mov [ds:bx],ds",c98f3962e27b18cedaa2cdcef4addc6be62e16e8
+8C.MOO.gz,16,"mov [ss:bp+si],ds",507bffa451aa6436ad3e9bed069acbc0b3c90831
+8C.MOO.gz,17,"mov [es:bp+7],cs",358a364659e015232e0314c36b03bff8dba5575b
+8C.MOO.gz,18,"mov [ds:bx+di-1],cs",b24416e1d58efde354033bdd56d478a40d085a49
+8C.MOO.gz,19,"mov [ds:bx+231h],ss",e3db659699301e3b123ac8fc056b5863983035a4
+8C.MOO.gz,20,"mov [ss:E9F2h],es",b3942dcfa0d9fa5985575bf8207402db406899a4
+8C.MOO.gz,21,"mov [ds:bx+Ch],ds",41451121df2ad2155feda9031ec2ddc7a24fe887
+8C.MOO.gz,22,"lock mov [cs:bp+di-6Eh],es",8ed091247b66a68b654c4597c798f6dcc38307d1
+8C.MOO.gz,23,"lock mov [es:si],ss",ed18a2225da6860adb83304ee2165f6f64d05a10
+8C.MOO.gz,24,"lock mov [ss:bp+di-61E7h],es",f523092cbe34afef8112ec169ff3f5ae8b8910a3
+8C.MOO.gz,25,"mov [ds:si+1],ds",090ab0c7037ded7a52ea5c00d17d13974498f082
+8C.MOO.gz,26,"mov [ds:8C49h],es",11ece6df7d55454e60f882262baca8dd511ad5e5
+8D.MOO.gz,0,"mov ax,[ds:bx]; lea ax,ax",331511cd6a9a9a10fa1381880bbf77b6dc3fab62
+8D.MOO.gz,1,"mov ax,[ds:bx]; lea ax,cx",a8f32bb76f91cecc3cea9037afc75bd510c7c565
+8D.MOO.gz,2,"mov ax,[ds:bx]; lea ax,dx",379fa85ebeb96310abb6c2b755860e1f2bb8b374
+8D.MOO.gz,3,"mov ax,[ds:bx]; lea ax,bx",dfc9baa1ffd3f0766d3541399b99a93313f1ba68
+8D.MOO.gz,4,"mov ax,[ds:bx]; lea ax,sp",fe6ece8f8b3f3b2db87a0728d4f08f26278ddaf8
+8D.MOO.gz,5,"mov ax,[ds:bx]; lea ax,bp",d567cff36ff17a33887ab08550b1e3aa2e5326f6
+8D.MOO.gz,6,"mov ax,[ds:bx]; lea ax,si",91a7ab808c3319dc33c7feb822d5b94872d6436f
+8D.MOO.gz,7,"mov ax,[ds:bx]; lea ax,di",2d8525a86430db52f4bbd21df5e608e7e6f98cd7
+8D.MOO.gz,8,"mov ax,[ds:bx]; lea cx,ax",54e6c5a445b9b8a9c10d573f93ae21ba0976664e
+8D.MOO.gz,9,"mov ax,[ds:bx]; lea cx,cx",6bd8233fc6a14d46e4df969b543b8051a8254930
+8D.MOO.gz,10,"mov ax,[ds:bx]; lea cx,dx",64e6de4277327665d403f00a9f127f5658589c58
+8D.MOO.gz,11,"mov ax,[ds:bx]; lea cx,bx",cdfbdf97a4267e08b11fb6146a8ce49e16a81061
+8D.MOO.gz,12,"mov ax,[ds:bx]; lea cx,sp",92e484b08d2e96432b4aaa7a4481f7c10cd66bd7
+8D.MOO.gz,13,"mov ax,[ds:bx]; lea cx,bp",4c9fd047c653342f764d9a83afc00d8b410663fa
+8D.MOO.gz,14,"mov ax,[ds:bx]; lea cx,si",859f8ae99817088f7f86054d016e733dc65c3d68
+8D.MOO.gz,15,"mov ax,[ds:bx]; lea cx,di",6095c23b3333ab2c83089ac77a0c1083ae33640d
+8D.MOO.gz,16,"mov ax,[ds:bx]; lea dx,ax",b3f4809bebc7586459fa4aa9ecf9187fc0ddf758
+8D.MOO.gz,17,"mov ax,[ds:bx]; lea dx,cx",9c9265c6c5b9c8f39902665d2240b017ee39f092
+8D.MOO.gz,18,"mov ax,[ds:bx]; lea dx,dx",6672cba5183412e847fd6eb3a88c21903b217d9f
+8D.MOO.gz,19,"mov ax,[ds:bx]; lea dx,bx",ac8a5e869fe1a3f24572828e158fbb8e1b1b3d9e
+8D.MOO.gz,20,"mov ax,[ds:bx]; lea dx,sp",175a5650d1d4cb1af7b8a31ac8d2a328c8e84f0f
+8D.MOO.gz,21,"mov ax,[ds:bx]; lea dx,bp",462de28f46636705c006ec97070e9f8e819a55b4
+8D.MOO.gz,22,"mov ax,[ds:bx]; lea dx,si",ecfd4586f8bd6cf914974ee797bdb72854bde9b0
+8D.MOO.gz,23,"mov ax,[ds:bx]; lea dx,di",f82980ba0351f8bd38a49e509d88e2d2e8e49472
+8D.MOO.gz,24,"mov ax,[ds:bx]; lea bx,ax",e70b74c74dfebb38e58c347740f2d155e8f909d1
+8D.MOO.gz,25,"mov ax,[ds:bx]; lea bx,cx",2752adef11371afb95299dcddd89a4dda450da6b
+8D.MOO.gz,26,"mov ax,[ds:bx]; lea bx,dx",76fe29cd7c0108169f3da2f25d42dab04bf5901f
+8D.MOO.gz,27,"mov ax,[ds:bx]; lea bx,bx",c04c19dfec5882334f529112ad2df643d81cd7a4
+8D.MOO.gz,28,"mov ax,[ds:bx]; lea bx,sp",7b1fb5d5235bd1f1a7c9ea3b5927212bc80ec5af
+8D.MOO.gz,29,"mov ax,[ds:bx]; lea bx,bp",df6442a46096cbf3283d2c389da8829ef416ca06
+8D.MOO.gz,30,"mov ax,[ds:bx]; lea bx,si",5c406f19067fdc3353a0d5a35ec1ccba8c2cf13e
+8D.MOO.gz,31,"mov ax,[ds:bx]; lea bx,di",69180734b9f45baaf0fd4b796d4438ec5aeeb0f3
+8D.MOO.gz,32,"mov ax,[ds:bx]; lea sp,ax",2805ea6e593afa4cc5137a2bf7b8b06f2a4195c5
+8D.MOO.gz,33,"mov ax,[ds:bx]; lea sp,cx",61e7c1f8ba2d880e43070d730974155af2aa9b94
+8D.MOO.gz,34,"mov ax,[ds:bx]; lea sp,dx",8517c0412da4bf5059268710ceb316d7ee0c0516
+8D.MOO.gz,35,"mov ax,[ds:bx]; lea sp,bx",d67e11ed7bf8cd763ad7e0348c9695a71cc02b4d
+8D.MOO.gz,36,"mov ax,[ds:bx]; lea sp,sp",b7a858f30d1558b8cdd78a2850160470059b7057
+8D.MOO.gz,37,"mov ax,[ds:bx]; lea sp,bp",1003dd267f271387b5d145203be6a9f433161c69
+8D.MOO.gz,38,"mov ax,[ds:bx]; lea sp,si",fdb5ed88261542fa3c810d75f281ed40f5b27519
+8D.MOO.gz,39,"mov ax,[ds:bx]; lea sp,di",2bc2628b1e82a7a09ae0fa7646e6b52cb1ccd1fe
+8D.MOO.gz,40,"mov ax,[ds:bx]; lea bp,ax",79d04e5cd912c8881a1972fe5afa0f12b50eb015
+8D.MOO.gz,41,"mov ax,[ds:bx]; lea bp,cx",6ddd6ac681de4f53e9376b7f37efc5b24aff868b
+8D.MOO.gz,42,"mov ax,[ds:bx]; lea bp,dx",c8a7301b0a7de09129682119504056ca8831d390
+8D.MOO.gz,43,"mov ax,[ds:bx]; lea bp,bx",19ebe75696cec8f19fb1cf01ee82b06f130e276c
+8D.MOO.gz,44,"mov ax,[ds:bx]; lea bp,sp",aebf383be5f33914e5cfe1657f93d4ba1b2b0260
+8D.MOO.gz,45,"mov ax,[ds:bx]; lea bp,bp",b8a00cc4cf77532e6c1c0d33f5e4d633dacd1fe2
+8D.MOO.gz,46,"mov ax,[ds:bx]; lea bp,si",c7368143412707b405286d0c3d869983aee6cbbe
+8D.MOO.gz,47,"mov ax,[ds:bx]; lea bp,di",f05baf188f7f5fe1b9deb61cdb557dba2f9e7df6
+8D.MOO.gz,48,"mov ax,[ds:bx]; lea si,ax",cc75284705796dfff528f4b68496a90ca2a01a55
+8D.MOO.gz,49,"mov ax,[ds:bx]; lea si,cx",e561f4e08003038a61574b648436a769fcdfb610
+8D.MOO.gz,50,"mov ax,[ds:bx]; lea si,dx",7d5628fc8ae3923066c5cc48525ad566ac721fb4
+8D.MOO.gz,51,"mov ax,[ds:bx]; lea si,bx",241b5fcb9a98172b2098dbac5c207cc2e5f7e988
+8D.MOO.gz,52,"mov ax,[ds:bx]; lea si,sp",d0c9da3374f30fef5f8bb385a0277b4d123f2c66
+8D.MOO.gz,53,"mov ax,[ds:bx]; lea si,bp",04916f3fdbee50430f8bedb4dbf894df94cb082f
+8D.MOO.gz,54,"mov ax,[ds:bx]; lea si,si",2d15c949fce201cfd7d95f87719f67743b619e1b
+8D.MOO.gz,55,"mov ax,[ds:bx]; lea si,di",0a021ee0ff79b805acf828a759aea79cf9b2c56f
+8D.MOO.gz,56,"mov ax,[ds:bx]; lea di,ax",ca408f70f40e266925c85e2aa37ddd6a499f60e2
+8D.MOO.gz,57,"mov ax,[ds:bx]; lea di,cx",a3370b3bbb157111c11f4fbd5674b6ad81f3199c
+8D.MOO.gz,58,"mov ax,[ds:bx]; lea di,dx",501d5b8501fc1e4e3240780e0ee0cef482625f58
+8D.MOO.gz,59,"mov ax,[ds:bx]; lea di,bx",496212c81ccdf01e99414a32e765a78aca98eb21
+8D.MOO.gz,60,"mov ax,[ds:bx]; lea di,sp",b74a2051854192f17eb7cb6fc886d423f2621c45
+8D.MOO.gz,61,"mov ax,[ds:bx]; lea di,bp",71c0f014f110010024a45e945a9e5f22c859c9b7
+8D.MOO.gz,62,"mov ax,[ds:bx]; lea di,si",ae717ce17014ce9abb07405852a33602bcbd02b7
+8D.MOO.gz,63,"mov ax,[ds:bx]; lea di,di",27df28390621ff54dcfbf3c1f590e326666f3b6b
+8E.MOO.gz,0,"mov ds,bx",b158938695213ccbef303ff13b096977829f33f3
+8E.MOO.gz,1,"mov ss,dx",f2e63c8adb627201ced51f2da1e033a8b76f3538
+8E.MOO.gz,2,"mov es,[ss:bp+si+68C7h]",4d807e0c021108bc0cfac2de0f0934b576757f85
+8E.MOO.gz,3,"mov ss,[ds:bx+di]",72fc13bfac030d56a9bf4bc3394383c8fbf39ee6
+8E.MOO.gz,4,"mov ss,[ds:bx]",27c7eb1fcac3fa2ba678828b84fbc7df91e48704
+8E.MOO.gz,5,"mov ds,cx",c18a4494bb5acfef1375e65f0086b752a1fcfbd5
+8E.MOO.gz,6,"mov ss,bp",3695801f00cab5f00c2f9dbfc1ed65b57661dfc6
+8E.MOO.gz,7,"mov cs,[ds:bx+si]",0094c71fe0bb3a8ddc5386405822809fa40f8042
+8E.MOO.gz,8,"mov cs,[ss:bp-14h]",d4e0e850b9045ae0cba3a4ba2feeb5050e282775
+8E.MOO.gz,9,"lock mov ds,[ss:bx+di+944h]",6d77845f0b558ee5a7be44cefef7da4b11f7044f
+8E.MOO.gz,10,"mov cs,[ss:bp+di-11D3h]",1f507760f652646996534783277c76bd638c787a
+8E.MOO.gz,11,"mov ss,[ds:di-504h]",9fbc9682a3f96020a348d0039cb27e811380c214
+8E.MOO.gz,12,"mov ss,[es:di]",529d59ddeb58d3f83347cd8ee1931d74341f374f
+8E.MOO.gz,13,"mov cs,[ss:si]",6daaebb2a4bf5ee0ea29056e40cc5b0374fe7a12
+8E.MOO.gz,14,"mov ds,[ds:bx+si+9]",516943e156faa26618903039ea094747bf5d22e7
+8E.MOO.gz,15,"lock mov ss,si",a4aed593d51166cf41327c8d6608ce8c652fcf29
+8E.MOO.gz,16,"mov ds,[cs:si+1]",922c95abc912e2be9c57289fb2b3204be26c18bf
+8E.MOO.gz,17,"mov cs,di",6df159ed78e9e9e30fb7bb81230be75d890eb99d
+8E.MOO.gz,18,"mov es,sp",9e65a5a624182b3fe47690db689955dcc475b19b
+8E.MOO.gz,19,"mov cs,[ss:bp-6C24h]",282fa1842dbdd3a11981a826432a371ff5facde1
+8E.MOO.gz,20,"mov cs,[ss:bp+si-3]",b2feb4a4cb96039e7cd57d0e2a9079868e529fe6
+8E.MOO.gz,21,"mov ss,[ds:di+2]",0478c27880ef817cfda7a5390950ff6012362022
+8E.MOO.gz,22,"mov ds,[ss:bp+si]",0d8f1d5030fabd16a8478999cb8ee884ff4f99db
+8E.MOO.gz,23,"mov es,[ds:si-655h]",fa55294d4e080adf0b99cef6f894f2ac69fd0ce1
+8E.MOO.gz,24,"mov es,[ds:bx+si+655h]",4293a9b5a7b05ae46ac0f59d84b9d1306c30a6ee
+8E.MOO.gz,25,"lock mov es,[ds:bx+di+43h]",5b1c0c2d9078e9c127b58d92ceb829868c7d1fa0
+8E.MOO.gz,26,"mov cs,[ds:2D8h]",ccd6f8e7de1511bfeae1130065e80e90c846290e
+8E.MOO.gz,27,"mov ds,[cs:bx+25FFh]",c192ffb6739964f823842f28bd5f6c6192f815ae
+8E.MOO.gz,28,"mov ds,[es:bp+di]",e426848c41dde620b8f4caf1c2daa9621272d356
+8E.MOO.gz,29,"lock mov ss,[es:si]",0f61d73bc2eb688d0d7ab6f6eae87f26eaf40f0f
+8E.MOO.gz,30,"mov es,[ds:di]",d9a012b69c5d3dcf7dfc4572d571a14fa4d20b99
+8E.MOO.gz,31,"mov ds,[ss:bp+di-1]",0fa1c6b0a32d244b566c021034b05e41d4016ca7
+8E.MOO.gz,32,"lock mov ds,ax",338c990d7cd9318dba2dd487824f6495b9d9108a
+8E.MOO.gz,33,"mov ss,[ds:bx-20h]",9e5c4f80497f9ae0e62d356ab4ce8aee016c11c3
+8F.MOO.gz,0,pop ax,3afe146bac61d48ac96f6ebcb7ead471bca57fdb
+8F.MOO.gz,1,pop cx,1508d3c2d40a6b98acbe3ae499f39a17d3f70d0b
+8F.MOO.gz,2,pop word [ss:bp+7],7ad5f51507123e8c98becbbebd281993c9db9d55
+8F.MOO.gz,3,pop sp,00ef65ba743c3ceddc1eb596567a4cb4e5f8f97c
+8F.MOO.gz,4,pop word [ds:bx+4CCh],69d035282849cf153d04a62c7a3fdbaabab58ecf
+8F.MOO.gz,5,pop word [ds:bx+si],701f5cc517a87408909f8203b0f66b83f1b18a90
+8F.MOO.gz,6,pop word [ds:bx+di],44989989d577a9b3c2da22c7a19247066ee5640a
+8F.MOO.gz,7,pop bp,012201105c91a2fe352cebcf396fd934701cd7fe
+8F.MOO.gz,8,pop dx,bf84b7986518517d2b1169292164bcd2769f8aa8
+8F.MOO.gz,9,pop bx,3a9cd80de0f3ff536c9d38e3271f5f74d2362677
+8F.MOO.gz,10,pop word [ds:di+53h],d7e42bd2afcc7b26ca66f0309267796257a7269f
+8F.MOO.gz,11,pop si,66f7ad7995a6fa441ae24a066698752b214e4b77
+8F.MOO.gz,12,pop di,266863f8508085722ba18f5479848a88bda783e1
+8F.MOO.gz,13,pop word [ss:bp+di],aa49d1952b85dbd9f579d8139615cb3a3afea128
+8F.MOO.gz,14,pop word [ds:di],864c3af06d3ddbb15a8c310a4b7ea14b07a811db
+8F.MOO.gz,15,pop word [ss:bp+si+1D6Bh],eb32c2af75ae3d3eebbb510bb91dae0eaeaf35da
+8F.MOO.gz,16,pop word [ss:bp+di-75Ch],c6c2232ab0d9fafea4e90c264fcb91a0e2f8b61f
+8F.MOO.gz,17,pop word [ds:si],506b49d763dab2ebb1de7b7ca5e1832fd77fcdc2
+8F.MOO.gz,18,pop word [ds:bx+si+321h],2450350930bafe5807ae0ae9dcf7895f467a594c
+8F.MOO.gz,19,pop word [ss:bp+di],54c1789a9350daf9eed306e6432525800fa2830c
+8F.MOO.gz,20,pop word [ds:bx-8],3b0a4f604be492b4b6ca2f2eb23d9954892bb633
+8F.MOO.gz,21,pop word [ds:bx],9051bdbbac447e5d87424db340fb1f97a43e16a0
+8F.MOO.gz,22,pop word [ss:bp+si],2d40dded9bed357efe4e92fbad55562961f3a5b4
+8F.MOO.gz,23,pop word [ds:bx+si-6],c084533ed0a7ac8fa7ac1b3484f99eed0e821cda
+8F.MOO.gz,24,pop word [ds:si+23h],eff9a7fe4a0172d30085f5f5854bb3b0afaff495
+8F.MOO.gz,25,pop word [ds:bx+di-1],6444758242e7a99bc4d408943cbecedd312b1a98
+8F.MOO.gz,26,pop word [ss:bp+si+1],7f672d63b97b04f03a8ab9d42ecba521fcd78260
+8F.MOO.gz,27,pop word [ds:di-223h],272bceb71c912f3b5cfd2e869987f8eab4ceb8e7
+8F.MOO.gz,28,lock pop word [ss:bp-3AAEh],09c570f9f55bfd838540df78a00ac9daaef912d4
+8F.MOO.gz,29,pop word [ds:75Ch],6181c68c4886f2493af1aaff74b1620f1186b6c2
+8F.MOO.gz,30,pop word [ds:si-DD6h],84be3f004c70cfe29679813820f72eb0eb667cb1
+8F.MOO.gz,31,pop word [ds:bx+di+4E4Ah],5436724adcdba92ea2e2087e0d5d35e7accf0ddc
+C4.MOO.gz,0,"mov ax,[ds:bx]; les ax,ax",7cd8a0642fd36c58ffcc493de2473b3bfb95c72c
+C4.MOO.gz,1,"mov ax,[ds:bx]; les ax,cx",3a0013edbaa957b285468747bb469326c092c0fb
+C4.MOO.gz,2,"mov ax,[ds:bx]; les ax,dx",7c82bb75121a9e05b50f1225710ec95147dfe8b2
+C4.MOO.gz,3,"mov ax,[ds:bx]; les ax,bx",607aa10377f08f254e41a4acea5d28809624a79f
+C4.MOO.gz,4,"mov ax,[ds:bx]; les ax,sp",05df8066fbc699a432cbc3e68b52ab5276ba4cb1
+C4.MOO.gz,5,"mov ax,[ds:bx]; les ax,bp",6346a22f60dc3ab4e063a47b2e69f81a5c31e466
+C4.MOO.gz,6,"mov ax,[ds:bx]; les ax,si",52c9dd22bdb0f5a398c021f2193c36f7efcb7063
+C4.MOO.gz,7,"mov ax,[ds:bx]; les ax,di",d081c4af058c5e83fc6bebd0acd307cb3feac497
+C4.MOO.gz,8,"mov ax,[ds:bx]; les cx,ax",e2ac27537c1f319f6be56dc000774286bd396aa9
+C4.MOO.gz,9,"mov ax,[ds:bx]; les cx,cx",6b3bc364ed18aef559e804cf605719228f46a247
+C4.MOO.gz,10,"mov ax,[ds:bx]; les cx,dx",9b4d8b69aa5c3cf09f50d0cf918b0364ddab61ca
+C4.MOO.gz,11,"mov ax,[ds:bx]; les cx,bx",14e74fb6bc8c681e440bb2a10c9d07bcc7729350
+C4.MOO.gz,12,"mov ax,[ds:bx]; les cx,sp",589879b15e847636147945cd53107f53ef672327
+C4.MOO.gz,13,"mov ax,[ds:bx]; les cx,bp",d1e667b0c37b9f11e0637d8c7b22c2a53e077e8c
+C4.MOO.gz,14,"mov ax,[ds:bx]; les cx,si",554d2652d0aae7bfcecc4f9da521974fe7841692
+C4.MOO.gz,15,"mov ax,[ds:bx]; les cx,di",6799b686d7ef15e899c4c03064c0d39bdfc42cee
+C4.MOO.gz,16,"mov ax,[ds:bx]; les dx,ax",571f87a9160a873f05ad037645d30c325cb8306d
+C4.MOO.gz,17,"mov ax,[ds:bx]; les dx,cx",479d55233e03af9e03e4c082da0af3eec223ebc0
+C4.MOO.gz,18,"mov ax,[ds:bx]; les dx,dx",6e40f4ea218240c419ca1dcbbe0f4a59799896dd
+C4.MOO.gz,19,"mov ax,[ds:bx]; les dx,bx",6e2eb73adbde24f1a80e5c3f19c43f73c9e4cabe
+C4.MOO.gz,20,"mov ax,[ds:bx]; les dx,sp",cdff090504f332c5a410fd6c7f416a7589579c40
+C4.MOO.gz,21,"mov ax,[ds:bx]; les dx,bp",0460c69941044b55e3e5915ffad29c8f9042beb4
+C4.MOO.gz,22,"mov ax,[ds:bx]; les dx,si",f9066bce62fd74fccea3be814c8cf550f9e18bad
+C4.MOO.gz,23,"mov ax,[ds:bx]; les dx,di",39f21a993790994a3ae6e30f177f35d7bd13f6bc
+C4.MOO.gz,24,"mov ax,[ds:bx]; les bx,ax",8b9c75bf4c3c43399af0db93163850646639760f
+C4.MOO.gz,25,"mov ax,[ds:bx]; les bx,cx",6b480fb74176d80a9c69b679047e43e30e8097d7
+C4.MOO.gz,26,"mov ax,[ds:bx]; les bx,dx",b13dabe0fc35a1fe2cd7a17a1b75232d8844a6cd
+C4.MOO.gz,27,"mov ax,[ds:bx]; les bx,bx",611e563ac30cbc3e36bdce87482a3493163ad9ce
+C4.MOO.gz,28,"mov ax,[ds:bx]; les bx,sp",50da6d1822a6bbc7f0c8df4c518af772f07442aa
+C4.MOO.gz,29,"mov ax,[ds:bx]; les bx,bp",0d2f1aa94dde224ad9a3b421e54c16fe3e2169c9
+C4.MOO.gz,30,"mov ax,[ds:bx]; les bx,si",7d8955d9211a99dfb18dbccd89ae340bf2c2a7ef
+C4.MOO.gz,31,"mov ax,[ds:bx]; les bx,di",31fd89e3b7e857e459ba04dbf5401050f139ae70
+C4.MOO.gz,32,"mov ax,[ds:bx]; les sp,ax",3471020cf2de4ae35dd145f87c935b20460c9dbc
+C4.MOO.gz,33,"mov ax,[ds:bx]; les sp,cx",e22403d39911e46463bd0c6731ab2b24c4473a62
+C4.MOO.gz,34,"mov ax,[ds:bx]; les sp,dx",8b3e492e25e68618c7ec425bc55e12baa3f12ea1
+C4.MOO.gz,35,"mov ax,[ds:bx]; les sp,bx",634261b38b3f7918ee53dc9960800ca0b3658423
+C4.MOO.gz,36,"mov ax,[ds:bx]; les sp,sp",4be91217ed9c173a4efdb661238ef97678fbe231
+C4.MOO.gz,37,"mov ax,[ds:bx]; les sp,bp",9b8e3d7515ead4fcb4f785e19730bf02600fd351
+C4.MOO.gz,38,"mov ax,[ds:bx]; les sp,si",28bae229f65e88df9113b5b5931e799e45e426ba
+C4.MOO.gz,39,"mov ax,[ds:bx]; les sp,di",5f0aa84a257aef24873df73397ac43d6242e3026
+C4.MOO.gz,40,"mov ax,[ds:bx]; les bp,ax",5f36745c6f5b5bfbefad0e84fe2e9e7aa0afd5a9
+C4.MOO.gz,41,"mov ax,[ds:bx]; les bp,cx",b34d1ca33ecbfb758a6f79bfe96c3a43aec278d3
+C4.MOO.gz,42,"mov ax,[ds:bx]; les bp,dx",f64c62057adaa027e22a3d3017159f989bb36438
+C4.MOO.gz,43,"mov ax,[ds:bx]; les bp,bx",333b8002e9d95c2d514b45a29d794d6e22a41818
+C4.MOO.gz,44,"mov ax,[ds:bx]; les bp,sp",c249277fceadf0a07b12bb8f893545ee925a0899
+C4.MOO.gz,45,"mov ax,[ds:bx]; les bp,bp",db9311c57ee66f501928bf8763015a564e9e6ea8
+C4.MOO.gz,46,"mov ax,[ds:bx]; les bp,si",aad0b0996ee63c8a2940c4d5ef071687dc57202f
+C4.MOO.gz,47,"mov ax,[ds:bx]; les bp,di",8c430f2daba23868d56e6f228d91884cfd827bcd
+C4.MOO.gz,48,"mov ax,[ds:bx]; les si,ax",68b7b27ae218eecc064691ae7debd3294bae581a
+C4.MOO.gz,49,"mov ax,[ds:bx]; les si,cx",7af159e8782beaf8b731f1a3a9c73e239fb4fc23
+C4.MOO.gz,50,"mov ax,[ds:bx]; les si,dx",3c00742525bb17a222afa5d7a058eae00c7f8f07
+C4.MOO.gz,51,"mov ax,[ds:bx]; les si,bx",47dd1e7d4990a49d160af3bab0c22f631f7b5a59
+C4.MOO.gz,52,"mov ax,[ds:bx]; les si,sp",5c53229ee5b2e51432aa1def73b6bdacb00f7640
+C4.MOO.gz,53,"mov ax,[ds:bx]; les si,bp",a9121b7c0dbf5c399856c2bb51d6cc5e4d785ebe
+C4.MOO.gz,54,"mov ax,[ds:bx]; les si,si",34471d9ef5d22ff786a239c0e225552542ccc6d4
+C4.MOO.gz,55,"mov ax,[ds:bx]; les si,di",06742511bb2b91b37eba81deef33ca05adb8ad07
+C4.MOO.gz,56,"mov ax,[ds:bx]; les di,ax",11cafe1e58eb3d7940d11f1fbd3fb93936c2cc6b
+C4.MOO.gz,57,"mov ax,[ds:bx]; les di,cx",673cb5f857d9b3f72cd338bff9c3eb68c5cdb01a
+C4.MOO.gz,58,"mov ax,[ds:bx]; les di,dx",b7685248a411bad3f06acec1798990808804f7a7
+C4.MOO.gz,59,"mov ax,[ds:bx]; les di,bx",2dd8b8b3d2e0e16224b046f91ebb8dbb17d2167c
+C4.MOO.gz,60,"mov ax,[ds:bx]; les di,sp",350a022bbf76f5d7e87e2c8e56050739e0f4c1d6
+C4.MOO.gz,61,"mov ax,[ds:bx]; les di,bp",1045daade941d39b464db50be916c4fbf5877c0f
+C4.MOO.gz,62,"mov ax,[ds:bx]; les di,si",d8d3f85456b9041615ff2a51b69341141095fc2f
+C4.MOO.gz,63,"mov ax,[ds:bx]; les di,di",9192a0408cb0d6ba61ec98194ea69f0ad5c03b5b
+C5.MOO.gz,0,"mov ax,[ds:bx]; lds ax,ax",385704662b23a87706823037da5bce704d06194a
+C5.MOO.gz,1,"mov ax,[ds:bx]; lds ax,cx",987bc0384b711ffb2a7012934180d11ffa7cbb49
+C5.MOO.gz,2,"mov ax,[ds:bx]; lds ax,dx",4b92dc26ce0b035ca57b2be23c06ed7f2f79f8ea
+C5.MOO.gz,3,"mov ax,[ds:bx]; lds ax,bx",e7db1b25c901cbd4fb28976ebc22e1680b1f5903
+C5.MOO.gz,4,"mov ax,[ds:bx]; lds ax,sp",37e59397375628bcca905f5270e44a0b560cd132
+C5.MOO.gz,5,"mov ax,[ds:bx]; lds ax,bp",960c1c48959e6f230c9999169caa205eb9a9e27f
+C5.MOO.gz,6,"mov ax,[ds:bx]; lds ax,si",cf81e4be74382184a4ac5ad2a041a99b5746c127
+C5.MOO.gz,7,"mov ax,[ds:bx]; lds ax,di",508609c8c09c02b35e77a356ea46b1927fd9e052
+C5.MOO.gz,8,"mov ax,[ds:bx]; lds cx,ax",cbd7fd0fa479e166b5d62ce78615eb50e661a34d
+C5.MOO.gz,9,"mov ax,[ds:bx]; lds cx,cx",c2f23cf7a3007e3184e578226ff8ca92f8ecd31a
+C5.MOO.gz,10,"mov ax,[ds:bx]; lds cx,dx",ff5566921897e7fd28f6fd0c2d32d3953e0c3fe2
+C5.MOO.gz,11,"mov ax,[ds:bx]; lds cx,bx",252ba0ac3a9868fbb02ccb50b8025c734d0a7ab4
+C5.MOO.gz,12,"mov ax,[ds:bx]; lds cx,sp",212a0c0fc1b865368ee7144f0f2c36506271a282
+C5.MOO.gz,13,"mov ax,[ds:bx]; lds cx,bp",92bd2864953bbd0de6b75092ea7d8cf508b881b7
+C5.MOO.gz,14,"mov ax,[ds:bx]; lds cx,si",494d86bbc6204ae0a94e24e96878c4b8a7dc9681
+C5.MOO.gz,15,"mov ax,[ds:bx]; lds cx,di",adf63e948856da88a97a8063440fd6549126903d
+C5.MOO.gz,16,"mov ax,[ds:bx]; lds dx,ax",38220506b104378393f527c73995ba73562fba76
+C5.MOO.gz,17,"mov ax,[ds:bx]; lds dx,cx",7e8b59c2e5f63aeb20dc6fec761f0d676979200a
+C5.MOO.gz,18,"mov ax,[ds:bx]; lds dx,dx",576b8e4aa9f8719de740fa5daf7e0d91f4efb2c2
+C5.MOO.gz,19,"mov ax,[ds:bx]; lds dx,bx",45bd3844a8f7e41c827d218f045afa626edac340
+C5.MOO.gz,20,"mov ax,[ds:bx]; lds dx,sp",1e24596de4a68d385f3c3a6bd9c7945dc96cde20
+C5.MOO.gz,21,"mov ax,[ds:bx]; lds dx,bp",072d371a759a30d061deb353cac59b065b20c31f
+C5.MOO.gz,22,"mov ax,[ds:bx]; lds dx,si",6c7a3afbcc0972a725a4603971086f2933cd3dfd
+C5.MOO.gz,23,"mov ax,[ds:bx]; lds dx,di",1ddd41a7292d0fdc60a435ce3aeb8697acc68eab
+C5.MOO.gz,24,"mov ax,[ds:bx]; lds bx,ax",da50285c5cd7d2051177b24acf84c488cf0d3450
+C5.MOO.gz,25,"mov ax,[ds:bx]; lds bx,cx",f90d0275dbd48355b0f2f89807561c3140b9d466
+C5.MOO.gz,26,"mov ax,[ds:bx]; lds bx,dx",dde165730f6a119889312310d79d51d544d8aa8b
+C5.MOO.gz,27,"mov ax,[ds:bx]; lds bx,bx",e6066adc66a8e9c4c02d4eb5c236b35aea4f818e
+C5.MOO.gz,28,"mov ax,[ds:bx]; lds bx,sp",76ca2bb2601e057fa1c46ac4108d28e6d88747db
+C5.MOO.gz,29,"mov ax,[ds:bx]; lds bx,bp",49179c379431f15200ac1b0253ef9393e7dfeb8c
+C5.MOO.gz,30,"mov ax,[ds:bx]; lds bx,si",1e373f77287fd1cc3fa6e1c8d1a31fd6313230b8
+C5.MOO.gz,31,"mov ax,[ds:bx]; lds bx,di",238c3e44ce8852527e7b8fffff0fa7e5bec83131
+C5.MOO.gz,32,"mov ax,[ds:bx]; lds sp,ax",7e070560de3eec2d55d45b48c887aa06e64521bb
+C5.MOO.gz,33,"mov ax,[ds:bx]; lds sp,cx",468c088c77e67b8542817f92587f6474fa77190a
+C5.MOO.gz,34,"mov ax,[ds:bx]; lds sp,dx",a1d10b9aa1ff8e1afb78a2b95a2adbab852a39cc
+C5.MOO.gz,35,"mov ax,[ds:bx]; lds sp,bx",7490703467ada58c6901ebffdd645b0e091feb98
+C5.MOO.gz,36,"mov ax,[ds:bx]; lds sp,sp",de83d9d15c1695ffea227d48470072bb52bad900
+C5.MOO.gz,37,"mov ax,[ds:bx]; lds sp,bp",efe500cfc548555e59fa026e1bdce663a0c0cd49
+C5.MOO.gz,38,"mov ax,[ds:bx]; lds sp,si",49341714cd44c72936142230c4c44477d1057639
+C5.MOO.gz,39,"mov ax,[ds:bx]; lds sp,di",fbfd4bc749cbe90b2910c667e429075a507d51d7
+C5.MOO.gz,40,"mov ax,[ds:bx]; lds bp,ax",551e2c43daf472ae6052a20d505358c8a8751a91
+C5.MOO.gz,41,"mov ax,[ds:bx]; lds bp,cx",190b9fb19bda84739cb28b155ac5e90e0107a4f5
+C5.MOO.gz,42,"mov ax,[ds:bx]; lds bp,dx",9bee4fe6bda0cc52ddcf2afc3a796a2510d76f6d
+C5.MOO.gz,43,"mov ax,[ds:bx]; lds bp,bx",391d51a30221cd149ff641621de7d5793f4b0db5
+C5.MOO.gz,44,"mov ax,[ds:bx]; lds bp,sp",90edebc4b3aadc21f99158cae7043cf0cd8a60e6
+C5.MOO.gz,45,"mov ax,[ds:bx]; lds bp,bp",8316055b1c9e7ebfea23f8430066420b66206460
+C5.MOO.gz,46,"mov ax,[ds:bx]; lds bp,si",7d79d985d4be934fb189047e3ffe6906af80039a
+C5.MOO.gz,47,"mov ax,[ds:bx]; lds bp,di",dd2047d88c6bd42a5d324c5728f2237a921b61c0
+C5.MOO.gz,48,"mov ax,[ds:bx]; lds si,ax",e7570c8134b62b6dd63c373e03b0f7fe66dcf438
+C5.MOO.gz,49,"mov ax,[ds:bx]; lds si,cx",8ac0a8f30a5a83f5d8d9669e7039e3a0d4c03181
+C5.MOO.gz,50,"mov ax,[ds:bx]; lds si,dx",176374123e45c02ffd2f8ce2162b88e41e1575bf
+C5.MOO.gz,51,"mov ax,[ds:bx]; lds si,bx",17292e23ef0f3023926d6c6091f61f8703bb814e
+C5.MOO.gz,52,"mov ax,[ds:bx]; lds si,sp",e4813c51e396bcecbf771c66615bba933515983a
+C5.MOO.gz,53,"mov ax,[ds:bx]; lds si,bp",66a79303e819d9a4572c7cf561ef9581d4084362
+C5.MOO.gz,54,"mov ax,[ds:bx]; lds si,si",111ffbbc9858efe0165ec9ae606a51eee4d89035
+C5.MOO.gz,55,"mov ax,[ds:bx]; lds si,di",08beaf18a42044fab106aa602347b1c3db15c829
+C5.MOO.gz,56,"mov ax,[ds:bx]; lds di,ax",3128823d8d81ee9b72cbbd2df77df5dc11821c01
+C5.MOO.gz,57,"mov ax,[ds:bx]; lds di,cx",4b34e764e3c733e53fcfc1bdcc0119eb4a804586
+C5.MOO.gz,58,"mov ax,[ds:bx]; lds di,dx",3d4951b46d209fddaad551b94d1bd40f55d12f2b
+C5.MOO.gz,59,"mov ax,[ds:bx]; lds di,bx",bb1faa3a1a1e66c2621fc4094a6b13948b478d35
+C5.MOO.gz,60,"mov ax,[ds:bx]; lds di,sp",483fc7aa69f8ec02c8d333fe5f9a73d1a2ae3b36
+C5.MOO.gz,61,"mov ax,[ds:bx]; lds di,bp",157db4a4257b509a9f522aeb5b832bbe2d0ed262
+C5.MOO.gz,62,"mov ax,[ds:bx]; lds di,si",ea03707e5c9e29cdc8c4e1d5f0f9f710c99d71f2
+C5.MOO.gz,63,"mov ax,[ds:bx]; lds di,di",c47a8b5e971d555c1d7e35b3e0e8fe9417cda764
+C6.MOO.gz,0,"mov ch,94h",6ec80f946a248233623ddee2aba35651e0c1ed97
+C6.MOO.gz,1,"mov byte [ds:di+Fh],C0h",32e9afcc00473e624cf3889d316d39c37459c0cd
+C6.MOO.gz,2,"mov byte [ds:49Ch],1",5d2f861069b148c441ad218501c50c54e83ec323
+C6.MOO.gz,3,"mov byte [ds:bx],5",047fe78a0ddc1a8071e5eff05035cf7f9bee4d18
+C6.MOO.gz,4,"mov byte [ss:si],76h",28fca99162d4e22a61ec6ea165ba3a3e131f94c5
+C6.MOO.gz,5,"lock mov byte [es:bx+di-4],9Ah",0a8115f40f33f85e86042bc867d8cab18918e272
+C6.MOO.gz,6,"mov byte [ds:di+D96h],1",f23db44022610d85375427c539c3adef8ddf759f
+C6.MOO.gz,7,"mov byte [ss:bp-4Dh],0",cfae1c12049f291e24aa50261d885daed71b501f
+C6.MOO.gz,8,"mov byte [ds:bx+di+ACh],C8h",36f08836eeb700f91c9b483d8523fec1d6a72839
+C6.MOO.gz,9,"mov byte [ds:bx+si-4],FFh",1b2ca85a87445242e0af21d9760b909d227b1b4c
+C6.MOO.gz,10,"mov bh,2",c4237fc881e3a9fa02a609c03140ffc5b8c8ca5d
+C6.MOO.gz,11,"mov byte [ds:bx+di],Ch",9ed1705e9f41e84f50dcb5b5d1d71a7b8695f95c
+C6.MOO.gz,12,"mov byte [ss:bp+di],0",915de24450f92002b70376defe5f7218b7d023f7
+C6.MOO.gz,13,"mov byte [cs:bx-80h],25h",d841baa63a041d55f23b42530d45feb55d01343f
+C6.MOO.gz,14,"lock mov dh,40h",a75892efd5e3c20ded8d2f422c9e84ccad8f0680
+C6.MOO.gz,15,"mov byte [ds:bx+si],1",76d156143a8aeeec3599f4033b45601252112f90
+C6.MOO.gz,16,"mov byte [ds:bx+48DBh],0",c3971adb4984eef787ebea28cc4d1adc1e6caac2
+C6.MOO.gz,17,"mov byte [ds:bx+si+8F8h],0",64edf613d8581947106a05b6e9d4ff31b35deee0
+C6.MOO.gz,18,"mov byte [ss:bp+si],0",d71a743a133c6ee7078c73c8fdb3192688d2d1ca
+C6.MOO.gz,19,"mov byte [ss:bp+si-1],3Fh",0a1c8bc8c09afabfc2849fea418b0446d8d7dfc8
+C6.MOO.gz,20,"mov bl,DAh",79ea98a70a8a7f2c4ab60828ec4f624f9b588753
+C6.MOO.gz,21,"mov cl,1",e13fd3b2eb9ce798a665f2281d057ed5296613d3
+C6.MOO.gz,22,"lock mov byte [ds:bx+di+43h],7Ah",179889533153c7a82bb184172f5c19b656c300aa
+C6.MOO.gz,23,"mov byte [ds:di],0",64c9f2b3cdad45c9af05ce3358fd38a3678d00af
+C6.MOO.gz,24,"mov byte [ss:bp+di-5632h],1",6b8ee2b85d0340144ddc5903fe0c72d825d36db8
+C6.MOO.gz,25,"lock mov byte [es:si],BFh",f0a261cc08ca0260021e83164758e113d37e068c
+C6.MOO.gz,26,"mov byte [ss:bp+di],7",6ac2e3802981e385adcf64cdcde2603b80971256
+C6.MOO.gz,27,"mov byte [ds:si-43F9h],1Fh",8444647ddae5c2fff1edf1f2e60a5394f894bb59
+C6.MOO.gz,28,"mov dl,Fh",56ae4da8fd8f63fd470f8da90871223b9e161e3f
+C6.MOO.gz,29,"mov byte [es:bp+7980h],A5h",48b850d9d309663b2feba380160b404afbc013c6
+C6.MOO.gz,30,"lock mov ah,45h",e8ee0738937f5e0d1260f67e52ca4563b5458999
+C6.MOO.gz,31,"mov byte [ss:bp+si+1F0h],0",5a8e9054e0c2b06bfdd74c857344156c5f713ed4
+C6.MOO.gz,32,"mov byte [ds:si+1],BDh",06e6a0ead86fc83e5ae45d840ce057a1d805f08e
+C6.MOO.gz,33,"lock mov al,5Fh",ffc645c94450c545b711c50614f996cde37eee03
+C7.MOO.gz,0,"mov word [ds:di+63Dh],985Bh",443d3f8fa39fb5743bbc939994adf60d85e97d4d
+C7.MOO.gz,1,"mov word [ss:si],5476h",b8471963d160ebd79d120d76db528a072851699a
+C7.MOO.gz,2,"lock mov word [es:bx+di-4],4F9Ah",859ff25dc9db4c811be03073e7cdfd90b037a924
+C7.MOO.gz,3,"mov word [ds:bx+si+29h],F598h",4cc4fb3e90d50eb9ad8c1a99913b61f944eaa719
+C7.MOO.gz,4,"mov word [ds:si+103Fh],BB38h",fe26283f57f6c0df1fc382a84cfc0306e349a39d
+C7.MOO.gz,5,"lock mov word [ds:bx+si],4A94h",f7323acf46bc2bc36dd789df1080ca2200dc98e5
+C7.MOO.gz,6,"mov cx,1",7368305aa63937477f3caef571ce7ea9a8c87fae
+C7.MOO.gz,7,"lock mov word [ss:bx+di+944h],D711h",2a1d0da6d65be7cd73a3abba09d925db3c25e6de
+C7.MOO.gz,8,"mov di,0",593b2fbce1e9cc39391de4d6621c2d70cfde79b6
+C7.MOO.gz,9,"mov word [ds:bx],0",31371945eda434abb26eb35b6d8d1f84ef40ee36
+C7.MOO.gz,10,"mov bp,0",7a47e4dae23f92e4b35d9c003e73152ed6e2b6fa
+C7.MOO.gz,11,"mov word [ss:bp+si],9B63h",e8862ff093d64f9a4ae3941cc02962b7864f151b
+C7.MOO.gz,12,"mov word [ss:bp+di],0",7e63d2b274edc10d602e54b229c98f81fec0160f
+C7.MOO.gz,13,"mov word [cs:bx-80h],5525h",c1e1f4062357edb016c3e9e0f111ec0ed89b5f25
+C7.MOO.gz,14,"lock mov si,40h",f6b9c9914009fb13bed2dcf902751ed3acc4c311
+C7.MOO.gz,15,"mov word [ss:bp+si-1],3Fh",eeef8d6a742087a37586008726a75aad70b81eb4
+C7.MOO.gz,16,"mov word [es:di],8EEAh",5a034c25034bc967c56fe194bc4fa7a9af29c676
+C7.MOO.gz,17,"mov word [ds:di+5],10h",0c19254918b444f8e7600056a93f0ce658dc266a
+C7.MOO.gz,18,"mov dx,20h",27dd1643d915716ffba958de8bd2b47226ae99fe
+C7.MOO.gz,19,"mov word [es:bp+7],B9A1h",e74e378c5ee6d0400b68d5b70abe5d6ea1eb260a
+C7.MOO.gz,20,"mov word [ds:di],0",6a1e732d9171bcde0b4b3637a2e1579628e1e20d
+C7.MOO.gz,21,"mov sp,9EF8h",64741f1da93a0fd3610bf61910fbb5723ecc9279
+C7.MOO.gz,22,"mov word [ds:75Ch],FFFFh",ecd8e1c9cbd189094536f1c96a4a8594f757fb4b
+C7.MOO.gz,23,"lock mov word [es:si],61BFh",fcc048eeaea543fc121e915de5e20cab567f8b7b
+C7.MOO.gz,24,"mov word [ds:bx+231h],DE6h",8f6d139a68f2fa27ce6a5eb4d0df984f7ba8bb3c
+C7.MOO.gz,25,"mov word [ss:bp+di],5881h",716bbfe774d696b57b5884befbe124a5efd0c807
+C7.MOO.gz,26,"mov bx,4ABh",0912c84fffef9a40557826d5b06c771e30933caf
+C7.MOO.gz,27,"mov word [ds:bx+di],0",26e55cde65079b74031b7c0c3b9ba66adb1c7ce7
+C7.MOO.gz,28,"mov word [ss:bp+62D8h],1Fh",cd00b167116e1e7702f10a56ede0d69e978a4728
+C7.MOO.gz,29,"mov word [ss:bp+di+5691h],3Bh",5dd9b5b62595b5b3945120f6bc2645a9f96ce32a
+C7.MOO.gz,30,"mov word [cs:bx+si-68C0h],B895h",c667606f29b1ded987c4161ab8c8e7cf31e11109
+C7.MOO.gz,31,"mov word [ds:si+1],37BDh",4aa39a1c1fa171522c971f630fca84f56308cf49
+C7.MOO.gz,32,"mov word [ss:bp+si+1F0h],0",cbbc042845e0487fcbcc0c6097a6982b930bf707
+C7.MOO.gz,33,"lock mov ax,775Fh",22547ff219fb625a2e14d187ae7ca82ce0886503
+FE.2.MOO.gz,0,"mov ax,[ds:bx]; call al",d7413ad157692c35d9ddc1b1181da76130fd523c
+FE.2.MOO.gz,1,"mov ax,[ds:bx]; call al",93db5da4a4c616440057d5a1fe7954d31ba3841d
+FE.2.MOO.gz,2,"mov ax,[ds:bx]; call al",e9dde20ef7b9d0cb2ff899bfe4a15f05035465dd
+FE.2.MOO.gz,3,"mov ax,[ds:bx]; call al",5f21283c7bed1232be3a67b71d63501390c75c72
+FE.2.MOO.gz,4,"mov ax,[ds:bx]; call cl",31c6bab160cce6f361cce8882938ad45d06499e5
+FE.2.MOO.gz,5,"mov ax,[ds:bx]; call dl",99266e52f918f6e3257197fc5d98c7a428434ce5
+FE.2.MOO.gz,6,"mov ax,[ds:bx]; call bl",e304452b4f1cce2d051e0b00845eba154bf85a5b
+FE.2.MOO.gz,7,"mov ax,[ds:bx]; call bl",a990592e785a437d4492ab65be6f5f522b496f8c
+FE.2.MOO.gz,8,"mov ax,[ds:bx]; call ah",09c56757fe82c02744457286cf438396a300cd63
+FE.2.MOO.gz,9,"mov ax,[ds:bx]; call ah",a8b4871702d628cea6f593049f9ae3a399bc7e5d
+FE.2.MOO.gz,10,"mov ax,[ds:bx]; call ah",12332275ac7481b715212965ac9b849322eca4c8
+FE.2.MOO.gz,11,"mov ax,[ds:bx]; call ah",a71c37365054eb702f97fb9497c6e0419f2357ce
+FE.2.MOO.gz,12,"mov ax,[ds:bx]; call ch",4bcc9b2fe789108ff8fd10ece2f22b9700e6eb12
+FE.2.MOO.gz,13,"mov ax,[ds:bx]; call dh",14077d09d8cf80a98cf876816c7cf61f1a03bce5
+FE.2.MOO.gz,14,"mov ax,[ds:bx]; call bh",58661a87cfa75ea95fbd757ee0d098a3addd085f
+FE.2.MOO.gz,15,"mov ax,[ds:bx]; call bh",111ae0071662f32d1ad59ecd14039ed0004b03f1
+FE.3.MOO.gz,0,"mov ax,[ds:bx]; call al",5955b082d9141aae438dd25c25a44ddf8c450cbf
+FE.3.MOO.gz,1,"mov ax,[ds:bx]; call al",58ccbf19aa26041b58decfe3054152b797af6008
+FE.3.MOO.gz,2,"mov ax,[ds:bx]; call al",77f80189bde8be4c8b2eeea563e873a7c149ea11
+FE.3.MOO.gz,3,"mov ax,[ds:bx]; call al",38e9239bf0cdb8d4485b57b4cccb1b6bfa56ca67
+FE.3.MOO.gz,4,"mov ax,[ds:bx]; call cl",b411b36205d5601b7204b0ab294e6bea3fd1d98f
+FE.3.MOO.gz,5,"mov ax,[ds:bx]; call cl",d01341cff67f7cf57e9606f13a6c58b4064008b0
+FE.3.MOO.gz,6,"mov ax,[ds:bx]; call cl",796d9119c8922348a1083cede0437aba7bb50088
+FE.3.MOO.gz,7,"mov ax,[ds:bx]; call cl",6a4502baaec4e8fa7c5eadb041b0cc587a73bb88
+FE.3.MOO.gz,8,"mov ax,[ds:bx]; call dl",d07781e9b2d4638a4951619d59fafc318d718315
+FE.3.MOO.gz,9,"mov ax,[ds:bx]; call dl",49a50c042ed17e567cb682fb221ee159bfa5ee3c
+FE.3.MOO.gz,10,"mov ax,[ds:bx]; call dl",e67c8e31cf0258f83b62dd3c797001d199115773
+FE.3.MOO.gz,11,"mov ax,[ds:bx]; call dl",9da3178b1f8af9df064bd75de0c6e14abbcdd42d
+FE.3.MOO.gz,12,"mov ax,[ds:bx]; call bl",187ac2c86ec2122c98b34d4f131de716aaeaa38c
+FE.3.MOO.gz,13,"mov ax,[ds:bx]; call bl",7d99106d471ca66a2f6775de7748f3fe798d0397
+FE.3.MOO.gz,14,"mov ax,[ds:bx]; call bl",964b646811d7bf1929b5ed19d166bc81337ddb3b
+FE.3.MOO.gz,15,"mov ax,[ds:bx]; call bl",ee441183dff9cec70f671ad433ffea8ac3c37aa8
+FE.3.MOO.gz,16,"mov ax,[ds:bx]; call ah",5067d66270c82b345ee67a88814b19c1729d34ee
+FE.3.MOO.gz,17,"mov ax,[ds:bx]; call ah",d1cffc95cc1830cb83621b3c5f04b5a04ccb7699
+FE.3.MOO.gz,18,"mov ax,[ds:bx]; call ah",104ba60a75808efe41a2785b32b7385c8d7d2c91
+FE.3.MOO.gz,19,"mov ax,[ds:bx]; call ah",4baed590bdc51025ff0f3390f254085f13ba5d4b
+FE.3.MOO.gz,20,"mov ax,[ds:bx]; call ch",39fb28f6c773a1cd7dd92c8293ec9f07bf5e6417
+FE.3.MOO.gz,21,"mov ax,[ds:bx]; call ch",15909e3b218c5daab895b68ad456829fab158f7e
+FE.3.MOO.gz,22,"mov ax,[ds:bx]; call ch",52def6f4aec7e221e929affd6750ab6b71e9152c
+FE.3.MOO.gz,23,"mov ax,[ds:bx]; call ch",acec491dc0a99d918dcb703466b6101eac36623a
+FE.3.MOO.gz,24,"mov ax,[ds:bx]; call dh",125d1156d58794048817bd09ecf0c54de584305d
+FE.3.MOO.gz,25,"mov ax,[ds:bx]; call dh",1b5fbf87acef97cdf7d57ba2f3a13c1b881ac147
+FE.3.MOO.gz,26,"mov ax,[ds:bx]; call dh",e42baa0913a1a664027960f7b9155c4929b253b6
+FE.3.MOO.gz,27,"mov ax,[ds:bx]; call dh",fc3381b351b8f7fb96551313b4ac471535d71a03
+FE.3.MOO.gz,28,"mov ax,[ds:bx]; call bh",9c6f76767f40f1fbaa8a14f403472d3e9da4d977
+FE.3.MOO.gz,29,"mov ax,[ds:bx]; call bh",48a5d9a734be2e7bfa505a9f2e0b7ea4ff235117
+FE.3.MOO.gz,30,"mov ax,[ds:bx]; call bh",56f51ab44f086a122353ff812d39b4e02d2d3357
+FE.3.MOO.gz,31,"mov ax,[ds:bx]; call bh",04c1f828f4afe230a2ec5722585cbccce1970875
+FE.4.MOO.gz,0,"mov ax,[ds:bx]; jmp al",70c5d8a5ce0edf02a519a8f842c7a4b38ee28c02
+FE.4.MOO.gz,1,"mov ax,[ds:bx]; jmp al",51ac1db472832049c7a7dfe90b99fa5113726e7c
+FE.4.MOO.gz,2,"mov ax,[ds:bx]; jmp al",6b97b4d1a5c18731f59cf86014d25870a2261b1a
+FE.4.MOO.gz,3,"mov ax,[ds:bx]; jmp al",22194f9cc397e3b0249a662222d10167ccf44ef5
+FE.4.MOO.gz,4,"mov ax,[ds:bx]; jmp cl",350db573e8e022523cd8f5e3196233c73acda05f
+FE.4.MOO.gz,5,"mov ax,[ds:bx]; jmp dl",7e25d99a916fb50fde4fae4560fc74df44f9daa3
+FE.4.MOO.gz,6,"mov ax,[ds:bx]; jmp bl",2f88c47dbd0c3f0f4c8cbe196fbf0f2b20c6fdc0
+FE.4.MOO.gz,7,"mov ax,[ds:bx]; jmp bl",54cb116449872d2d2c7e4833aebc2cc9b39acb86
+FE.4.MOO.gz,8,"mov ax,[ds:bx]; jmp ah",c4cbf54f532182628739fe83e102ea1287ab3a97
+FE.4.MOO.gz,9,"mov ax,[ds:bx]; jmp ah",bf695b09b93c7c129491d17dad51a8ddb878bac7
+FE.4.MOO.gz,10,"mov ax,[ds:bx]; jmp ah",1de6c3b0e70884830c4107ee62974fae1b7a8cb7
+FE.4.MOO.gz,11,"mov ax,[ds:bx]; jmp ah",6c67a4c5665f16a7c2eaf80c9d70bbd5b4c35db6
+FE.4.MOO.gz,12,"mov ax,[ds:bx]; jmp ch",0fe9b58506c4344d27a1c8e490cf816326bf6e69
+FE.4.MOO.gz,13,"mov ax,[ds:bx]; jmp dh",1b02fdfe5258e65712ca9cbeaa44e2d709886b51
+FE.4.MOO.gz,14,"mov ax,[ds:bx]; jmp bh",8bf403f9b49b958198b671f9435919e9828ff5b2
+FE.4.MOO.gz,15,"mov ax,[ds:bx]; jmp bh",d4f9bc9fe6b6e485bba672a2734a6b7b2e76fa54
+FE.5.MOO.gz,0,"mov ax,[ds:bx]; jmp al",8c53d9e82422e51ef15c5fe7d9353bd07dc6a72c
+FE.5.MOO.gz,1,"mov ax,[ds:bx]; jmp al",b6ceccf5dba7f2fbeac28ab560a1346b6250bea1
+FE.5.MOO.gz,2,"mov ax,[ds:bx]; jmp al",02bfebc11a5480c09ec8b649d65742abc41acc7a
+FE.5.MOO.gz,3,"mov ax,[ds:bx]; jmp al",1de132325040fb2be23e63f01b3d7f7212e3b51a
+FE.5.MOO.gz,4,"mov ax,[ds:bx]; jmp cl",681d131d7f5bf3c605f59362ec84116a989a6592
+FE.5.MOO.gz,5,"mov ax,[ds:bx]; jmp cl",4bec45e98ffb72b6f885cd29ff9fb81ca6a3c0b1
+FE.5.MOO.gz,6,"mov ax,[ds:bx]; jmp cl",e3d518777e7def76fa9d299075f27ef80c1be722
+FE.5.MOO.gz,7,"mov ax,[ds:bx]; jmp cl",0fa9889d90eaac65ade134997254023d4a16d0bb
+FE.5.MOO.gz,8,"mov ax,[ds:bx]; jmp dl",59e3dedd8c3505180e5d756965ae4b85aff0557d
+FE.5.MOO.gz,9,"mov ax,[ds:bx]; jmp dl",4474ec25823f69795803b49d62b8900f78f824f7
+FE.5.MOO.gz,10,"mov ax,[ds:bx]; jmp dl",fea367c1c1e1ac6d01c7f4aca48b74874edc64de
+FE.5.MOO.gz,11,"mov ax,[ds:bx]; jmp dl",6a302a8f3556046ac9260dafc1008e26436f4ec1
+FE.5.MOO.gz,12,"mov ax,[ds:bx]; jmp bl",7ba7737ef3913a880ce18f9a2a6bd2ac7f2c9311
+FE.5.MOO.gz,13,"mov ax,[ds:bx]; jmp bl",4940119f4567d4ea92c2d84e6abd0c5d5d9ff3be
+FE.5.MOO.gz,14,"mov ax,[ds:bx]; jmp bl",0f2efefaaf08ea22c1147c54035dbde678acc662
+FE.5.MOO.gz,15,"mov ax,[ds:bx]; jmp bl",a97ae4ea9bb4d71eaf4b2d45d0e96ede0762832a
+FE.5.MOO.gz,16,"mov ax,[ds:bx]; jmp ah",6a6d3b6f7552e4084d5d36511c9536377b1796c7
+FE.5.MOO.gz,17,"mov ax,[ds:bx]; jmp ah",5be0a670cd863c93303143759e67f69d9cdf6930
+FE.5.MOO.gz,18,"mov ax,[ds:bx]; jmp ah",9079aa5b3d4d205d56b8d75d571aeacad5df1cf0
+FE.5.MOO.gz,19,"mov ax,[ds:bx]; jmp ah",1d66063935f9a97980bd8b5dfe7ebed862ae94c9
+FE.5.MOO.gz,20,"mov ax,[ds:bx]; jmp ch",d74b1061f8b3bf487d69c2e05af56bcd4a012e9f
+FE.5.MOO.gz,21,"mov ax,[ds:bx]; jmp ch",98aef5fb4cf79025b236ec2826aef185ae45ff18
+FE.5.MOO.gz,22,"mov ax,[ds:bx]; jmp ch",f249c2e6a1571957187f603c65659efd00d05671
+FE.5.MOO.gz,23,"mov ax,[ds:bx]; jmp ch",5c40456128d6b3c0a0e8af1bbbecb7bcb0b29f89
+FE.5.MOO.gz,24,"mov ax,[ds:bx]; jmp dh",d6a508880ec36bd9c0da5251fde4cbb99741d3a6
+FE.5.MOO.gz,25,"mov ax,[ds:bx]; jmp dh",efdcc7d8d34b9d142a17870160ee9e587bad28fa
+FE.5.MOO.gz,26,"mov ax,[ds:bx]; jmp dh",12eccbabe89edb6149aec34427c105ebb49932ce
+FE.5.MOO.gz,27,"mov ax,[ds:bx]; jmp dh",ae16ac129c20de9236f59fecdf42890ecef3751b
+FE.5.MOO.gz,28,"mov ax,[ds:bx]; jmp bh",b9f4c54fbb05654dc4cab0e31204fbc4c367c03f
+FE.5.MOO.gz,29,"mov ax,[ds:bx]; jmp bh",4d9e98277b8b7e4e6ae872c051abdce047ec1764
+FE.5.MOO.gz,30,"mov ax,[ds:bx]; jmp bh",a7dfb310cb6e3f5da013f23ecad4a09f0f3a10ad
+FE.5.MOO.gz,31,"mov ax,[ds:bx]; jmp bh",23dd34a00f3de6f7d7d4afa3705efc83bbadf532
+FE.6.MOO.gz,0,"mov ax,[ds:bx]; push al",08300c0a5ac5e7e470887c6b700a66ab0aeaa0fb
+FE.6.MOO.gz,1,"mov ax,[ds:bx]; push al",eff9715d260e815864ffd4db14c6c49fe91cb0fb
+FE.6.MOO.gz,2,"mov ax,[ds:bx]; push al",0d63a6323c8c16f05312665bfb9b0792e5d7ea28
+FE.6.MOO.gz,3,"mov ax,[ds:bx]; push al",a1dfcce58e61530abfbeb63090dd244921211fda
+FE.6.MOO.gz,4,"mov ax,[ds:bx]; push cl",3634445737976d2e33f65939dd0861036cd74c30
+FE.6.MOO.gz,5,"mov ax,[ds:bx]; push dl",999ca347d0badbbbba093d01627d71df8ea8e6b2
+FE.6.MOO.gz,6,"mov ax,[ds:bx]; push bl",af8ad61bcd8e67719f3a49ed642dffd41427268c
+FE.6.MOO.gz,7,"mov ax,[ds:bx]; push bl",5bdde1c3a3bfb4a169beb9eaa514caa79f07f06d
+FE.6.MOO.gz,8,"mov ax,[ds:bx]; push ah",f0f9437cb55b53bd08650053d2bfbdd2a2ea7ac0
+FE.6.MOO.gz,9,"mov ax,[ds:bx]; push ah",4d2a77b8f0ac690597368bf06605b7ba60ebaf07
+FE.6.MOO.gz,10,"mov ax,[ds:bx]; push ah",5056e3e0c20eb06087cf75d1579ceb5e3ad2f6b1
+FE.6.MOO.gz,11,"mov ax,[ds:bx]; push ah",a4436f9d407b70429cf5d315b83c2f0614ca44b8
+FE.6.MOO.gz,12,"mov ax,[ds:bx]; push ch",8f9c0e91b72b3ec273289f94660f141bfa78ac7c
+FE.6.MOO.gz,13,"mov ax,[ds:bx]; push dh",70f4af5a294aadca1f8ca03ef4573de008d6ce3a
+FE.6.MOO.gz,14,"mov ax,[ds:bx]; push bh",99f550810303190785bc670fce61cadc13039000
+FE.6.MOO.gz,15,"mov ax,[ds:bx]; push bh",1e2fa63375e0f222b283a409738ea0406c69362a
+FE.7.MOO.gz,0,"mov ax,[ds:bx]; push al",3f863280bba40e66cbfd07797cba81aa446512a2
+FE.7.MOO.gz,1,"mov ax,[ds:bx]; push al",8b947aebe90de140b05a66f39c2c16f8ac22abfa
+FE.7.MOO.gz,2,"mov ax,[ds:bx]; push al",a1c171de0ac4e3594ffcf2926a8420f04f00d23e
+FE.7.MOO.gz,3,"mov ax,[ds:bx]; push al",d401893923f027e53357a616ca57fbb60019c6b6
+FE.7.MOO.gz,4,"mov ax,[ds:bx]; push cl",ea880d89e5a1071b7ec6ca19aafd869f68d7ad3b
+FE.7.MOO.gz,5,"mov ax,[ds:bx]; push dl",07332c8d3806620049058c31323e70660a0a81f0
+FE.7.MOO.gz,6,"mov ax,[ds:bx]; push bl",7d8e6cc57f343a04071075ddef3d300f105b6076
+FE.7.MOO.gz,7,"mov ax,[ds:bx]; push bl",b4c9f352ea4dfdb488b091d774be6934751370b1
+FE.7.MOO.gz,8,"mov ax,[ds:bx]; push ah",d25b3fa42bf3401eddd15ef979fa6dfdafd17200
+FE.7.MOO.gz,9,"mov ax,[ds:bx]; push ah",6eed58d7f8346f17d112e83c6290ec44ea08f337
+FE.7.MOO.gz,10,"mov ax,[ds:bx]; push ah",646b66a1a98a5169a1a8a859cc372ed3d0717867
+FE.7.MOO.gz,11,"mov ax,[ds:bx]; push ah",d55c9dea85d4c992e530a618d1684a3a8cc0126b
+FE.7.MOO.gz,12,"mov ax,[ds:bx]; push ch",0624cf01899640ad161abd94a59dc4d3b2b9bae9
+FE.7.MOO.gz,13,"mov ax,[ds:bx]; push dh",8bb36d7d36a4f72fa81694fe16a1a242eb5ec28f
+FE.7.MOO.gz,14,"mov ax,[ds:bx]; push bh",ff55b9a1871b4bb297aa28ca4e3c7bf6a9b937b2
+FE.7.MOO.gz,15,"mov ax,[ds:bx]; push bh",875e2ac01fed8d37ddc3d8c2623cdeaa0ff8110e
+FF.3.MOO.gz,0,"mov ax,[ds:bx]; call ax",840bcfe808e2ff297b1767db63cf8e83b46b9dd4
+FF.3.MOO.gz,1,"mov ax,[ds:bx]; call ax",3af06ce767df263fcd39488476973ab8bb7f99e5
+FF.3.MOO.gz,2,"mov ax,[ds:bx]; call ax",b5a6f9bf4e10648b30ecbc27869eb96d85a1eab7
+FF.3.MOO.gz,3,"mov ax,[ds:bx]; call ax",e0fd5ef1ead11d5bb39d41ddea7971f4e41355ac
+FF.3.MOO.gz,4,"mov ax,[ds:bx]; call cx",ec989676d56602ae2849718e1f8d6bae71f59bd7
+FF.3.MOO.gz,5,"mov ax,[ds:bx]; call cx",0dd4a2c1f9b7ccda03aabf2ad4d0c253e5f0594b
+FF.3.MOO.gz,6,"mov ax,[ds:bx]; call cx",5ba2c5b4bd0d6fe399ed23f2afb2ccccd207332f
+FF.3.MOO.gz,7,"mov ax,[ds:bx]; call cx",2bff5565dc7462e3c8168cbcfdcb642c03c6270c
+FF.3.MOO.gz,8,"mov ax,[ds:bx]; call dx",24ef11d9b8d87b77df2f5e90276a025e4fd2128b
+FF.3.MOO.gz,9,"mov ax,[ds:bx]; call dx",93fea80ba371fc7ed551864a1899c543e43c5dda
+FF.3.MOO.gz,10,"mov ax,[ds:bx]; call dx",a4e3e9c82df85f819dd91d1aa899e86c57dfbfe5
+FF.3.MOO.gz,11,"mov ax,[ds:bx]; call dx",c59bd717c7bbd35ffbfdb382db3efbcbf845ad18
+FF.3.MOO.gz,12,"mov ax,[ds:bx]; call bx",b939ee205827007ec3372012b83d5213534d9096
+FF.3.MOO.gz,13,"mov ax,[ds:bx]; call bx",4a4f614ec87c63bb8efc4e05040f1cd9299e8ae9
+FF.3.MOO.gz,14,"mov ax,[ds:bx]; call bx",def6125aa22a9f724b0a26216437d14e57d5ea40
+FF.3.MOO.gz,15,"mov ax,[ds:bx]; call bx",6768dc5b3b57322d7d7c185c2038dd5a99cc4423
+FF.3.MOO.gz,16,"mov ax,[ds:bx]; call sp",9493c9be6ae82768567295234a284d54e8d4a03c
+FF.3.MOO.gz,17,"mov ax,[ds:bx]; call sp",77b2683177612c7d3d881e01a4adbe9093c4e2b9
+FF.3.MOO.gz,18,"mov ax,[ds:bx]; call sp",a9cfc3fce3256b387c30f046425ff298c69d13de
+FF.3.MOO.gz,19,"mov ax,[ds:bx]; call sp",eccee87704a598fdc9fb6989182d6ce851a9d991
+FF.3.MOO.gz,20,"mov ax,[ds:bx]; call bp",bd5c45b030738cdccfb1233e99a35dcf6c56609f
+FF.3.MOO.gz,21,"mov ax,[ds:bx]; call bp",d0e894761471e1cc5a91a37548f9f224fec39b65
+FF.3.MOO.gz,22,"mov ax,[ds:bx]; call bp",ada75d0542487ecb166da58fe16f76cb1247199f
+FF.3.MOO.gz,23,"mov ax,[ds:bx]; call bp",f484d383df6d42c97bbd195960a6f327571f743d
+FF.3.MOO.gz,24,"mov ax,[ds:bx]; call si",9f1fbaddfc833a790fbd00676b5badb757023e8e
+FF.3.MOO.gz,25,"mov ax,[ds:bx]; call si",3cdab5dcf350257e25a42132f5a80e778c2acabf
+FF.3.MOO.gz,26,"mov ax,[ds:bx]; call si",6253acbbd289fe23a72e009d884059f2f8801147
+FF.3.MOO.gz,27,"mov ax,[ds:bx]; call si",70d7228b84e4d0a42f15b748e3c82759fcf43266
+FF.3.MOO.gz,28,"mov ax,[ds:bx]; call di",bc05f217a19cae321946af35d099f65f2cb79282
+FF.3.MOO.gz,29,"mov ax,[ds:bx]; call di",de833bc1567427355537caed42473f38ae589524
+FF.3.MOO.gz,30,"mov ax,[ds:bx]; call di",3510d5c9d4e0f6ee1f03849814ec0fe6d10b0abf
+FF.3.MOO.gz,31,"mov ax,[ds:bx]; call di",be752771a09ed8ba837538211de77d46d340c6aa
+FF.5.MOO.gz,0,"mov ax,[ds:bx]; jmp ax",a32436bd3275d6fd198b2d8a260f3a58faab81c9
+FF.5.MOO.gz,1,"mov ax,[ds:bx]; jmp ax",f8c72ecbc1306a0bfd7c7a627e160c1149443d95
+FF.5.MOO.gz,2,"mov ax,[ds:bx]; jmp ax",071b6a7ff18ad8db5a7d2733bcd3272197fd80a4
+FF.5.MOO.gz,3,"mov ax,[ds:bx]; jmp ax",30fc808d9c2536473dd79b7b3f21be1b52500412
+FF.5.MOO.gz,4,"mov ax,[ds:bx]; jmp cx",43d0ccad3a487514f469a2d004d5e89b09e64d65
+FF.5.MOO.gz,5,"mov ax,[ds:bx]; jmp cx",046d5b944d9cab075f25636f8211833992b27cd5
+FF.5.MOO.gz,6,"mov ax,[ds:bx]; jmp cx",3a27a19e8b7f9f34d241cd3285b22a71cf15f3b6
+FF.5.MOO.gz,7,"mov ax,[ds:bx]; jmp cx",c86d30e3b9e8b9456ed1bf1ca911201cef7b2bed
+FF.5.MOO.gz,8,"mov ax,[ds:bx]; jmp dx",888fd6bd533de60299c6663f7dd0ab11d0a887f2
+FF.5.MOO.gz,9,"mov ax,[ds:bx]; jmp dx",8dfe42c53bc637081fcf4e7d28f02b2af760ae60
+FF.5.MOO.gz,10,"mov ax,[ds:bx]; jmp dx",fc38f0a09e554bfab195454c2f0d68c310c53b4e
+FF.5.MOO.gz,11,"mov ax,[ds:bx]; jmp dx",d81a35bfbc5bf1bed84c461f70bd1db657dd862b
+FF.5.MOO.gz,12,"mov ax,[ds:bx]; jmp bx",a806ffe1490fa131d231422acd780b6b136d3f53
+FF.5.MOO.gz,13,"mov ax,[ds:bx]; jmp bx",972ecb78e104678678d99cbbc64057a0ced3b9eb
+FF.5.MOO.gz,14,"mov ax,[ds:bx]; jmp bx",b848f725d35cc52c01d4a3df54a3c6a8dfa7405a
+FF.5.MOO.gz,15,"mov ax,[ds:bx]; jmp bx",f4bd9ba0f29b0979e2dc7dc14b4989c5dcce013c
+FF.5.MOO.gz,16,"mov ax,[ds:bx]; jmp sp",a43c738f2972ccfe9047b142b153843fe96ad76f
+FF.5.MOO.gz,17,"mov ax,[ds:bx]; jmp sp",18306fd13acef44c422916cc2d813e964fa31608
+FF.5.MOO.gz,18,"mov ax,[ds:bx]; jmp sp",99a621614cf3e1b39d25b3609bea691de8342ad2
+FF.5.MOO.gz,19,"mov ax,[ds:bx]; jmp sp",2a1e13ec8c4c792037c64d2af06b3bdc7bb657df
+FF.5.MOO.gz,20,"mov ax,[ds:bx]; jmp bp",cce46ec1c4af5c17bf0155a10d947d81a4001c6e
+FF.5.MOO.gz,21,"mov ax,[ds:bx]; jmp bp",6ef175df0106e10ec3d955ee9eaf0e2a786f6753
+FF.5.MOO.gz,22,"mov ax,[ds:bx]; jmp bp",cc3dc83cf74a8003147725be083443cc7afe6eeb
+FF.5.MOO.gz,23,"mov ax,[ds:bx]; jmp bp",843fbabed49b6a60d6eb08686d465942c20d8755
+FF.5.MOO.gz,24,"mov ax,[ds:bx]; jmp si",570dcda27dddc964781c42cfafc68d81656edebb
+FF.5.MOO.gz,25,"mov ax,[ds:bx]; jmp si",e5c68657e56a35a90ea3c74c7039741042256995
+FF.5.MOO.gz,26,"mov ax,[ds:bx]; jmp si",878a893e8acbeabb0d2f7905131ae20a54706537
+FF.5.MOO.gz,27,"mov ax,[ds:bx]; jmp si",4365ffccb708e0837f28c2da75190e30135476b7
+FF.5.MOO.gz,28,"mov ax,[ds:bx]; jmp di",7e21b70da1139ebd5486ad720cfc981fd5ef32b7
+FF.5.MOO.gz,29,"mov ax,[ds:bx]; jmp di",f76fb997da5d82f40999e9ce0006ec0e47e4cc39
+FF.5.MOO.gz,30,"mov ax,[ds:bx]; jmp di",974a08ed912dc364a07dbb4ce542aceec6a97fb0
+FF.5.MOO.gz,31,"mov ax,[ds:bx]; jmp di",14335951d1b73e0802dd5fc41e86e7d950753f41

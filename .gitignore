@@ -1,1 +1,14 @@
-v1_binary/*.MOO
+# Test generation artifacts
+coverage.json.gz
+release_audit.json
+tin_provenance.json.gz
+DIRECTED_ARITHMETIC.json
+
+# Uncompressed MOO
+*.MOO
+
+# Misc
+*.zip
+/tools/verify_div_flags.py
+/v2_wavedrom_gallery/halt/manifest.json
+/v2_wavedrom_gallery/**/test-*.json
