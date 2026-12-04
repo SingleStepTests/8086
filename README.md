@@ -351,5 +351,6 @@ Does your emulator pass 100%? Let me know and I'll add it here.
 ## Related x86 Test Suites
 
 - [NEC V20](https://github.com/SingleStepTests/v20)
+- [NEC V30](https://github.com/SingleStepTests/v20)
 - [Intel 8088](https://github.com/SingleStepTests/8088)
-- [Intel 8086](https://github.com/SingleStepTests/8086)
+
