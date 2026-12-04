@@ -1,6 +1,6 @@
 # 8086 V2
 
-This is a set of 8086 CPU tests produced by Daniel Balsom using the [ArduinoX86](https://github.com/dbalsom/arduinoX86) interface and the [MartyPC](https://github.com/dbalsom/martypc) emulator.
+This is a set of 8086 CPU tests produced by Daniel Balsom using the [ArduinoX86](https://github.com/dbalsom/arduinoX86) interface and test generator.
 
 ## Current version: 2.0
 
@@ -42,17 +42,29 @@ See [/v1/README.md](/v1/README.md).
 
 ### v2
 
-These tests are produced with an `Intel P80C86A-2` CPU, running in **maximum mode** on an [ArduinoX86](https://github.com/dbalsom/arduinox86) **8088 Shield V1.1**. Bus signals are provided via an `OKI M82C88` bus controller.
+These tests are produced with an `Intel P80C86A-2` CPU, running in *maximum mode*, using an [ArduinoX86](https://github.com/dbalsom/arduinox86) **8088 Shield V1.1**. Bus signals are provided via an `OKI M82C88` bus controller.
 
 <img src="/img/P80C86A-2.jpg" alt="An Intel P80C86A-2 CPU" width="50%">
 
-All tests assume a full 1MiB of RAM is mapped to the processor and writable. Bear in mind that on the 8086, the address space wraps around at `0xFFFFF`.
+Each test records an execution sequence consisting of one or more instructions. The test records the initial and final registers, memory and instruction queue, together with per-clock bus activity. 
 
-This test set exercises the 8086's processor instruction queue. Some instructions execute from as full a prefetch queue as possible (5 bytes for instructions starting at odd addresses, 6 bytes otherwise).
+All tests assume a writable **1 MiB address space**, with physical addresses wrapping at `0xFFFFF`.
+
+This test suite exercises the 8086's **prefetch queue**. Some instructions execute from as full a prefetch queue as possible (5 bytes for instructions starting at odd addresses, 6 bytes otherwise).
 
 Register state is randomized using a beta distribution (α=0.65, β=0.65) that weights values toward the extremes. After randomization, each register has a chance of being set to one of a list of 'interesting' binary patterns, including `0` and `FFFF`.  
 
 Memory contents are also randomized, each test having a chance of memory being set to all `0x00` or `0xFF`. The rationale for this is to attempt to exercise more edge cases and ensure good flag test coverage.
+
+The [SingleStepTests](https://github.com/SingleStepTests) organization name reflects the original design intent that each test represents a *single* instruction execution. However, the quirks of the 8086 CPU make testing all its behavior with a single instruction intractable. Therefore, some tests in this repository may contain multiple instructions that execute sequentially.
+
+### Accuracy
+
+The tests are derived directly from hardware, using CPU control hardware and software that is now quite mature. Errors in the test suites are usually caused by test generator bugs or electrical capture issues. Each test in the corpus is replayed against the CPU after generation to ensure that the test is reproducable. This eliminates many issues.
+
+In the event that a problematic test is discovered within the test corpus, the hexadecimal string of the faulty test's `hash` key will be added to a [revocation_list.txt](/revocation_list.txt), one hash per line. 
+
+You are encouraged to [open an issue](https://github.com/SingleStepTests/8086/issues/new) for any suspect tests you may encounter, or if you simply have a question. Please include the filename, test index and SHA-1 hash when reporting an issue with any test.
 
 ### v2/core
 
@@ -97,20 +109,6 @@ Tests for the Harris 80c86's unique [SETLO instruction](/v2_harris_80c86/setlo/R
 A **TIN** (**T**rap, **I**nterrupt, **N**MI) test suite exercises the Trap Flag along with the `INTR` and `NMI` pins.
 
 The `Harris CP80C86-2` has multiple interrupt timing differences from the `Intel P80C86` which are captured here.
-
-## About the Tests
-
-Each test provides initial and final CPU states including registers and memory. Each test also includes cycle activity for each instruction, including the values of the address and data busses, bus status and control signals, and processor T-state.
-
-The [SingleStepTests](https://github.com/SingleStepTests) organization name reflects the original design intent that each test represents a *single* instruction execution. However, the quirks of the 8086 CPU however make testing all its behavior with a single instruction intractable. Therefore, some tests in this repository may contain multiple instructions that execute sequentially.
-
-## Accuracy
-
-The tests are derived from hardware, and by that nature, errors in the test suites are usually caused by test generator bugs or electrical capture issues. Each test in the corpus is replayed against the CPU after generation to ensure that the test is reproducable. This eliminates many issues.
-
-In the event that a problematic test is discovered within the test corpus, the hexadecimal string of the faulty test's `hash` key will be added to a [revocation_list.txt](/revocation_list.txt), one hash per line. 
-
-You are encouraged to [open an issue](https://github.com/SingleStepTests/8086/issues/new) for any suspect tests you may encounter, or if you simply have a question.
 
 ## Test Methodology
 
@@ -348,3 +346,9 @@ Below is a list of emulators that can pass the entire v2 corpus, validating ever
 - [XTCE-Blue](https://github.com/dbalsom/XTCE-Blue)
 
 Does your emulator pass 100%? Let me know and I'll add it here.
+
+## Related x86 Test Suites
+
+- [NEC V20](https://github.com/SingleStepTests/v20)
+- [Intel 8088](https://github.com/SingleStepTests/8088)
+- [Intel 8086](https://github.com/SingleStepTests/8086)
