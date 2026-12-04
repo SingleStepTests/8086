@@ -44,7 +44,7 @@ See [/v1/README.md](/v1/README.md).
 
 These tests are produced with an `Intel P80C86A-2` CPU, running in **maximum mode** on an [ArduinoX86](https://github.com/dbalsom/arduinox86) **8088 Shield V1.1**. Bus signals are provided via an `OKI M82C88` bus controller.
 
-<img src="/img/P80C86A-2.jpg" alt="An Intel P80C86A-2 CPU" width="25%">
+<img src="/img/P80C86A-2.jpg" alt="An Intel P80C86A-2 CPU" width="50%">
 
 All tests assume a full 1MiB of RAM is mapped to the processor and writable. Bear in mind that on the 8086, the address space wraps around at `0xFFFFF`.
 
@@ -226,7 +226,7 @@ Instruction cycles end when the queue status lines indicate that the first byte 
 
 One simple thing that is easy to miss: when `BP` is referenced in an EA calculation, the default base register is `SS`, not `DS`.
 
-<img src="/img/modrm_16.svg" alt="The x86 16-bit ModR/M table" width="50%">
+<img src="/img/modrm_16.svg" alt="The x86 16-bit ModR/M table" width="100%">
 
 ### Segment Wrapping
 
