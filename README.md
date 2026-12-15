@@ -2,14 +2,7 @@
 
 This is a set of 8086 CPU tests produced by Daniel Balsom using the [ArduinoX86](https://github.com/dbalsom/arduinoX86) interface and test generator.
 
-## Current version: 2.0
-
-Browse the [V2 test guide](./v2/README.md) or [revocation list](./v2/revocation_list.txt).
-
-- Intel P80C86A-2 · [Full suite](./v2/full/) · [Minimal suite](./v2/minimal/)
-- Harris CP80C86-2 · [Full suite](./v2/full_harris_80c86/) · [Minimal suite](./v2/minimal_harris_80c86/)
-
-This repository contains the following directories:
+## Directory Index
 
 | Directory                                                                               | Description                                                                                             |
 | --------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------- |
@@ -43,6 +36,8 @@ This repository contains the following directories:
 | [v2/minimal_harris_80c86](./v2/minimal_harris_80c86/)                                   | Minimal Harris profiles, including SETLO and reserved encodings.                                        |
 | [v2/wavedrom_gallery](./v2/wavedrom_gallery/)                                           | WaveDrom timing diagrams from selected v2 tests.                                                        |
 
+## Current version: 2.0
+
 ## Differences from V1
 
 - **File format.** V2 ships as MOO 1.2. Read the flag mask from each test's `FINA/RMSK` chunk. V1 ships as JSON and MOO 1.0 with separate opcode metadata.
@@ -51,7 +46,7 @@ This repository contains the following directories:
 
 ## Test Suite Statistics
 
-Each row counts the test files in that directory and the CPU clock cycles recorded across their tests. The totals count each stored copy, including both v1 formats and the v2 minimal suites.
+Each row counts the test files in that directory, the number of tests represented, and the total number of CPU cycles represented.
 
 | Directory                                                                                     | Test files |         Tests |          Cycles |
 | --------------------------------------------------------------------------------------------- | ---------: | ------------: | --------------: |
