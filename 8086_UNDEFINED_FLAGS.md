@@ -74,11 +74,11 @@ Each mask shows which flags the instruction leaves undefined. For shifts and rot
 | `A9`    | TEST     | `.....a..` |            |
 | `D0 /4` | SHL      | `.....a..` |            |
 | `D0 /5` | SHR      | `.....a..` |            |
-| `D0 /6` | SETMO    | `o..szapc` |            |
+| `D0 /6` | SETMO    | `........` |            |
 | `D0 /7` | SAR      | `.....a..` |            |
 | `D1 /4` | SHL      | `.....a..` |            |
 | `D1 /5` | SHR      | `.....a..` |            |
-| `D1 /6` | SETMO    | `o..szapc` |            |
+| `D1 /6` | SETMO    | `........` |            |
 | `D1 /7` | SAR      | `.....a..` |            |
 | `D2 /0` | ROL      | `........` | `o.......` |
 | `D2 /1` | ROR      | `........` | `o.......` |
@@ -86,7 +86,7 @@ Each mask shows which flags the instruction leaves undefined. For shifts and rot
 | `D2 /3` | RCR      | `........` | `o.......` |
 | `D2 /4` | SHL      | `.....a..` | `o....a..` |
 | `D2 /5` | SHR      | `.....a..` | `o....a..` |
-| `D2 /6` | SETMOC   | `o..szapc` |            |
+| `D2 /6` | SETMOC   | `........` |            |
 | `D2 /7` | SAR      | `.....a..` | `o....a..` |
 | `D3 /0` | ROL      | `........` | `o.......` |
 | `D3 /1` | ROR      | `........` | `o.......` |
@@ -94,7 +94,7 @@ Each mask shows which flags the instruction leaves undefined. For shifts and rot
 | `D3 /3` | RCR      | `........` | `o.......` |
 | `D3 /4` | SHL      | `.....a..` | `o....a..` |
 | `D3 /5` | SHR      | `.....a..` | `o....a..` |
-| `D3 /6` | SETMOC   | `o..szapc` |            |
+| `D3 /6` | SETMOC   | `........` |            |
 | `D3 /7` | SAR      | `.....a..` | `o....a..` |
 | `D4`    | AAM      | `o....a.c` |            |
 | `D5`    | AAD      | `o....a.c` |            |
@@ -162,6 +162,9 @@ OF = (AL & ~RESULT & 0x80) != 0;
 `SF`, `ZF`, and `PF` are set as normal for any binary subtraction based on the result before masking with 0x0F, using a byte operand size.
 
 ## SETMO, SETMOC
+
+This suite treats the arithmetic flags of `SETMO` and `SETMOC` as defined;
+their per-test comparison mask is `FFFFh`.
 
 The undocumented `SETMO` instruction clears `CF`, `OF` and `AF`. 
 `SF`, `ZF`, and `PF` are set as normal for the resulting value of `0xFF` for byte operand size or `0xFFFF` for word operand size.

@@ -1,0 +1,6 @@
+file,test_ct,mnemonic,regs mod,total cyc,min cyc,max cyc,avg cyc,total mr,min mr,max mr,total mw,min mw,max mw,code fetches,io reads,io writes,inta,f modified,f always set,f always clr,exceptions,exc_total,intr delayed tests,nmi delayed tests,trap delayed tests
+8C.MOO.gz,59,mov,"AX,BX,CX,DI",3814,2,32,64.64,112,0,4,218,0,12,249,0,0,10,..i.....,........,........,"1,2,32",42 events (71.2% of tests),0,0,0
+8E.MOO.gz,58,mov,"CS,SS,DS,ES",3218,2,26,55.48,121,0,6,138,0,12,238,0,0,10,..i.....,........,........,"1,2,32",31 events (53.4% of tests),3,0,4
+8F.MOO.gz,35,pop,"CX,SP",2853,13,45,81.51,109,1,6,155,0,14,165,0,0,10,..i.....,........,........,"1,2,32",25 events (71.4% of tests),0,0,0
+C6.MOO.gz,40,mov,CX,3009,16,29,75.22,80,0,4,162,0,13,219,0,0,10,..i.....,........,........,"1,2,32",28 events (70.0% of tests),0,0,0
+C7.MOO.gz,39,mov,CX,3091,18,29,79.26,82,0,4,170,0,14,228,0,0,10,..i.....,........,........,"1,2,32",30 events (76.9% of tests),0,0,0

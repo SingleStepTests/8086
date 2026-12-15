@@ -1,8 +1,13 @@
 # Test generation artifacts
 coverage.json.gz
 release_audit.json
+provenance.json.gz
 tin_provenance.json.gz
+consolidation.json.gz
+
 DIRECTED_ARITHMETIC.json
+
+/local
 
 # Uncompressed MOO
 *.MOO
@@ -10,5 +15,5 @@ DIRECTED_ARITHMETIC.json
 # Misc
 *.zip
 /tools/verify_div_flags.py
-/v2_wavedrom_gallery/halt/manifest.json
-/v2_wavedrom_gallery/**/test-*.json
+/v2/wavedrom_gallery/halt/manifest.json
+/v2/wavedrom_gallery/**/test-*.json

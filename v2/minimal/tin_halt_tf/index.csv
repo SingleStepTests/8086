@@ -1,0 +1,25 @@
+filename,test_number,disassembly,hash
+F4.MOO.gz,0,popf; hlt,7b38bcf0ff9c6a505f0450820bade36a0fc0fb08
+F4.MOO.gz,1,popf; hlt,84445c87f672b7c043798371b875aa5d6ac61d2f
+F4.MOO.gz,2,popf; hlt,df8ac9f849e717160185ea7b6193f399183a4157
+F4.MOO.gz,3,popf; hlt,ff7f5b3121e4b2721b38d7422ea65641e32883b7
+F4.MOO.gz,4,popf; hlt,c1bfc6490c9454d52831561cb6f107b8633e4411
+F4.MOO.gz,5,popf; hlt,d8350d2f4aa908b79bfe188234ad61cb55fdbf07
+F4.MOO.gz,6,popf; hlt,006405aebfb019ccf008170236f48b2bd60f2437
+F4.MOO.gz,7,popf; hlt,310628a84f21502587b38886fa86f1f95e4a6c10
+F4.MOO.gz,8,popf; hlt,89971850e23201374f8ca9540bbf668eee107970
+F4.MOO.gz,9,popf; hlt,3fcdb97b70dab56ee0ccbf8b6421e2359f389553
+F4.MOO.gz,10,popf; hlt,e992edae3c5475d7f8a679ed75655e51a5d32fbe
+F4.MOO.gz,11,popf; hlt,22a573a8eb1ea983a6a0de44443a8d60f980e2ce
+F4.MOO.gz,12,popf; hlt,80aef6c171480b077f35bf5cacc15b3e5e7f0224
+F4.MOO.gz,13,popf; hlt,b03030302acd9f6acb63c34f56abf95d4e13d866
+F4.MOO.gz,14,popf; hlt,cf967264975f75a6a25dd1cdf3a4034825a6ad7c
+F4.MOO.gz,15,pop ss; hlt,36e6940b7641e3b2e79b4f559e9912ba32dd7392
+F4.MOO.gz,16,pop ss; hlt,cdee374370cb000934e813f9240986855c1e6d70
+F4.MOO.gz,17,"mov ss,ax; hlt",20a5863f49973e08069297d1b5715bf7f9cded90
+F4.MOO.gz,18,"mov ss,ax; hlt",1871e3f8c99563e2887e6806d94b09e920b89261
+F4.MOO.gz,19,"mov ss,ax; hlt",510b4c5003573c49f15727455837941bbf8976e8
+F4.MOO.gz,20,"mov ss,ax; hlt",cc001194b00cf943d941b645ee7509e6bcd9a2f5
+F4.MOO.gz,21,"mov ss,ax; hlt",3dc86f3266d8f3a692c4da3b98616fdfc3e73569
+F4.MOO.gz,22,nop; hlt,3ec62ea6d4b369c88e81206cce39952af600f20f
+F4.MOO.gz,23,nop; hlt,d2db4e2b800b94ad9a6d936402609946b6748ef6
